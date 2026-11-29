@@ -10,7 +10,7 @@ services:
     name: cenzi-mlops-api
     runtime: image
     image:
-      url: ghcr.io/mrheberillo-ui/cenzi-mlops-api:v0.0.0
+      url: ghcr.io/mrheberillo-ui/cenzi-mlops-api:v1.0.0
     plan: free
     region: oregon
     healthCheckPath: /ready
