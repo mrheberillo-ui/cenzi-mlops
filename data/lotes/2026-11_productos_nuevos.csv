@@ -1,241 +1,253 @@
 id,texto,intencion,accion,frase_base,estilo
-L26110001,el cobro de la anualidad no me corresponde,aclaracion,escalar,l2611-aclaracion-03,original
-L26110002,Buenas tardes puedo pasar mi saldo de cenzi plus a pagos fijos me urge,reestructura,responder,l2611-reestructura-00,cortesia
-L26110003,comprobante del pago ccon CoDi de favor,estado_cuenta,responder,l2611-estado_cuenta-01,error_tecleo
-L26110004,no alcanzo a cubrir el pago mínimo me urge,reestructura,responder,l2611-reestructura-01,cortesia
-L26110005,disculpe mandé el abono por DiMo y no se aplica por favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,cortesia
-L26110006,disculpe quién puede tener la línea revolvente porfa,requisitos_credito,responder,l2611-requisitos_credito-02,cortesia
-L26110007,límite de crédito de mi línea revolvente,consultar_saldo,responder,l2611-consultar_saldo-02,original
-L26110008,hola cuanto tengo de linea disponible,consultar_saldo,responder,l2611-consultar_saldo-01,sin_acentos
-L26110009,día límite del pago mínimo gracias,fecha_pago,responder,l2611-fecha_pago-02,cortesia
-L26110010,oy ecomprobante del pago con CoDi me urge,estado_cuenta,responder,l2611-estado_cuenta-01,error_tecleo
-L26110011,"buen día, puedo pagar con CoDi",medios_pago,responder,l2611-medios_pago-00,cortesia
-L26110012,Oye me llegó un cargo de una tienda quue no conozco,aclaracion,escalar,l2611-aclaracion-04,error_tecleo
-L26110013,hay una disposicion de mi Cenzi Plus que no fue mia?,aclaracion,escalar,l2611-aclaracion-02,sin_acentos
-L26110014,buenas tardes no alcanzo a cubrir el paggo mínimo me urge,reestructura,responder,l2611-reestructura-01,error_tecleo
-L26110015,"una pregunta, en q va mi aumento de línea",estatus_solicitud,responder,l2611-estatus_solicitud-00,abreviado
-L26110016,puedo pasar mi asldo de Cenzi Plus a pagos fijos porfa,reestructura,responder,l2611-reestructura-00,error_tecleo
-L26110017,ya me cansé de dar vueltas a la sucursal,queja,escalar,l2611-queja-03,original
-L26110018,movimientos de mi línea revolvente?,estado_cuenta,responder,l2611-estado_cuenta-00,cortesia
-L26110019,quién puede tener la línea revolvente me urge,requisitos_credito,responder,l2611-requisitos_credito-02,cortesia
-L26110020,oye requisitos para Cenzi Plus por favor,requisitos_credito,responder,l2611-requisitos_credito-00,cortesia
-L26110021,disculpe el monto del estado de cuenta no cuadra,aclaracion,escalar,l2611-aclaracion-05,cortesia
-L26110022,disculpe fecha de corte de Cenzi Plus,fecha_pago,responder,l2611-fecha_pago-00,sin_acentos
-L26110023,"UNA PREGUNTA, YA ACTIVARON MI CENZI PLUS",estatus_solicitud,responder,l2611-estatus_solicitud-01,mayusculas
-L26110024,oye ya me canse de dar vueltas a la sucursal,queja,escalar,l2611-queja-03,sin_acentos
-L26110025,"una pregunta, qué tasa tiene Cenzi Plus",tasa_cat,responder,l2611-tasa_cat-00,cortesia
-L26110026,cuánto tengo de línea disponible de favor,consultar_saldo,responder,l2611-consultar_saldo-01,cortesia
-L26110027,disculpe movimientos de mi línea revolvente,estado_cuenta,responder,l2611-estado_cuenta-00,cortesia
-L26110028,"Buen día, me llegó un cargo de una tienda que no conozc de favor",aclaracion,escalar,l2611-aclaracion-04,error_tecleo
-L26110029,"Buen día, ya me cansé de dar vueltas a la sucursal",queja,escalar,l2611-queja-03,cortesia
-L26110030,me tratan como si no fuera cliente xfa,queja,escalar,l2611-queja-02,abreviado
-L26110031,"una prgeunta, no alcanzo a cubrir el pago minimo",reestructura,responder,l2611-reestructura-01,error_tecleo
-L26110032,buenas tardes pagar con DiMo desde im celular me urge,medios_pago,responder,l2611-medios_pago-02,error_tecleo
-L26110033,mande el abono por DiMo y no se aplica porfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,sin_acentos
-L26110034,"buen dia, llevo una semana esperando y nadie me resuelve?",queja,escalar,l2611-queja-00,sin_acentos
-L26110035,oye límite de crédiot de mi línea revolvente por favor,consultar_saldo,responder,l2611-consultar_saldo-02,error_tecleo
-L26110036,disculpe cmisión por disposición en efectivo?,tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
-L26110037,no alcanzo a cubrir el pago mínimo,reestructura,responder,l2611-reestructura-01,original
-L26110038,"BUEN DÍA, DOMICILIAR EL PAGO DE CENZI PLUS",medios_pago,responder,l2611-medios_pago-03,mayusculas
-L26110039,"buen día, el cobro de la anualidad no me corresponde",aclaracion,escalar,l2611-aclaracion-03,cortesia
-L26110040,"Buen día, cuál es el pago mínimo de cenzzi plus",consultar_saldo,responder,l2611-consultar_saldo-00,error_tecleo
-L26110041,"una pregunta, ya me cansee de dar vueltas a la sucursal de favor",queja,escalar,l2611-queja-03,error_tecleo
-L26110042,quién puede tener la línea revolvente,requisitos_credito,responder,l2611-requisitos_credito-02,original
-L26110043,nadie me explica nada y me siguen cobrando,queja,escalar,l2611-queja-04,original
-L26110044,hola me prometieron una lllamada y nunca llego?,queja,escalar,l2611-queja-05,error_tecleo
-L26110045,domiciliar el pago de Cenzi Plus,medios_pago,responder,l2611-medios_pago-03,original
-L26110046,"una pregunta, comisión por disposiicón en efectivo",tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
-L26110047,día límite del pago mínimo,fecha_pago,responder,l2611-fecha_pago-02,original
-L26110048,hola movimientos d mi línea revolvente?,estado_cuenta,responder,l2611-estado_cuenta-00,error_tecleo
-L26110049,oye me descontaron un QR q yo no atuoricé me urge,aclaracion,escalar,l2611-aclaracion-01,error_tecleo
-L26110050,Hloa cuándo corta mi línea revolvente,fecha_pago,responder,l2611-fecha_pago-01,error_tecleo
-L26110051,cómo pido un aumento de línea,requisitos_credito,responder,l2611-requisitos_credito-01,original
-L26110052,"buen día, me prometieron una llamada y nunca llegó xfa",queja,escalar,l2611-queja-05,abreviado
-L26110053,movimientos de mi línea revolvente,estado_cuenta,responder,l2611-estado_cuenta-00,original
-L26110054,cobran anualidad en la linea revolvente?,tasa_cat,responder,l2611-tasa_cat-01,sin_acentos
-L26110055,"una pregunta, puedo pagar con CoDi gracias",medios_pago,responder,l2611-medios_pago-00,cortesia
-L26110056,me descontaron un QR que yo no autoricé,aclaracion,escalar,l2611-aclaracion-01,original
-L26110057,hola me descontaron un QR que yo no autoricé porfa,aclaracion,escalar,l2611-aclaracion-01,cortesia
-L26110058,el asesor me colgó,queja,escalar,l2611-queja-01,original
-L26110059,hola me descontaron un QR q yo no autoricé de favor,aclaracion,escalar,l2611-aclaracion-01,abreviado
-L26110060,fecha de corte de Cenzi Plus,fecha_pago,responder,l2611-fecha_pago-00,original
-L26110061,Oye como pago con codigo qr xfa,medios_pago,responder,l2611-medios_pago-01,abreviado
-L26110062,cambiar el número asociado a DiMo,actualizar_datos,responder,l2611-actualizar_datos-01,original
-L26110063,"BUEN DÍA, FECHA DE CORTE DE CENZI PLUS XFA",fecha_pago,responder,l2611-fecha_pago-00,abreviado
-L26110064,oye en qué va mi aumento de línea,estatus_solicitud,responder,l2611-estatus_solicitud-00,cortesia
-L26110065,buenas tardes me llego un cargo de una tienda que no conozco,aclaracion,escalar,l2611-aclaracion-04,sin_acentos
-L26110066,hola me decsontaron un QR que yo no autorice,aclaracion,escalar,l2611-aclaracion-01,error_tecleo
-L26110067,Me descontaron un qr que yo no autorice,aclaracion,escalar,l2611-aclaracion-01,sin_acentos
-L26110068,buenas tardes vincular mi celular a CoDi porfa,actualizar_datos,responder,l2611-actualizar_datos-00,sin_acentos
-L26110069,Cobran anualidad en la línea revolvente gracias,tasa_cat,responder,l2611-tasa_cat-01,cortesia
-L26110070,oye cuando corta mi linea revolvente xfa,fecha_pago,responder,l2611-fecha_pago-01,abreviado
-L26110071,buenas tardes cómo pido un aumento de línea porfa,requisitos_credito,responder,l2611-requisitos_credito-01,cortesia
-L26110072,el QR dice exitoso pero no se abonó de favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,cortesia
-L26110073,oye me tratan como si no fuera cliente,queja,escalar,l2611-queja-02,cortesia
-L26110074,me prometieron una llamada y nunca llegó,queja,escalar,l2611-queja-05,original
-L26110075,"una pregunta, me llegó un cargo de una tienda que no conozco",aclaracion,escalar,l2611-aclaracion-04,cortesia
-L26110076,hola mande el abono por DiMo y no se aplica,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,sin_acentos
-L26110077,qué tasa tiene Cenzi Plus,tasa_cat,responder,l2611-tasa_cat-00,original
-L26110078,oye quién puede tener la línea revolvente gracias,requisitos_credito,responder,l2611-requisitos_credito-02,cortesia
-L26110079,requisitos para Cenzi Plus gacias,requisitos_credito,responder,l2611-requisitos_credito-00,error_tecleo
-L26110080,comisión por disposición en efectivo,tasa_cat,responder,l2611-tasa_cat-02,original
-L26110081,"una pregunta, requisitos para Cenzi Plus gracias",requisitos_credito,responder,l2611-requisitos_credito-00,cortesia
-L26110082,Hola noo alcanzo a cubrir el pago mínimo me urge,reestructura,responder,l2611-reestructura-01,error_tecleo
-L26110083,buenas tardes el cobro de la anualidad no me corresponde de favor,aclaracion,escalar,l2611-aclaracion-03,cortesia
-L26110084,disculpe cambiar el num asociado a DiMo porfa,actualizar_datos,responder,l2611-actualizar_datos-01,abreviado
-L26110085,oye cuánto llvo dispuesto de Cenzi Plus?,consultar_saldo,responder,l2611-consultar_saldo-03,error_tecleo
-L26110086,el QR dice exitos opero no se abono,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,error_tecleo
-L26110087,cuándo ccorta mi línea revolvente,fecha_pago,responder,l2611-fecha_pago-01,error_tecleo
-L26110088,hola aparece un pago con CoDi que no hice de favor,aclaracion,escalar,l2611-aclaracion-00,cortesia
-L26110089,cómo pago con código QR me urge,medios_pago,responder,l2611-medios_pago-01,cortesia
-L26110090,buenas tardes vincular mi celular a CoDi de favor,actualizar_datos,responder,l2611-actualizar_datos-00,cortesia
-L26110091,en qué va mi aumento de línea porfa,estatus_solicitud,responder,l2611-estatus_solicitud-00,cortesia
-L26110092,"una pregunta, fecha de corte de Cenzi Plus por favor",fecha_pago,responder,l2611-fecha_pago-00,cortesia
-L26110093,"BUEN DÍA, EL COBRO DE LA ANUALIDAD NO ME CORRESPONDE?",aclaracion,escalar,l2611-aclaracion-03,mayusculas
-L26110094,pagué con CoDi y no se refleja de favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,cortesia
-L26110095,"Una pregunta, comprobante del pago con codi",estado_cuenta,responder,l2611-estado_cuenta-01,sin_acentos
-L26110096,Oye puedo pagar con codi,medios_pago,responder,l2611-medios_pago-00,cortesia
-L26110097,el monto del estado de cuenta no cuadra,aclaracion,escalar,l2611-aclaracion-05,original
-L26110098,disculpe nadie me explica nada y me siguen cobrando,queja,escalar,l2611-queja-04,cortesia
-L26110099,Oye cuál es el pago mínimo de ceenzi plus gracias,consultar_saldo,responder,l2611-consultar_saldo-00,error_tecleo
-L26110100,CÓMO PIDO UN AUMENTO DE LÍNEA GRACIAS,requisitos_credito,responder,l2611-requisitos_credito-01,mayusculas
-L26110101,"una pregunta, no alcanzo a cubrir el pago minimo",reestructura,responder,l2611-reestructura-01,sin_acentos
-L26110102,requisitos para Cenzi Plus,requisitos_credito,responder,l2611-requisitos_credito-00,original
-L26110103,disculpe cambiar el numero asociado a DiMo me urge,actualizar_datos,responder,l2611-actualizar_datos-01,sin_acentos
-L26110104,en q va mi aumento de linea?,estatus_solicitud,responder,l2611-estatus_solicitud-00,abreviado
-L26110105,hola domiciliar el pago de Cenzi Plus porfa,medios_pago,responder,l2611-medios_pago-03,cortesia
-L26110106,oye aparec un pago con CoDi que no hice por favor,aclaracion,escalar,l2611-aclaracion-00,error_tecleo
-L26110107,disculpe comprrobante del pago con CoDi me urge,estado_cuenta,responder,l2611-estado_cuenta-01,error_tecleo
-L26110108,aparece un pago con CoDi que no hice,aclaracion,escalar,l2611-aclaracion-00,original
-L26110109,disculpe cobran nualidad en la línea revolvente por favor,tasa_cat,responder,l2611-tasa_cat-01,error_tecleo
-L26110110,Cuánto tengo de línea disponible me urge,consultar_saldo,responder,l2611-consultar_saldo-01,cortesia
-L26110111,en qué va mi aumento de línea,estatus_solicitud,responder,l2611-estatus_solicitud-00,original
-L26110112,"buen dia, pagar con DiMo desde mi celular gracias",medios_pago,responder,l2611-medios_pago-02,sin_acentos
-L26110113,hola ya activaron mi Cenzi Plus me urge,estatus_solicitud,responder,l2611-estatus_solicitud-01,cortesia
-L26110114,Disculpe qué tasa tiene cenzi plus,tasa_cat,responder,l2611-tasa_cat-00,cortesia
-L26110115,pagar con DiMo desde mi celular?,medios_pago,responder,l2611-medios_pago-02,cortesia
-L26110116,me prometieron una llamada y nunca llego porfa,queja,escalar,l2611-queja-05,sin_acentos
-L26110117,disculpe cuál es el ppago mínimo de Cenzi Plus porfa,consultar_saldo,responder,l2611-consultar_saldo-00,error_tecleo
-L26110118,"buen dia, comision por disposicion en efectivo",tasa_cat,responder,l2611-tasa_cat-02,sin_acentos
-L26110119,pueod pagar con CoDi,medios_pago,responder,l2611-medios_pago-00,error_tecleo
-L26110120,"una pregunta, que tasa tiene Cenzi Plus gracias",tasa_cat,responder,l2611-tasa_cat-00,sin_acentos
-L26110121,aparece un pago con CoDi que no hice de favor,aclaracion,escalar,l2611-aclaracion-00,sin_acentos
-L26110122,cuánto tengo de línea disponible,consultar_saldo,responder,l2611-consultar_saldo-01,original
-L26110123,"buen día, pagué con CoDi y no se refleja",pago_no_reflejado,responder,l2611-pago_no_reflejado-00,cortesia
-L26110124,Disculpe cambiar el numero asociado a dimo me urge,actualizar_datos,responder,l2611-actualizar_datos-01,sin_acentos
-L26110125,"BUEN DÍA, MOVIMIENTOS DE MI LÍNEA REVOLVENTE",estado_cuenta,responder,l2611-estado_cuenta-00,mayusculas
-L26110126,el QR dice exitoso pero no se abonó,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,original
-L26110127,nadie me explica nada y me siguen cobranndo por favor,queja,escalar,l2611-queja-04,error_tecleo
-L26110128,cobran anualidad en la linea revolvente,tasa_cat,responder,l2611-tasa_cat-01,sin_acentos
-L26110129,fecha de corte de Cenzi Plus dee favor,fecha_pago,responder,l2611-fecha_pago-00,error_tecleo
-L26110130,"una pregunta, me tratan como si no fuera cliente de favor",queja,escalar,l2611-queja-02,cortesia
-L26110131,llevo una semana esperando y nadie me resuelve,queja,escalar,l2611-queja-00,original
-L26110132,oye ya activaron mi Cenzi Plus,estatus_solicitud,responder,l2611-estatus_solicitud-01,cortesia
-L26110133,cuanto llevo dispuesto de Cenzi Plus gracias,consultar_saldo,responder,l2611-consultar_saldo-03,sin_acentos
-L26110134,"buen dia, aparece un pago con CoDi que no hice",aclaracion,escalar,l2611-aclaracion-00,sin_acentos
-L26110135,disculpe el QR dice exitoso pero no se abono me uurge,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,error_tecleo
-L26110136,Buenas tardes el cobro de la anualidad no me corresponde,aclaracion,escalar,l2611-aclaracion-03,cortesia
-L26110137,puedo pagra con CoDi,medios_pago,responder,l2611-medios_pago-00,error_tecleo
-L26110138,"una pregunta, el monto del estado de cuenta no cuadra",aclaracion,escalar,l2611-aclaracion-05,cortesia
-L26110139,hola que tasa tiee Cenzi Plus,tasa_cat,responder,l2611-tasa_cat-00,error_tecleo
-L26110140,me llegó un cargo de una tienda que no conozco,aclaracion,escalar,l2611-aclaracion-04,original
-L26110141,lleov una semana esperando y nadie me resuelve?,queja,escalar,l2611-queja-00,error_tecleo
-L26110142,"buen dia, llevo una semana essperando y nadie me resuelve",queja,escalar,l2611-queja-00,error_tecleo
-L26110143,"buen ída, el asesor me colgó porfa",queja,escalar,l2611-queja-01,error_tecleo
-L26110144,hola puedo pasar mi saldo de Cenzi Plus a pagoos fijos por favor,reestructura,responder,l2611-reestructura-00,error_tecleo
-L26110145,"una ppregunta, el asesor me colgó?",queja,escalar,l2611-queja-01,error_tecleo
-L26110146,"buen día, en qué va mi aumento de línea gracias",estatus_solicitud,responder,l2611-estatus_solicitud-00,cortesia
-L26110147,hola cómo pago con cóódigo QR porfa,medios_pago,responder,l2611-medios_pago-01,error_tecleo
-L26110148,hola hay una disposicion de mi Cenzi Plus que no fue mia?,aclaracion,escalar,l2611-aclaracion-02,sin_acentos
-L26110149,oye mmovimientos de mi línea revolvente porfa,estado_cuenta,responder,l2611-estado_cuenta-00,error_tecleo
-L26110150,me tratan como si no fuera cliente porfa,queja,escalar,l2611-queja-02,cortesia
-L26110151,"buen día, llevo una semana esperando y nadie me resuelve por favor",queja,escalar,l2611-queja-00,cortesia
-L26110152,cuándo corta mi línea revolvente me urge,fecha_pago,responder,l2611-fecha_pago-01,cortesia
-L26110153,buenas tardes nadie me explica nada y me siguen cobrando por favor,queja,escalar,l2611-queja-04,sin_acentos
-L26110154,oye hay una disposición de mi Cenzi Plus que no fue mía,aclaracion,escalar,l2611-aclaracion-02,cortesia
-L26110155,oye cual es el pago minimo de Cenzi Plus?,consultar_saldo,responder,l2611-consultar_saldo-00,sin_acentos
-L26110156,vincular mi celular a CoDi,actualizar_datos,responder,l2611-actualizar_datos-00,original
-L26110157,hay una disposición de mi Cenzi Plus que no fue mía,aclaracion,escalar,l2611-aclaracion-02,original
-L26110158,oye día límite del pago mínimo por favr,fecha_pago,responder,l2611-fecha_pago-02,error_tecleo
-L26110159,cuanto tengo de linea disponible porfa,consultar_saldo,responder,l2611-consultar_saldo-01,sin_acentos
-L26110160,q tasa tiene Cenzi Plus gracias,tasa_cat,responder,l2611-tasa_cat-00,abreviado
-L26110161,cuál es el pago mínimo de Cenzi Plus,consultar_saldo,responder,l2611-consultar_saldo-00,original
-L26110162,domiciliar el pago de Cenzi Plus gracias,medios_pago,responder,l2611-medios_pago-03,cortesia
-L26110163,puedo pasar mi saldo de Cenzi Plus a pagos fijos de favor,reestructura,responder,l2611-reestructura-00,cortesia
-L26110164,requisitos para Cenzi Plus me urge,requisitos_credito,responder,l2611-requisitos_credito-00,sin_acentos
-L26110165,"buen día, cambiar el número asociado a DiMo or favor",actualizar_datos,responder,l2611-actualizar_datos-01,error_tecleo
-L26110166,buenas tardes pague con CoDi y no se reefleja xfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,error_tecleo
-L26110167,BUENAS TARDES EL ASESOR ME COLGO,queja,escalar,l2611-queja-01,mayusculas
-L26110168,"una pregunta, me prometieron una llamada y nunca llegó",queja,escalar,l2611-queja-05,cortesia
-L26110169,"buen dia, limite de credito de mi linea revolvente",consultar_saldo,responder,l2611-consultar_saldo-02,sin_acentos
-L26110170,"BUEN DÍA, CUÁNTO TENGO DE LÍNEA DISPONIBLE?",consultar_saldo,responder,l2611-consultar_saldo-01,mayusculas
-L26110171,oye quién puede tener la línea revolvente me urge,requisitos_credito,responder,l2611-requisitos_credito-02,cortesia
-L26110172,"una pregunta, día límite del pago mínimo xfa",fecha_pago,responder,l2611-fecha_pago-02,abreviado
-L26110173,nadie me explica nada y me siguen cobrando de favor,queja,escalar,l2611-queja-04,cortesia
-L26110174,me tratan como si no fuera cliente,queja,escalar,l2611-queja-02,original
-L26110175,pagué con CoDi y no se refleja,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,original
-L26110176,Límite de créditto de mi línea revolvente,consultar_saldo,responder,l2611-consultar_saldo-02,error_tecleo
-L26110177,EL ASESOR ME COLGÓ GRACIAS,queja,escalar,l2611-queja-01,mayusculas
-L26110178,ya me cansé de dar vueltas a la sucursal de favor,queja,escalar,l2611-queja-03,cortesia
-L26110179,oye día límite del pago mínimo me urge,fecha_pago,responder,l2611-fecha_pago-02,cortesia
-L26110180,buenas tardes cuando corta mi linea revolvente,fecha_pago,responder,l2611-fecha_pago-01,sin_acentos
-L26110181,"BUEN DÍA, CUÁNTO LLEVO DISPUESTO DE CENZI PLUS",consultar_saldo,responder,l2611-consultar_saldo-03,mayusculas
-L26110182,cuál es el pago mínimo de Cenzi Plus gracias,consultar_saldo,responder,l2611-consultar_saldo-00,cortesia
-L26110183,"Una pregunta, el asesor me colgo?",queja,escalar,l2611-queja-01,sin_acentos
-L26110184,comprobante del pago con CoDi,estado_cuenta,responder,l2611-estado_cuenta-01,original
-L26110185,oye pagar con DiMo desde m celular me urge,medios_pago,responder,l2611-medios_pago-02,error_tecleo
-L26110186,buenas tardes hay una disposición de mi Cenzi Plus que no fue mía,aclaracion,escalar,l2611-aclaracion-02,cortesia
-L26110187,pagar con DiMo desde mi celular,medios_pago,responder,l2611-medios_pago-02,original
-L26110188,buenas tardes hay una disposición de mi Cenzi Plus q no fue mía gracias,aclaracion,escalar,l2611-aclaracion-02,abreviado
-L26110189,quién puede tener la línea rvolvente por favor,requisitos_credito,responder,l2611-requisitos_credito-02,error_tecleo
-L26110190,cuándo corta mi línea revolvente,fecha_pago,responder,l2611-fecha_pago-01,original
-L26110191,cómo pago con código QR,medios_pago,responder,l2611-medios_pago-01,original
-L26110192,oye cobran anualidad en la línea revolvente,tasa_cat,responder,l2611-tasa_cat-01,cortesia
-L26110193,Oye cómo pido un aumento de líena de favor,requisitos_credito,responder,l2611-requisitos_credito-01,error_tecleo
-L26110194,el QR dice exitoso pero no se abonó porfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,cortesia
-L26110195,hola aparece un pago con CoDi que no hice,aclaracion,escalar,l2611-aclaracion-00,cortesia
-L26110196,disculpe fecha de corte de Cenzi Plus me urge,fecha_pago,responder,l2611-fecha_pago-00,cortesia
-L26110197,el cobro de la anualidad no me correspone,aclaracion,escalar,l2611-aclaracion-03,error_tecleo
-L26110198,hola cuanto llevo dispuesto de Cenzi Plus gracias,consultar_saldo,responder,l2611-consultar_saldo-03,sin_acentos
-L26110199,pague con CoDi y no es refleja,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,error_tecleo
-L26110200,cuánto llevo dispuesto de Cenzi Plus,consultar_saldo,responder,l2611-consultar_saldo-03,original
-L26110201,comprobante del pago con CoDi gracias,estado_cuenta,responder,l2611-estado_cuenta-01,sin_acentos
-L26110202,pagar con DiMo desde mi celular me urge,medios_pago,responder,l2611-medios_pago-02,sin_acentos
-L26110203,Comisinó por disposición en efectivo?,tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
-L26110204,Disculpe ay activaron mi cenzi plus me urge,estatus_solicitud,responder,l2611-estatus_solicitud-01,error_tecleo
-L26110205,"buen día, cómo pido un aumento de línea",requisitos_credito,responder,l2611-requisitos_credito-01,cortesia
-L26110206,Nadie me explica nada y me siguen cobrando xfa,queja,escalar,l2611-queja-04,abreviado
-L26110207,"buen dia, vincular mi celular a CoDi",actualizar_datos,responder,l2611-actualizar_datos-00,sin_acentos
-L26110208,ya activaron mi Cenzi Plus,estatus_solicitud,responder,l2611-estatus_solicitud-01,original
-L26110209,"buen dia, el monto del estado de cuenta no cuadra porfa",aclaracion,escalar,l2611-aclaracion-05,sin_acentos
-L26110210,cobran anualidad en la línea revolvente,tasa_cat,responder,l2611-tasa_cat-01,original
-L26110211,"buen día, vincular mi celular a CoDi",actualizar_datos,responder,l2611-actualizar_datos-00,cortesia
-L26110212,disculpe me tratan como si o fuera cliente?,queja,escalar,l2611-queja-02,error_tecleo
-L26110213,buenas tardes domiciliar el pago de Cenzi Plus?,medios_pago,responder,l2611-medios_pago-03,sin_acentos
-L26110214,puedo pagar con CoDi,medios_pago,responder,l2611-medios_pago-00,original
-L26110215,Disculpee como pago con codigo qr por favor,medios_pago,responder,l2611-medios_pago-01,error_tecleo
-L26110216,"una pregunta, puedo pasar mi saldo de Cenzi Plus a pagos fijos",reestructura,responder,l2611-reestructura-00,sin_acentos
-L26110217,mandé el abono por DiMo y no se aplica,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,original
-L26110218,me llego un cargo de una tienda que no conozco,aclaracion,escalar,l2611-aclaracion-04,sin_acentos
-L26110219,puedo pasar mi saldo de Cenzi Plus a pagos fijos,reestructura,responder,l2611-reestructura-00,original
-L26110220,disculpe el monto del estado de cuenta no cuadra gracias,aclaracion,escalar,l2611-aclaracion-05,cortesia
-L26110221,"una pregunta, día ímite del pago mínimo",fecha_pago,responder,l2611-fecha_pago-02,error_tecleo
-L26110222,"buen día, me prometieron una llamada y nunca llegó?",queja,escalar,l2611-queja-05,cortesia
-L26110223,Mandé el abono por dimo y no se aplica porfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,cortesia
-L26110224,Oye vincular mi celular a codi gracias,actualizar_datos,responder,l2611-actualizar_datos-00,cortesia
-L26110225,buenas ardes cambiar el número asociado a DiMo me urge,actualizar_datos,responder,l2611-actualizar_datos-01,error_tecleo
-L26110226,"Buen dia, pague con codi y no se refleja",pago_no_reflejado,responder,l2611-pago_no_reflejado-00,sin_acentos
-L26110227,buenas tardes requuisitos para Cenzi Plus?,requisitos_credito,responder,l2611-requisitos_credito-00,error_tecleo
-L26110228,buenas tardes límite de crédito de mi línea revolvente gracias,consultar_saldo,responder,l2611-consultar_saldo-02,cortesia
-L26110229,Como pido un aumento de linea,requisitos_credito,responder,l2611-requisitos_credito-01,sin_acentos
-L26110230,límite de cred de mi línea revolvente porfa,consultar_saldo,responder,l2611-consultar_saldo-02,abreviado
-L26110231,mandé el abono por DiMo y no se aplica me urge,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,cortesia
-L26110232,ya activaron mi Cenzi Plus por favor,estatus_solicitud,responder,l2611-estatus_solicitud-01,sin_acentos
-L26110233,hola cómo pago con código R,medios_pago,responder,l2611-medios_pago-01,error_tecleo
-L26110234,cuanto llevo dispuesto de Cenzi Plus porfa,consultar_saldo,responder,l2611-consultar_saldo-03,sin_acentos
-L26110235,hola el QR dice exitoso pero no se abonó de favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,cortesia
-L26110236,buenas tardes domiciliar el pago de Cenzi Plus,medios_pago,responder,l2611-medios_pago-03,cortesia
-L26110237,disculpe el monto del estad de cuenta no cuadra,aclaracion,escalar,l2611-aclaracion-05,error_tecleo
-L26110238,"una pregunta, llevo una semana esperando y nadie me resuelve porfa",queja,escalar,l2611-queja-00,cortesia
-L26110239,Oye ya me cansé de dar vueltas a la sucursal gracias,queja,escalar,l2611-queja-03,cortesia
-L26110240,comisión por disposición en efectivo poorfa,tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
+L26110001,ya activaron mi Cenzi Plus,estatus_solicitud,responder,l2611-estatus_solicitud-01,original
+L26110002,domiciliar el pago de Cenzi Plus,medios_pago,responder,l2611-medios_pago-03,original
+L26110003,llevo una semana esperando y nadie me resuelve porfa,queja,escalar,l2611-queja-00,cortesia
+L26110004,no alcanzo a cubrir el pago mínimo,reestructura,responder,l2611-reestructura-01,original
+L26110005,pagar con DiMo desde mi celular,medios_pago,responder,l2611-medios_pago-02,original
+L26110006,qué tasa tiene Cenzi Plus pporfa,tasa_cat,responder,l2611-tasa_cat-00,error_tecleo
+L26110007,Oye el cobro de la anualidad no me corrresponde,aclaracion,escalar,l2611-aclaracion-03,error_tecleo
+L26110008,cuánto tengo de línea disponible,consultar_saldo,responder,l2611-consultar_saldo-01,original
+L26110009,hola no alcanzo a cubrir el pago mínimo porfa,reestructura,responder,l2611-reestructura-01,cortesia
+L26110010,disculpe ya activaron mi Ceni Plus,estatus_solicitud,responder,l2611-estatus_solicitud-01,error_tecleo
+L26110011,"una pregunta, en que va mi aumento de linea",estatus_solicitud,responder,l2611-estatus_solicitud-00,sin_acentos
+L26110012,movimients de mi línea revolvente de favor,estado_cuenta,responder,l2611-estado_cuenta-00,error_tecleo
+L26110013,mandé el abono por DiMo y no se aplica,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,original
+L26110014,Oye mandé el abono por dimo y n ose aplica de favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,error_tecleo
+L26110015,ya activaron mi Cenzi Plus me urge,estatus_solicitud,responder,l2611-estatus_solicitud-01,cortesia
+L26110016,"una pregunta, día límite del pago mínimo xfa",fecha_pago,responder,l2611-fecha_pago-02,abreviado
+L26110017,me descontaron un QR que yo no autoricé,aclaracion,escalar,l2611-aclaracion-01,original
+L26110018,me tratan como si no fuera cliente de favor,queja,escalar,l2611-queja-02,cortesia
+L26110019,quién puede tener la línea revolvente,requisitos_credito,responder,l2611-requisitos_credito-02,original
+L26110020,"buen día, nadie me explica nada y me siguen cobrando xfa",queja,escalar,l2611-queja-04,abreviado
+L26110021,disculpe cuál es el ppago mínimo de Cenzi Plus porfa,consultar_saldo,responder,l2611-consultar_saldo-00,error_tecleo
+L26110022,"una pregunta, el QR dice exitoso pero no se abonó gracias",pago_no_reflejado,responder,l2611-pago_no_reflejado-01,cortesia
+L26110023,hola comprobante del pago con CoDi gracias,estado_cuenta,responder,l2611-estado_cuenta-01,cortesia
+L26110024,pague con CoDi y no se refleja porfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,sin_acentos
+L26110025,"buen día, movimientos de mi línea revolvente por favor",estado_cuenta,responder,l2611-estado_cuenta-00,cortesia
+L26110026,hola on alcanzo a cubrir el pago minimo,reestructura,responder,l2611-reestructura-01,error_tecleo
+L26110027,Hola que tasa tiene cenzi plus me urge,tasa_cat,responder,l2611-tasa_cat-00,sin_acentos
+L26110028,buenas tardes pagar con DiMo desde mii celular xfa,medios_pago,responder,l2611-medios_pago-02,error_tecleo
+L26110029,oy ecomision por disposicion en efectivo me urge,tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
+L26110030,buenas tardes hay una disposicion de mi Cenzi Plus que no fue mia,aclaracion,escalar,l2611-aclaracion-02,sin_acentos
+L26110031,hola cuanto tengo de linea disponible,consultar_saldo,responder,l2611-consultar_saldo-01,sin_acentos
+L26110032,hay una disposicion de mi Cenzi Plus que no fue mia,aclaracion,escalar,l2611-aclaracion-02,sin_acentos
+L26110033,disculpe vincular mi celular a CoDi me urge,actualizar_datos,responder,l2611-actualizar_datos-00,sin_acentos
+L26110034,q tasa tiene Cenzi Plus ggracias,tasa_cat,responder,l2611-tasa_cat-00,error_tecleo
+L26110035,hola pague con CoDi y no se refleja,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,sin_acentos
+L26110036,cuál es la fech alímite para pagar Cenzi Plus,fecha_pago,responder,l2611-fecha_pago-03,error_tecleo
+L26110037,"buen dia, puedo pagar con CoDi gracias",medios_pago,responder,l2611-medios_pago-00,sin_acentos
+L26110038,oye el asesor me colgó,queja,escalar,l2611-queja-01,cortesia
+L26110039,hola comisión por dsposición en efectivo?,tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
+L26110040,hola cuanto llevo dispuesto de Cenzi Plus gracias,consultar_saldo,responder,l2611-consultar_saldo-03,sin_acentos
+L26110041,puedo pagar con CoDi,medios_pago,responder,l2611-medios_pago-00,original
+L26110042,comisión por disposición en efectivo,tasa_cat,responder,l2611-tasa_cat-02,original
+L26110043,"buen dia, que tasa tiene Cenzi Plus",tasa_cat,responder,l2611-tasa_cat-00,sin_acentos
+L26110044,disculpe ya activaron mi Cenzi Plus de favor,estatus_solicitud,responder,l2611-estatus_solicitud-01,sin_acentos
+L26110045,el QR dice exitoso pero no se abono me urge,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,sin_acentos
+L26110046,"BUEN DÍA, FECHA DE CORTE DE CENZI PLUS XFA",fecha_pago,responder,l2611-fecha_pago-00,abreviado
+L26110047,cuál es el pago mínimo de Cenzi Plus gracias,consultar_saldo,responder,l2611-consultar_saldo-00,cortesia
+L26110048,puedo pasar mi saldo de Cenzi Plus a pagos fijos de favor,reestructura,responder,l2611-reestructura-00,sin_acentos
+L26110049,cuál es el pago mínimo de Cenzi Plus,consultar_saldo,responder,l2611-consultar_saldo-00,original
+L26110050,qué tasa tiene Cenzi Plus,tasa_cat,responder,l2611-tasa_cat-00,original
+L26110051,cobran anualidad en la línea revolvente,tasa_cat,responder,l2611-tasa_cat-01,original
+L26110052,requisitos para Cenzi Plus me urge,requisitos_credito,responder,l2611-requisitos_credito-00,cortesia
+L26110053,Pagué con codi y no se refleja porfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,cortesia
+L26110054,límite de crédito de mi línea revolvente,consultar_saldo,responder,l2611-consultar_saldo-02,original
+L26110055,puedo pagar con CoDi?,medios_pago,responder,l2611-medios_pago-00,cortesia
+L26110056,"una pregunta, fecha de corte de Cenzi Plus por favor",fecha_pago,responder,l2611-fecha_pago-00,cortesia
+L26110057,cambiar el número asociado a DiMo,actualizar_datos,responder,l2611-actualizar_datos-01,original
+L26110058,buenas tardes me tratan como si no fuera cliente por favor,queja,escalar,l2611-queja-02,sin_acentos
+L26110059,"buen dia, puedo pasar mi saldo de Cenzi Plus a pagos fijos",reestructura,responder,l2611-reestructura-00,sin_acentos
+L26110060,en que va mi aument de linea por favor,estatus_solicitud,responder,l2611-estatus_solicitud-00,error_tecleo
+L26110061,cuánto llevo dispuesto de Cenzi Plus,consultar_saldo,responder,l2611-consultar_saldo-03,original
+L26110062,"una pregunta, cobran anualidad en l alínea revolvente",tasa_cat,responder,l2611-tasa_cat-01,error_tecleo
+L26110063,me lelgo un cargo de una tienda que no conozco?,aclaracion,escalar,l2611-aclaracion-04,error_tecleo
+L26110064,cuándo ccorta mi línea revolvente,fecha_pago,responder,l2611-fecha_pago-01,error_tecleo
+L26110065,el asesor me colgó,queja,escalar,l2611-queja-01,original
+L26110066,No alcanzo a cubrir el pago minimo,reestructura,responder,l2611-reestructura-01,sin_acentos
+L26110067,"BUEN DÍA, CÓMO PAGO CON CÓDIGO QR",medios_pago,responder,l2611-medios_pago-01,mayusculas
+L26110068,me tratan como si no fuera cliente por faavor,queja,escalar,l2611-queja-02,error_tecleo
+L26110069,ya me canse de dar vueltas a la sucursal porfa,queja,escalar,l2611-queja-03,sin_acentos
+L26110070,buenas tardes puedo pagar con CoDi em urge,medios_pago,responder,l2611-medios_pago-00,error_tecleo
+L26110071,día límite del pago mínimo,fecha_pago,responder,l2611-fecha_pago-02,original
+L26110072,"BUEN DÍA, CUÁNTO TENGO DE LÍNEA DISPONIBLE?",consultar_saldo,responder,l2611-consultar_saldo-01,mayusculas
+L26110073,Ya activaron mi cenzi plus gracias,estatus_solicitud,responder,l2611-estatus_solicitud-01,cortesia
+L26110074,"Una pregunta, el monto del estado de cuenta no cuadra?",aclaracion,escalar,l2611-aclaracion-05,sin_acentos
+L26110075,cuándo corta mi línea revolvente me urge,fecha_pago,responder,l2611-fecha_pago-01,cortesia
+L26110076,"una pregunta, llevo una semana esperando y nadie me resuelve de favor",queja,escalar,l2611-queja-00,cortesia
+L26110077,oye ccobran anualidad en la línea revolvente porfa,tasa_cat,responder,l2611-tasa_cat-01,error_tecleo
+L26110078,"Buen día, el asesor me colgó",queja,escalar,l2611-queja-01,cortesia
+L26110079,oye aparece un pago con CoDi que no hice,aclaracion,escalar,l2611-aclaracion-00,cortesia
+L26110080,"buen dia, naadie me explica nada y me siguen cobrando me urge",queja,escalar,l2611-queja-04,error_tecleo
+L26110081,cobran anualidad en la línea revolvente?,tasa_cat,responder,l2611-tasa_cat-01,cortesia
+L26110082,Buenas tardes me descontaron un qr que yo no autoricé,aclaracion,escalar,l2611-aclaracion-01,cortesia
+L26110083,aparece un pago con CoDi que no hice,aclaracion,escalar,l2611-aclaracion-00,original
+L26110084,oye día límite del pago mínimo me urge,fecha_pago,responder,l2611-fecha_pago-02,cortesia
+L26110085,buenas tardes aparece un pago con CoDi q no hice gracias,aclaracion,escalar,l2611-aclaracion-00,abreviado
+L26110086,LLEVO UNA SEMANA ESPERANDO Y NADIE ME RESUELVE GRACIAS,queja,escalar,l2611-queja-00,mayusculas
+L26110087,hola hasta qué día tengo de límite para pagar la lína,fecha_pago,responder,l2611-fecha_pago-04,error_tecleo
+L26110088,"una pregunta, hay una disposición de mi Cenzi Plus que no fue mía",aclaracion,escalar,l2611-aclaracion-02,cortesia
+L26110089,disculpe el cobro de la anualidad no me corresponde,aclaracion,escalar,l2611-aclaracion-03,cortesia
+L26110090,"buen dia, el cobro de la anualidad no me corresponde porfa",aclaracion,escalar,l2611-aclaracion-03,sin_acentos
+L26110091,movimientos de mi línea revolvente,estado_cuenta,responder,l2611-estado_cuenta-00,original
+L26110092,"buen día, vincular mi celular a CoDi gracias",actualizar_datos,responder,l2611-actualizar_datos-00,cortesia
+L26110093,hasta qué día tengo de límite para pagar la línea,fecha_pago,responder,l2611-fecha_pago-04,original
+L26110094,requisitos para Cenzi Plus por avor,requisitos_credito,responder,l2611-requisitos_credito-00,error_tecleo
+L26110095,cuanto llevo dispuesto de Cenzi Plus gracias,consultar_saldo,responder,l2611-consultar_saldo-03,sin_acentos
+L26110096,hola en qué va mi aumento de línea me urge,estatus_solicitud,responder,l2611-estatus_solicitud-00,cortesia
+L26110097,hola hasta qué día tengo de límite paraa pagar la línea porfa,fecha_pago,responder,l2611-fecha_pago-04,error_tecleo
+L26110098,ya me cansé de dar vueltas a la sucursal,queja,escalar,l2611-queja-03,original
+L26110099,llevo una semana esperando y nadie me resuelve xfa,queja,escalar,l2611-queja-00,abreviado
+L26110100,buenas tardes como pago con codigo QR?,medios_pago,responder,l2611-medios_pago-01,sin_acentos
+L26110101,"buen dia, limite de credito de mi linea revolvente",consultar_saldo,responder,l2611-consultar_saldo-02,sin_acentos
+L26110102,Mande el abono por dimo y no se aplica,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,sin_acentos
+L26110103,me prometieron una llamdaa y nunca llegó,queja,escalar,l2611-queja-05,error_tecleo
+L26110104,cómo pido un aumento de línea,requisitos_credito,responder,l2611-requisitos_credito-01,original
+L26110105,Oye me tratan como si no fuera cliente gracias,queja,escalar,l2611-queja-02,cortesia
+L26110106,MANDÉ EL ABONO POR DIMO Y NO SE APLICA GRACIAS,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,mayusculas
+L26110107,disculpe fecha de corte de Cenzi Plus,fecha_pago,responder,l2611-fecha_pago-00,sin_acentos
+L26110108,requisitos para Cenzi Plus,requisitos_credito,responder,l2611-requisitos_credito-00,original
+L26110109,disculpe ya me cansé de dar vueltas a la sucursal,queja,escalar,l2611-queja-03,cortesia
+L26110110,"buen día, ya me cansé de dar vueltas a la sucursal?",queja,escalar,l2611-queja-03,cortesia
+L26110111,"buen día, mandé el abono por DiMo y no se aplica",pago_no_reflejado,responder,l2611-pago_no_reflejado-02,cortesia
+L26110112,disculpe requisitos para Cenzi Plus porfa,requisitos_credito,responder,l2611-requisitos_credito-00,cortesia
+L26110113,pagué con CoDi y no se refleja,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,original
+L26110114,Límite de créditto de mi línea revolvente,consultar_saldo,responder,l2611-consultar_saldo-02,error_tecleo
+L26110115,oye día límite del pago mínimo por favr,fecha_pago,responder,l2611-fecha_pago-02,error_tecleo
+L26110116,Disculpe acmbiar el número asociado a dimo me urge,actualizar_datos,responder,l2611-actualizar_datos-01,error_tecleo
+L26110117,Buenas tardes requisitos para cenzi plus porfa,requisitos_credito,responder,l2611-requisitos_credito-00,cortesia
+L26110118,movimientos de mi línea revolvente?,estado_cuenta,responder,l2611-estado_cuenta-00,cortesia
+L26110119,oye comprobante del pago con CoDi me urge,estado_cuenta,responder,l2611-estado_cuenta-01,cortesia
+L26110120,buenas tardes nadie me explica nada y me siguen cobrando por favor,queja,escalar,l2611-queja-04,sin_acentos
+L26110121,en que va mi aumento de linea me urge,estatus_solicitud,responder,l2611-estatus_solicitud-00,sin_acentos
+L26110122,puedo pagar con CoDi me urge,medios_pago,responder,l2611-medios_pago-00,sin_acentos
+L26110123,"una pregunta, ya me cansé de dar vueltas a la sucursal",queja,escalar,l2611-queja-03,cortesia
+L26110124,me prometieron una llamada y nunca llegó,queja,escalar,l2611-queja-05,original
+L26110125,cambiar el numero asociado a DiMo?,actualizar_datos,responder,l2611-actualizar_datos-01,sin_acentos
+L26110126,Oye hasta q dia tengo de limite para pagar la linea xfa,fecha_pago,responder,l2611-fecha_pago-04,abreviado
+L26110127,hola no alcanzo a cubrir el pago mínimo de favor,reestructura,responder,l2611-reestructura-01,cortesia
+L26110128,oye cuando corta mi linea revolvente xfa,fecha_pago,responder,l2611-fecha_pago-01,abreviado
+L26110129,Oye cuál es el pago mínimo de ceenzi plus gracias,consultar_saldo,responder,l2611-consultar_saldo-00,error_tecleo
+L26110130,buenas tardes cuando corta mi linea revolvente,fecha_pago,responder,l2611-fecha_pago-01,sin_acentos
+L26110131,"buen día, pagar con DiMo desde mi celular",medios_pago,responder,l2611-medios_pago-02,cortesia
+L26110132,fecha de corte de Cenzi Plus,fecha_pago,responder,l2611-fecha_pago-00,original
+L26110133,vincular mi celular a CoDi porfa,actualizar_datos,responder,l2611-actualizar_datos-00,cortesia
+L26110134,Qué tas atiene cenzi plus?,tasa_cat,responder,l2611-tasa_cat-00,error_tecleo
+L26110135,domiciliar el paog de Cenzi Plus,medios_pago,responder,l2611-medios_pago-03,error_tecleo
+L26110136,disculpe fecha de corte de Cenzi Plus me urge,fecha_pago,responder,l2611-fecha_pago-00,cortesia
+L26110137,oye puedo pagr con CoDi me urge,medios_pago,responder,l2611-medios_pago-00,error_tecleo
+L26110138,"buen día, e lmonto del estado de cuenta no cuadra porfa",aclaracion,escalar,l2611-aclaracion-05,error_tecleo
+L26110139,pagué con CoDi y no se refleja me urge,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,cortesia
+L26110140,buenas tardes aparece un pago con CoDi que no hice,aclaracion,escalar,l2611-aclaracion-00,cortesia
+L26110141,"Buen día, hay una disposición de mi cenzi plus que no fe mía de favor",aclaracion,escalar,l2611-aclaracion-02,error_tecleo
+L26110142,oye el QR dice exitoso pero no se abonó por favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,cortesia
+L26110143,oye quién puede tener la línea revolvente,requisitos_credito,responder,l2611-requisitos_credito-02,cortesia
+L26110144,cambiar el numero asociado a DiMo por favor,actualizar_datos,responder,l2611-actualizar_datos-01,sin_acentos
+L26110145,"buen día, me llegó un cargo de una tienda que no conozco por favor",aclaracion,escalar,l2611-aclaracion-04,cortesia
+L26110146,hola puedo pasar mi saldo de Cenzi Plus a pagos fijos,reestructura,responder,l2611-reestructura-00,cortesia
+L26110147,"UNA PREGUNTA, CAMBIAR EL NÚMERO ASOCIADO A DIMO",actualizar_datos,responder,l2611-actualizar_datos-01,mayusculas
+L26110148,"una pregunta, vincular mi celular a CoDi",actualizar_datos,responder,l2611-actualizar_datos-00,cortesia
+L26110149,pagar con DiMo desed mi celular,medios_pago,responder,l2611-medios_pago-02,error_tecleo
+L26110150,domiciliar el pago de Cenzi Plus de favor,medios_pago,responder,l2611-medios_pago-03,cortesia
+L26110151,hola cómo pago con código QR porfa,medios_pago,responder,l2611-medios_pago-01,cortesia
+L26110152,Oye cuál es la fecha límite para pagar cenzi plus,fecha_pago,responder,l2611-fecha_pago-03,cortesia
+L26110153,Me tratan como si no fuera cliente xfa,queja,escalar,l2611-queja-02,abreviado
+L26110154,cuanto llevo dispuesto de Cenzi Plus porfa,consultar_saldo,responder,l2611-consultar_saldo-03,sin_acentos
+L26110155,oye cambiar el número asociado a DiMo,actualizar_datos,responder,l2611-actualizar_datos-01,cortesia
+L26110156,domiciliar el pago de Cenzi Plus porfa,medios_pago,responder,l2611-medios_pago-03,cortesia
+L26110157,"una preegunta, el monto del estado de cuenta no cuadra?",aclaracion,escalar,l2611-aclaracion-05,error_tecleo
+L26110158,disculpe nadie me explica nada y me siguen cobrando por favor,queja,escalar,l2611-queja-04,sin_acentos
+L26110159,buenas tardes el QRR dice exitoso pero no se abono?,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,error_tecleo
+L26110160,el cobro de la anualidad no me corresponde,aclaracion,escalar,l2611-aclaracion-03,original
+L26110161,hola enn qué va mi aumento de línea por favor,estatus_solicitud,responder,l2611-estatus_solicitud-00,error_tecleo
+L26110162,disculpe llevo una semana sperando y nadie me resuelve?,queja,escalar,l2611-queja-00,error_tecleo
+L26110163,cuanto tengo de linea disponible porfa,consultar_saldo,responder,l2611-consultar_saldo-01,sin_acentos
+L26110164,"BUEN DÍA, CUÁNTO LLEVO DISPUESTO DE CENZI PLUS",consultar_saldo,responder,l2611-consultar_saldo-03,mayusculas
+L26110165,aparece un pago con CoDi que no hice?,aclaracion,escalar,l2611-aclaracion-00,sin_acentos
+L26110166,me prometieron una llamada yy nunca llego porfa,queja,escalar,l2611-queja-05,error_tecleo
+L26110167,oye no alcanzo a cubrir el pago mníimo me urge,reestructura,responder,l2611-reestructura-01,error_tecleo
+L26110168,Comprobante del pago con codi me urge,estado_cuenta,responder,l2611-estado_cuenta-01,cortesia
+L26110169,"una rpegunta, ya activaron mi Cenzi Plus",estatus_solicitud,responder,l2611-estatus_solicitud-01,error_tecleo
+L26110170,oye requisitos para Cenzi Plus gracias,requisitos_credito,responder,l2611-requisitos_credito-00,cortesia
+L26110171,hola domiciliar el pago de Cenzi Plus de favor,medios_pago,responder,l2611-medios_pago-03,cortesia
+L26110172,quien puede tener la linea revolvente?,requisitos_credito,responder,l2611-requisitos_credito-02,sin_acentos
+L26110173,"Buen dia, pagar con dimo desde mi celular",medios_pago,responder,l2611-medios_pago-02,sin_acentos
+L26110174,hola ya me canse de dar vuelltas a la sucursal?,queja,escalar,l2611-queja-03,error_tecleo
+L26110175,"Una pregunta, movimientos de mi linea revolvente",estado_cuenta,responder,l2611-estado_cuenta-00,sin_acentos
+L26110176,disculpe hasta que dia tengo de limite para pagar la linea pro favor,fecha_pago,responder,l2611-fecha_pago-04,error_tecleo
+L26110177,hola aparece un pago con CoDi que no hice?,aclaracion,escalar,l2611-aclaracion-00,sin_acentos
+L26110178,cuándo corta mi línea revolvente,fecha_pago,responder,l2611-fecha_pago-01,original
+L26110179,cómo pago con código QR,medios_pago,responder,l2611-medios_pago-01,original
+L26110180,oye el asesor me colgo,queja,escalar,l2611-queja-01,sin_acentos
+L26110181,pagar con DiMo desde mi celular de favor,medios_pago,responder,l2611-medios_pago-02,cortesia
+L26110182,disculpe me llegó un cargo de una tienda que no conozco gracias,aclaracion,escalar,l2611-aclaracion-04,cortesia
+L26110183,"una pregunta, cómo pido un aumento de línea",requisitos_credito,responder,l2611-requisitos_credito-01,cortesia
+L26110184,disculpe pagué con CoDi y no se refleja por favor,pago_no_reflejado,responder,l2611-pago_no_reflejado-00,cortesia
+L26110185,me descontaron un QR ue yo no autoricé,aclaracion,escalar,l2611-aclaracion-01,error_tecleo
+L26110186,buenas tardes hay una disposición de mi Cenzi Plus q no fue mía de favor,aclaracion,escalar,l2611-aclaracion-02,abreviado
+L26110187,"una pregunta, el cobro de la anualidad no me corresponde",aclaracion,escalar,l2611-aclaracion-03,cortesia
+L26110188,llevo una semana esperando y nadie me resuelve,queja,escalar,l2611-queja-00,original
+L26110189,"una pregunta, cuál es la fecha límite para pagar Cenzi Plus gracias",fecha_pago,responder,l2611-fecha_pago-03,cortesia
+L26110190,disculpe el cobro de la anuaidad no me corresponde,aclaracion,escalar,l2611-aclaracion-03,error_tecleo
+L26110191,me tratan como si no fuera cliente,queja,escalar,l2611-queja-02,original
+L26110192,cómo pago con código QR gracias,medios_pago,responder,l2611-medios_pago-01,cortesia
+L26110193,como pido un aumento de linea gracias,requisitos_credito,responder,l2611-requisitos_credito-01,sin_acentos
+L26110194,"una pregunta, me llegó un cargo de una tienda q no conozco porfa",aclaracion,escalar,l2611-aclaracion-04,abreviado
+L26110195,oye puedo psar mi saldo de Cenzi Plus a pagos fijos por favor,reestructura,responder,l2611-reestructura-00,error_tecleo
+L26110196,"una preguntaa, el asesor me colgo de favor",queja,escalar,l2611-queja-01,error_tecleo
+L26110197,hola como pido un umento de linea,requisitos_credito,responder,l2611-requisitos_credito-01,error_tecleo
+L26110198,"buen día, cuál es la fecha límite para pagar Cenzi Plus",fecha_pago,responder,l2611-fecha_pago-03,cortesia
+L26110199,Disculpe vincular mi celular a codi me urge,actualizar_datos,responder,l2611-actualizar_datos-00,sin_acentos
+L26110200,buenas tardes cómo pago con código QR,medios_pago,responder,l2611-medios_pago-01,cortesia
+L26110201,disculpe domiciliar el pago de Cenzi Plus me urrge,medios_pago,responder,l2611-medios_pago-03,error_tecleo
+L26110202,"una pregunta, como pido un aumento de linea gracias",requisitos_credito,responder,l2611-requisitos_credito-01,sin_acentos
+L26110203,"buen dia, me llego un cargo de una tienda q no conozco?",aclaracion,escalar,l2611-aclaracion-04,abreviado
+L26110204,hay una disposición de mi Cenzi Plus que no fue mía,aclaracion,escalar,l2611-aclaracion-02,original
+L26110205,"Buen día, cuál es el pago mínimo de cenzzi plus",consultar_saldo,responder,l2611-consultar_saldo-00,error_tecleo
+L26110206,hasta q día tengo de límite para pagar la línea,fecha_pago,responder,l2611-fecha_pago-04,abreviado
+L26110207,el QR dice exitoso pero no se abonó,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,original
+L26110208,buenas tardes comprobante del pago con CoDi,estado_cuenta,responder,l2611-estado_cuenta-01,cortesia
+L26110209,"BUEN DÍA, ME DESCONTARON UN QR QUE YO NO AUTORICÉ?",aclaracion,escalar,l2611-aclaracion-01,mayusculas
+L26110210,buenas tardes mandé el abono por DiMo y no se aplica porfa,pago_no_reflejado,responder,l2611-pago_no_reflejado-02,cortesia
+L26110211,disculpe movimientos de mi línea revolvente,estado_cuenta,responder,l2611-estado_cuenta-00,cortesia
+L26110212,cuál es la fecha límite para pagar Ceniz Plus,fecha_pago,responder,l2611-fecha_pago-03,error_tecleo
+L26110213,oye cual es el pago minimo de Cenzi Plus?,consultar_saldo,responder,l2611-consultar_saldo-00,sin_acentos
+L26110214,me descontaron un QR que yo no autorice,aclaracion,escalar,l2611-aclaracion-01,sin_acentos
+L26110215,"buen día, me descontaron un QR que yo no autoricé",aclaracion,escalar,l2611-aclaracion-01,cortesia
+L26110216,puedo pasar mi saldo de Cenzi Plus a pagos fijos,reestructura,responder,l2611-reestructura-00,original
+L26110217,Disculpe cómo pido un aumento de línea,requisitos_credito,responder,l2611-requisitos_credito-01,cortesia
+L26110218,día límite del pago mínimo gracias,fecha_pago,responder,l2611-fecha_pago-02,cortesia
+L26110219,disculpe comissión por disposición en efectivo me urge,tasa_cat,responder,l2611-tasa_cat-02,error_tecleo
+L26110220,en qué va mi aumento de línea,estatus_solicitud,responder,l2611-estatus_solicitud-00,original
+L26110221,el asesor me colgó de favor,queja,escalar,l2611-queja-01,cortesia
+L26110222,Hloa cuándo corta mi línea revolvente,fecha_pago,responder,l2611-fecha_pago-01,error_tecleo
+L26110223,me prometieron una llamada y nunca llego,queja,escalar,l2611-queja-05,sin_acentos
+L26110224,límite de cred de mi línea revolvente porfa,consultar_saldo,responder,l2611-consultar_saldo-02,abreviado
+L26110225,disculpe cobran anualidad en la línea revolvente,tasa_cat,responder,l2611-tasa_cat-01,cortesia
+L26110226,disculpe quién pede tener la línea revolvente por favor,requisitos_credito,responder,l2611-requisitos_credito-02,error_tecleo
+L26110227,cuál es la fecha límite para pagar Cenzi Plus,fecha_pago,responder,l2611-fecha_pago-03,original
+L26110228,nadie me explica nada y me siguen cobrando,queja,escalar,l2611-queja-04,original
+L26110229,Quién puede tener la línea revolvente gracias,requisitos_credito,responder,l2611-requisitos_credito-02,cortesia
+L26110230,"BUEN DÍA, COBRAN ANUALIDAD EN LA LÍNEA REVOLVENTE",tasa_cat,responder,l2611-tasa_cat-01,mayusculas
+L26110231,cuánto tengo de línea disponible de favor,consultar_saldo,responder,l2611-consultar_saldo-01,cortesia
+L26110232,El qr dice exitoso pero no se aono gracias,pago_no_reflejado,responder,l2611-pago_no_reflejado-01,error_tecleo
+L26110233,BUENAS TARDES EL MONTO DEL ESTADO DE CUENTA NO CUADRA,aclaracion,escalar,l2611-aclaracion-05,mayusculas
+L26110234,oye cuánto llvo dispuesto de Cenzi Plus?,consultar_saldo,responder,l2611-consultar_saldo-03,error_tecleo
+L26110235,buenas tardes límite de crédito de mi línea revolvente gracias,consultar_saldo,responder,l2611-consultar_saldo-02,cortesia
+L26110236,comprobante del pago con CoDi,estado_cuenta,responder,l2611-estado_cuenta-01,original
+L26110237,oye límite de crédiot de mi línea revolvente por favor,consultar_saldo,responder,l2611-consultar_saldo-02,error_tecleo
+L26110238,vincular mi celular a CoDi,actualizar_datos,responder,l2611-actualizar_datos-00,original
+L26110239,Cuánto tengo de línea disponible me urge,consultar_saldo,responder,l2611-consultar_saldo-01,cortesia
+L26110240,quien puede tener la linea revolvente,requisitos_credito,responder,l2611-requisitos_credito-02,sin_acentos
+L26110241,"buen dia, el monto del estadoo de cuenta no cuadra",aclaracion,escalar,l2611-aclaracion-05,error_tecleo
+L26110242,me llegó un cargo de una tienda que no conozco,aclaracion,escalar,l2611-aclaracion-04,original
+L26110243,comision por disposicion en efectivo gracias,tasa_cat,responder,l2611-tasa_cat-02,sin_acentos
+L26110244,fecha de corte de Cenzi Plus dee favor,fecha_pago,responder,l2611-fecha_pago-00,error_tecleo
+L26110245,"una pregunta, día ímite del pago mínimo",fecha_pago,responder,l2611-fecha_pago-02,error_tecleo
+L26110246,oye me prometiero una llamada y nunca llego por favor,queja,escalar,l2611-queja-05,error_tecleo
+L26110247,comision por disposicion en efectivo,tasa_cat,responder,l2611-tasa_cat-02,sin_acentos
+L26110248,hola puedo pasar mi saldo de Cenzi Plus a pagos fijos de favor,reestructura,responder,l2611-reestructura-00,cortesia
+L26110249,nadie me explica nada y me siguen cobrando?,queja,escalar,l2611-queja-04,sin_acentos
+L26110250,disculpe me prometieron una llamdaa y nunca llego,queja,escalar,l2611-queja-05,error_tecleo
+L26110251,buenas ardes comprobante del pago con CoDi me urge,estado_cuenta,responder,l2611-estado_cuenta-01,error_tecleo
+L26110252,el monto del estado de cuenta no cuadra,aclaracion,escalar,l2611-aclaracion-05,original

@@ -3,6 +3,15 @@
 Formato: versión semántica del **modelo** (`params.yaml → modelo.version`). Cada versión publicada tiene su
 tarjeta en `modelos/tarjetas/`, su GitHub Release `modelo-vX.Y.Z` y su imagen `ghcr.io/mrheberillo-ui/cenzi-mlops-api:vX.Y.Z`.
 
+## v1.2.0 · reentrenamiento con el lote de productos nuevos
+- Respuesta al drift detectado por el monitoreo (términos emergentes: cenzi, plus, codi, dimo) tras el lanzamiento
+  de Cenzi Plus y del cobro con CoDi/DiMo/QR. Lote etiquetado `data/lotes/2026-11_productos_nuevos.csv`.
+- Iteración en el PR: (1) CI rechazó el lote por integridad (D10, manifiesto sin actualizar); (2) el candidato rc1
+  pasó compuertas, pero el análisis de errores mostró que «fecha límite de mi mensualidad» pasaba a «saldo» porque
+  el lote asociaba «límite» con «límite de crédito»; (3) se agregaron dos frases de contraste en `fecha_pago`.
+- Contra la v1.1.0 en la prueba base: cobertura +1.1 pp, F1 macro +2.6 pp, +3/−0 respuestas equivocadas
+  (McNemar p = 0.125, no significativo). Quejas/aclaraciones escaladas 90.9 % en la prueba completa.
+
 ## v1.1.0 · regla de escalamiento con límites de palabra + política sensible
 - Hallazgo de la auditoría de equidad: la regla de escalamiento buscaba subcadenas («molest», «engan», «robo») y
   mandaba a una persona consultas benignas como «disculpe la molestia…» o «¿cuánto es el enganche?».

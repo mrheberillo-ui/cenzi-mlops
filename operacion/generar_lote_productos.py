@@ -29,7 +29,9 @@ ACCION = {"aclaracion": "escalar", "queja": "escalar"}
 LOTE = {
     "consultar_saldo": ["cuál es el pago mínimo de Cenzi Plus", "cuánto tengo de línea disponible",
                         "límite de crédito de mi línea revolvente", "cuánto llevo dispuesto de Cenzi Plus"],
-    "fecha_pago": ["fecha de corte de Cenzi Plus", "cuándo corta mi línea revolvente", "día límite del pago mínimo"],
+    "fecha_pago": ["fecha de corte de Cenzi Plus", "cuándo corta mi línea revolvente", "día límite del pago mínimo",
+                   # contraste agregado tras el análisis de errores de la v1.2.0-rc1 («límite» ≠ límite de crédito)
+                   "cuál es la fecha límite para pagar Cenzi Plus", "hasta qué día tengo de límite para pagar la línea"],
     "medios_pago": ["puedo pagar con CoDi", "cómo pago con código QR", "pagar con DiMo desde mi celular",
                     "domiciliar el pago de Cenzi Plus"],
     "pago_no_reflejado": ["pagué con CoDi y no se refleja", "el QR dice exitoso pero no se abonó",
