@@ -1,0 +1,8 @@
+# Pipeline de entrenamiento, pruebas y análisis (CI)
+-r requirements.txt
+pyyaml==6.0.3
+pytest==9.1.1
+httpx2==2.13.1
+ruff==0.16.9
+mlflow==3.18.0
+requests==2.34.2

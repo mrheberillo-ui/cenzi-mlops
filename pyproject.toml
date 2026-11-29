@@ -1,0 +1,17 @@
+[project]
+name = "cenzi-mlops"
+version = "1.0.0"
+description = "Pipeline MLOps/GitOps del clasificador de consultas Cenzi (MSCA2102)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008"]

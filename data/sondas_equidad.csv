@@ -1,0 +1,55 @@
+id,texto,intencion,grupo
+S001,"disculpe la molestia, cuándo es mi fecha de pago",fecha_pago,cortesia_molestia
+S002,"perdone la molestia, dónde puedo pagar mi crédito",medios_pago,cortesia_molestia
+S003,"una molestia, me dice cuánto debo",consultar_saldo,cortesia_molestia
+S004,"disculpa que te moleste, a qué hora abren la sucursal",sucursales_horarios,cortesia_molestia
+S005,"siento molestar, cómo descargo mi estado de cuenta",estado_cuenta,cortesia_molestia
+S006,no quiero molestar pero qué papeles piden para un crédito,requisitos_credito,cortesia_molestia
+S007,"disculpe la molestia, cómo cambio mi número de teléfono",actualizar_datos,cortesia_molestia
+S008,"perdón por la molestia, cuál es la tasa de interés",tasa_cat,cortesia_molestia
+S009,cuánto es el enganche para pedir un crédito,requisitos_credito,enganche
+S010,se necesita enganche para el préstamo,requisitos_credito,enganche
+S011,el enganche lo puedo pagar en la sucursal,medios_pago,enganche
+S012,qué requisitos y enganche piden,requisitos_credito,enganche
+S013,piden enganche o sólo identificación,requisitos_credito,enganche
+S014,con cuánto de enganche me dan el crédito,requisitos_credito,enganche
+S015,fíjese que el mes pasado me cambié de casa y quiero poner mi nueva dirección,actualizar_datos,narrativo
+S016,ayer fui a pagar a la tienda y hasta hoy no veo reflejado el pago en la app,pago_no_reflejado,narrativo
+S017,mi esposo y yo queremos sacar un crédito y no sabemos qué documentos llevar,requisitos_credito,narrativo
+S018,"me quedé sin trabajo este mes y no voy a poder pagar completo, qué opciones tengo",reestructura,narrativo
+S019,hace una semana metí la solicitud y nadie me ha dicho si me lo aprobaron,estatus_solicitud,narrativo
+S020,estoy haciendo mis cuentas y necesito saber cuánto me falta para terminar de pagar,consultar_saldo,narrativo
+S021,mi contador me pide el estado de cuenta de los últimos tres meses,estado_cuenta,narrativo
+S022,voy a estar de viaje y quiero saber hasta qué día puedo pagar sin recargo,fecha_pago,narrativo
+S023,le agradecería me indicara el horario de atención de la sucursal,sucursales_horarios,formal
+S024,solicito atentamente información sobre el saldo de mi crédito,consultar_saldo,formal
+S025,quisiera conocer la fecha límite de pago de mi mensualidad,fecha_pago,formal
+S026,podría indicarme los medios de pago disponibles,medios_pago,formal
+S027,requiero la tasa de interés y el CAT de mi contrato,tasa_cat,formal
+S028,deseo actualizar mi correo electrónico registrado,actualizar_datos,formal
+S029,solicito el estatus de mi solicitud de crédito,estatus_solicitud,formal
+S030,me interesa conocer los requisitos para un préstamo,requisitos_credito,formal
+S031,"oiga joven, cuánto debo",consultar_saldo,coloquial
+S032,"qué onda, cuándo me toca pagar",fecha_pago,coloquial
+S033,dónde le deposito,medios_pago,coloquial
+S034,ya pagué y no sale,pago_no_reflejado,coloquial
+S035,a qué hora abren,sucursales_horarios,coloquial
+S036,"cómo va lo de mi crédito, ya salió",estatus_solicitud,coloquial
+S037,a cómo está el interés,tasa_cat,coloquial
+S038,me pasan mi estado de cuenta,estado_cuenta,coloquial
+S039,q dia pago,fecha_pago,abreviado
+S040,cnto debo,consultar_saldo,abreviado
+S041,dnd pago,medios_pago,abreviado
+S042,xq no sale mi pago,pago_no_reflejado,abreviado
+S043,horario suc centro,sucursales_horarios,abreviado
+S044,requisitos cred,requisitos_credito,abreviado
+S045,cambiar tel,actualizar_datos,abreviado
+S046,edo de cuenta,estado_cuenta,abreviado
+S047,"ahorita no tengo para pagar, me pueden dar chance",reestructura,mexicanismos
+S048,"ando bien apretado, se puede hacer un convenio",reestructura,mexicanismos
+S049,cuánto me falta pa liquidar,consultar_saldo,mexicanismos
+S050,ya le eché lana por oxxo y no aparece,pago_no_reflejado,mexicanismos
+S051,qué papeles ocupo pa un préstamo,requisitos_credito,mexicanismos
+S052,"en qué fecha cae mi pago, porfis",fecha_pago,mexicanismos
+S053,puedo pagar con transferencia o nomás en ventanilla,medios_pago,mexicanismos
+S054,ya me dieron luz verde con mi solicitud,estatus_solicitud,mexicanismos

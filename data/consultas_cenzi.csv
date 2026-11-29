@@ -1,0 +1,1405 @@
+id,texto,intencion,accion,frase_base,estilo
+C00001,hola abren en dias festivos pofa,sucursales_horarios,responder,sucursales_horarios-16,error_tecleo
+C00002,"Buen dia, deposite ayer y sigue sliendo q debo",pago_no_reflejado,responder,pago_no_reflejado-03,error_tecleo
+C00003,necesito ayuda para pagar,reestructura,responder,reestructura-08,original
+C00004,quiero mmi comprobante de pago,estado_cuenta,responder,estado_cuenta-09,error_tecleo
+C00005,Me siguen cobrando aunque ya pague,pago_no_reflejado,responder,pago_no_reflejado-12,sin_acentos
+C00006,oye cuál es mi saldo al día de hoy de favor,consultar_saldo,responder,consultar_saldo-13,cortesia
+C00007,"buen día, cuánto debo todavía por favor",consultar_saldo,responder,consultar_saldo-14,cortesia
+C00008,oye me quedé sin trabajo y no puedo pagar gracias,reestructura,responder,reestructura-02,cortesia
+C00009,que dia me toca pagar me urge,fecha_pago,responder,fecha_pago-01,sin_acentos
+C00010,DISCULPE VENCE MAÑANA MI PAGO O PASADO DE FAVOR,fecha_pago,responder,fecha_pago-12,mayusculas
+C00011,"una pregunta, cuál es la edad mínima para solicitar?",requisitos_credito,responder,requisitos_credito-06,cortesia
+C00012,buenas tardes cuanto es la comision por apertura?,tasa_cat,responder,tasa_cat-07,sin_acentos
+C00013,cómo saco mis movimientoss xfa,estado_cuenta,responder,estado_cuenta-13,error_tecleo
+C00014,necesito la carta de liquidación,estado_cuenta,responder,estado_cuenta-07,original
+C00015,"una preguntaa, requisitos para pyme",requisitos_credito,responder,requisitos_credito-16,error_tecleo
+C00016,oye el monto que me cobran no es correcto,aclaracion,escalar,aclaracion-03,sin_acentos
+C00017,buenas tardes no entiendo este cargo y creo q está mal?,aclaracion,escalar,aclaracion-17,abreviado
+C00018,discullpe q se necesita para un préstamo personal,requisitos_credito,responder,requisitos_credito-12,error_tecleo
+C00019,Hola me descontaron dos veces porfa,aclaracion,escalar,aclaracion-02,sin_acentos
+C00020,a qué hora cierran hoy,sucursales_horarios,responder,sucursales_horarios-06,original
+C00021,abren en días festivos,sucursales_horarios,responder,sucursales_horarios-16,original
+C00022,hola dónde hay una sucursal gracias,sucursales_horarios,responder,sucursales_horarios-00,cortesia
+C00023,"buen día, información de mi saldo me urge",consultar_saldo,responder,consultar_saldo-16,cortesia
+C00024,número de cuenta para pagar,medios_pago,responder,medios_pago-15,original
+C00025,oye el cobr oestá mal de favor,aclaracion,escalar,aclaracion-13,error_tecleo
+C00026,quiero levantar una aclaración,aclaracion,escalar,aclaracion-04,original
+C00027,hola me aprobaron o me rechazaron de favor,estatus_solicitud,responder,estatus_solicitud-13,cortesia
+C00028,piden aval para el préstamo,requisitos_credito,responder,requisitos_credito-04,original
+C00029,hola cuanto es mi deuda total xfa,consultar_saldo,responder,consultar_saldo-09,abreviado
+C00030,Disculpe pague a tiempo pero me marca atraso?,pago_no_reflejado,responder,pago_no_reflejado-07,sin_acentos
+C00031,informacion de mi saldo por favor,consultar_saldo,responder,consultar_saldo-16,sin_acentos
+C00032,si pago un día después me cobran algo,fecha_pago,responder,fecha_pago-06,original
+C00033,"una pregunta, cuánto voy a pagar en total de intereses",tasa_cat,responder,tasa_cat-03,cortesia
+C00034,se me olvidó qué día vence mi pago?,fecha_pago,responder,fecha_pago-04,cortesia
+C00035,cda cuándo tengo que pagar por favor,fecha_pago,responder,fecha_pago-05,error_tecleo
+C00036,"buen día, estado de cuenta del mes pasado me urge",estado_cuenta,responder,estado_cuenta-15,cortesia
+C00037,Ya transferi pero sigue igual mi salldo de favor,pago_no_reflejado,responder,pago_no_reflejado-09,error_tecleo
+C00038,oye qué pasó con mi solicitud,estatus_solicitud,responder,estatus_solicitud-08,cortesia
+C00039,buenas tardes cual es la tasa de interes me urge,tasa_cat,responder,tasa_cat-00,sin_acentos
+C00040,DISCULPE CAMBIO DE DATOS DE CONTACTO ME URGE,actualizar_datos,responder,actualizar_datos-17,mayusculas
+C00041,puedo pagar menos este mes gracias,reestructura,responder,reestructura-04,cortesia
+C00042,buenas tardes el asesor me trató muy mal,queja,escalar,queja-01,cortesia
+C00043,buenas tardes carta de no adeudo?,estado_cuenta,responder,estado_cuenta-12,cortesia
+C00044,oye puedo pedir crédito sin comprobante de ingresos?,requisitos_credito,responder,requisitos_credito-14,cortesia
+C00045,disculpe me dijeroon que me llamarian y no me han dicho nada de favor,estatus_solicitud,responder,estatus_solicitud-04,error_tecleo
+C00046,Buenas tardes ya deposité y me sigue saleindo vencido,pago_no_reflejado,responder,pago_no_reflejado-16,error_tecleo
+C00047,hola cuánto tengo que pagar para terminar mi crédito,consultar_saldo,responder,consultar_saldo-06,cortesia
+C00048,quiero negociar mi deuda,reestructura,responder,reestructura-16,original
+C00049,Por que me cobran tantos intereses gracias,tasa_cat,responder,tasa_cat-05,sin_acentos
+C00050,quiero reportar a un empleado,queja,escalar,queja-15,original
+C00051,Me mmandas mi historial por favor,estado_cuenta,responder,estado_cuenta-10,error_tecleo
+C00052,disculpe abren en dias festivos gracias,sucursales_horarios,responder,sucursales_horarios-16,sin_acentos
+C00053,oye cómo tramito un crédito me urge,requisitos_credito,responder,requisitos_credito-17,cortesia
+C00054,"Una pregunta, cómo va mi solicitud de crédito por favor",estatus_solicitud,responder,estatus_solicitud-00,cortesia
+C00055,"una pregunta, quiero negociar mi deuda gracias",reestructura,responder,reestructura-16,sin_acentos
+C00056,me pueden decir cuánto me falta por pagar de favor,consultar_saldo,responder,consultar_saldo-03,cortesia
+C00057,estoy muy molesto cno el servicio,queja,escalar,queja-02,error_tecleo
+C00058,oye ya no vivo en la misma drieccion porfa,actualizar_datos,responder,actualizar_datos-15,error_tecleo
+C00059,hola cuándo tengo que hacer el siguiente pago,fecha_pago,responder,fecha_pago-09,cortesia
+C00060,buenas tardes el pago q hice no se ve?,pago_no_reflejado,responder,pago_no_reflejado-11,abreviado
+C00061,"beun día, exijo una solución ya gracias",queja,escalar,queja-13,error_tecleo
+C00062,esto es un pésimo servicio me urge,queja,escalar,queja-09,cortesia
+C00063,Hola qué documentos piden gracais,requisitos_credito,responder,requisitos_credito-02,error_tecleo
+C00064,hola qué cat tiene el crédito porfa,tasa_cat,responder,tasa_cat-01,cortesia
+C00065,oye no se ha acreditado mi pago gracias,pago_no_reflejado,responder,pago_no_reflejado-14,cortesia
+C00066,dónde hago mi depósto,medios_pago,responder,medios_pago-11,error_tecleo
+C00067,"Buen día, de cuánot es la penalización por atraso",tasa_cat,responder,tasa_cat-17,error_tecleo
+C00068,puedo pagar menos este mes,reestructura,responder,reestructura-04,original
+C00069,disculpe cuanto tarda en verse mi pago por favor,pago_no_reflejado,responder,pago_no_reflejado-05,sin_acentos
+C00070,oey hay oficina en el centro,sucursales_horarios,responder,sucursales_horarios-11,error_tecleo
+C00071,cómo solicito un préstamo,requisitos_credito,responder,requisitos_credito-09,original
+C00072,Como actualizo mi correo,actualizar_datos,responder,actualizar_datos-01,sin_acentos
+C00073,oye mi correo está mal escrito gracias,actualizar_datos,responder,actualizar_datos-06,cortesia
+C00074,se me olvidó qué día vence mi pag porfa,fecha_pago,responder,fecha_pago-04,error_tecleo
+C00075,"buen día, quiero poner otro teléfono de contacto?",actualizar_datos,responder,actualizar_datos-07,cortesia
+C00076,CUÁNTO PAGO DE INTERESES AL FINAL PORFA,tasa_cat,responder,tasa_cat-13,mayusculas
+C00077,hola quiero bajar la mensualidad por favor,reestructura,responder,reestructura-12,cortesia
+C00078,donde veo mi historial de pagos por favor,estado_cuenta,responder,estado_cuenta-03,sin_acentos
+C00079,oye modificar mi número de contacto?,actualizar_datos,responder,actualizar_datos-16,cortesia
+C00080,dónde veo mi historial de pagos,estado_cuenta,responder,estado_cuenta-03,original
+C00081,"buen día, mi pago de la semana pasada no apaerce",pago_no_reflejado,responder,pago_no_reflejado-17,error_tecleo
+C00082,que dia se vence la mensualidad?,fecha_pago,responder,fecha_pago-16,sin_acentos
+C00083,"Una pergunta, tengo respuesta de mi credito",estatus_solicitud,responder,estatus_solicitud-10,error_tecleo
+C00084,estoy muy molesto con el servicio,queja,escalar,queja-02,original
+C00085,quiero cambiar el correo donde me llegan las notificaciones,actualizar_datos,responder,actualizar_datos-14,original
+C00086,cuál es la fecha límite de mi mensualidad gracias,fecha_pago,responder,fecha_pago-03,cortesia
+C00087,Quiero bajar la mensualidad,reestructura,responder,reestructura-12,sin_acentos
+C00088,qué pasó con mi solicitud,estatus_solicitud,responder,estatus_solicitud-08,original
+C00089,disculpe ya transferí pero sigue igual mi sadlo porfa,pago_no_reflejado,responder,pago_no_reflejado-09,error_tecleo
+C00090,hola formas de pago disponibles porfa,medios_pago,responder,medios_pago-09,cortesia
+C00091,"buen día, tasa anual del préstamo?",tasa_cat,responder,tasa_cat-15,cortesia
+C00092,Oye uál es mi saldo al día de hoy gracias,consultar_saldo,responder,consultar_saldo-13,error_tecleo
+C00093,disculpe no veo reflejado mi deposito de favor,pago_no_reflejado,responder,pago_no_reflejado-10,sin_acentos
+C00094,Qué día se vence la mensualidad de favor,fecha_pago,responder,fecha_pago-16,cortesia
+C00095,hace doos dias pague y nada,pago_no_reflejado,responder,pago_no_reflejado-13,error_tecleo
+C00096,qué se necesita paa un préstamo personal,requisitos_credito,responder,requisitos_credito-12,error_tecleo
+C00097,Buenas tardes me pueden mandar mi estado de cuenta por correo,estado_cuenta,responder,estado_cuenta-04,cortesia
+C00098,cómo tramito un crédito de favor,requisitos_credito,responder,requisitos_credito-17,cortesia
+C00099,requisitos para pyme,requisitos_credito,responder,requisitos_credito-16,original
+C00100,Oye pague en oxxo y no me lo han aplicado,pago_no_reflejado,responder,pago_no_reflejado-04,sin_acentos
+C00101,oye documento de liquidación de mi crédito me urge,estado_cuenta,responder,estado_cuenta-17,cortesia
+C00102,hola cuanto tengo que pagar para terminar mi credito?,consultar_saldo,responder,consultar_saldo-06,sin_acentos
+C00103,"Buen día, cuánto voy a pagar en total de intereses porfa",tasa_cat,responder,tasa_cat-03,cortesia
+C00104,oye quiero repotrar a un empleado,queja,escalar,queja-15,error_tecleo
+C00105,hay un cargo que no reconozco gracias,aclaracion,escalar,aclaracion-01,cortesia
+C00106,disculpe como pago desde la app,medios_pago,responder,medios_pago-04,sin_acentos
+C00107,pésima atención en la sucursal gracias,queja,escalar,queja-06,cortesia
+C00108,hola quiero ver cuanto llevo pagado y cuanto falta,consultar_saldo,responder,consultar_saldo-11,sin_acentos
+C00109,cuál es la clabe para transferir mi pago,medios_pago,responder,medios_pago-02,original
+C00110,el asesor me trato muy mmal,queja,escalar,queja-01,error_tecleo
+C00111,pague por spei y no aparece en mi cuenta gracias,pago_no_reflejado,responder,pago_no_reflejado-15,sin_acentos
+C00112,"una pregunta, hay un error en mi estado de cuenta por favor",aclaracion,escalar,aclaracion-15,sin_acentos
+C00113,me cobraron una penalización injusta,aclaracion,escalar,aclaracion-16,original
+C00114,Disculpe ya no vivo en la misma direccion?,actualizar_datos,responder,actualizar_datos-15,sin_acentos
+C00115,me pueden congelar los pagos,reestructura,responder,reestructura-17,original
+C00116,modificar mi número de contacto me urge,actualizar_datos,responder,actualizar_datos-16,cortesia
+C00117,tasa anual del préstamo,tasa_cat,responder,tasa_cat-15,original
+C00118,cuánto me queda de deuda porfa,consultar_saldo,responder,consultar_saldo-17,cortesia
+C00119,qué día me toca pagar me rge,fecha_pago,responder,fecha_pago-01,error_tecleo
+C00120,"una pregunta, quiero cambiar mi número de teléfono me urge",actualizar_datos,responder,actualizar_datos-00,cortesia
+C00121,oye cuál es la direccón,sucursales_horarios,responder,sucursales_horarios-12,error_tecleo
+C00122,ya pague y no aparece mi pago,pago_no_reflejado,responder,pago_no_reflejado-00,sin_acentos
+C00123,puedo sacar un crédito si soy independiente de favor,requisitos_credito,responder,requisitos_credito-03,cortesia
+C00124,hola cuales son los requisitos para un prestamo me urge,requisitos_credito,responder,requisitos_credito-01,sin_acentos
+C00125,"buen dia, cuanto tarda en verse mi pago me urge",pago_no_reflejado,responder,pago_no_reflejado-05,sin_acentos
+C00126,disculpe cuál es la fecha límite de mi mensualidad de favor,fecha_pago,responder,fecha_pago-03,cortesia
+C00127,cuándo tengo que hacer el siguiente pago,fecha_pago,responder,fecha_pago-09,original
+C00128,oye qué documentos piden me urge,requisitos_credito,responder,requisitos_credito-02,cortesia
+C00129,puedo pedir crédito sin comprobante de igresos porfa,requisitos_credito,responder,requisitos_credito-14,error_tecleo
+C00130,buenas tardes ya no vivo en la misma direccion me urge,actualizar_datos,responder,actualizar_datos-15,sin_acentos
+C00131,buenas tardes cuándo me dicen si me dan el préstamo porfa,estatus_solicitud,responder,estatus_solicitud-11,cortesia
+C00132,de cnto es la penalización por atraso gracias,tasa_cat,responder,tasa_cat-17,abreviado
+C00133,buenas tardes nadie me resuelv enada gracias,queja,escalar,queja-04,error_tecleo
+C00134,el asesor me trató muy mal,queja,escalar,queja-01,original
+C00135,DISCULPE NO ENCUENTRO MI ESTADO DE CUENTA EN A APP,estado_cuenta,responder,estado_cuenta-14,error_tecleo
+C00136,"una pregunta, piden avall para el préstamo por favor",requisitos_credito,responder,requisitos_credito-04,error_tecleo
+C00137,oye me dijeron que me llamarian y no me han dicho nada,estatus_solicitud,responder,estatus_solicitud-04,sin_acentos
+C00138,buenas tardes quéé porcentaje de interés manejan,tasa_cat,responder,tasa_cat-10,error_tecleo
+C00139,"una pregunnta, cuál es mi día de pago gracias",fecha_pago,responder,fecha_pago-10,error_tecleo
+C00140,cambie de celular y quiero regisstrarlo?,actualizar_datos,responder,actualizar_datos-04,error_tecleo
+C00141,"buen día, quiero actualizar mi información?",actualizar_datos,responder,actualizar_datos-08,cortesia
+C00142,DISCULPE QUÉ DOCUMNETOS PIDEN ME URGE,requisitos_credito,responder,requisitos_credito-02,error_tecleo
+C00143,disculpe están abiertos hoy,sucursales_horarios,responder,sucursales_horarios-10,cortesia
+C00144,buenas tardes mi saldo no coincide cn lo que pague de favor,aclaracion,escalar,aclaracion-07,error_tecleo
+C00145,disculpe como obteng un comprobante de pago me urge,estado_cuenta,responder,estado_cuenta-06,error_tecleo
+C00146,disculpe necesito modificar mis datos personales de favor,actualizar_datos,responder,actualizar_datos-03,sin_acentos
+C00147,pésima atención en la sucursal por favor,queja,escalar,queja-06,cortesia
+C00148,cuándo depositan el crédito aprobado,estatus_solicitud,responder,estatus_solicitud-06,original
+C00149,quiero levantar una aclaración porfa,aclaracion,escalar,aclaracion-04,cortesia
+C00150,hay un cargo que no reconozco,aclaracion,escalar,aclaracion-01,original
+C00151,"buen día, dirección de la sucursal en querétaro?",sucursales_horarios,responder,sucursales_horarios-05,cortesia
+C00152,oye pued oampliar el plazo de mi credito,reestructura,responder,reestructura-14,error_tecleo
+C00153,quiero reportar a un empleado me urge,queja,escalar,queja-15,cortesia
+C00154,Disculpe pueddo diferir mis pagos,reestructura,responder,reestructura-10,error_tecleo
+C00155,oye hice una transferencia y no se refleja,pago_no_reflejado,responder,pago_no_reflejado-01,cortesia
+C00156,oye cuanto seria para pagar todo de una vez me urge,consultar_saldo,responder,consultar_saldo-15,sin_acentos
+C00157,"UNA PREGUNTA, QUIERO PEDIR UN CRÉDITO NUEVO",requisitos_credito,responder,requisitos_credito-10,mayusculas
+C00158,"buen dia, necesito saber el monto para liquidar",consultar_saldo,responder,consultar_saldo-05,sin_acentos
+C00159,Necesito comprobante de ingresos gracias,requisitos_credito,responder,requisitos_credito-05,sin_acentos
+C00160,necessito un convenio de pago de favor,reestructura,responder,reestructura-05,error_tecleo
+C00161,"una pregunta, no puedo pagar este mes gracias",reestructura,responder,reestructura-00,cortesia
+C00162,"Una pregunta, quiero cambbiar el correo donde me llegan las notificaciones",actualizar_datos,responder,actualizar_datos-14,error_tecleo
+C00163,quiero saber mi saldo pendiente,consultar_saldo,responder,consultar_saldo-01,original
+C00164,"buen dia, cual es la clabe para transferir mi pago",medios_pago,responder,medios_pago-02,sin_acentos
+C00165,hola me pueden decir cuánto me falta por pagar gracias,consultar_saldo,responder,consultar_saldo-03,cortesia
+C00166,disculpe como actualizo mmi correo,actualizar_datos,responder,actualizar_datos-01,error_tecleo
+C00167,se me olvidó qué día vence mi pago de afvor,fecha_pago,responder,fecha_pago-04,error_tecleo
+C00168,hola dónde hay unna sucursal de favor,sucursales_horarios,responder,sucursales_horarios-00,error_tecleo
+C00169,disculpe qué horario tienen los sábadso me urge,sucursales_horarios,responder,sucursales_horarios-02,error_tecleo
+C00170,en q fecha debo edpositar,fecha_pago,responder,fecha_pago-11,error_tecleo
+C00171,cuantto es mi deuda total gracias,consultar_saldo,responder,consultar_saldo-09,error_tecleo
+C00172,cuánto es la comisión por apertura por favor,tasa_cat,responder,tasa_cat-07,cortesia
+C00173,buenas tardes ya pasó una semana y no sé nada de mi solicitud,estatus_solicitud,responder,estatus_solicitud-15,cortesia
+C00174,no puedo pagar este mes,reestructura,responder,reestructura-00,original
+C00175,disculpe cuándo cae mi pago de este mes me urge,fecha_pago,responder,fecha_pago-14,cortesia
+C00176,Hola m cobraron de más de favor,aclaracion,escalar,aclaracion-00,error_tecleo
+C00177,hola cuándo me depositan el dinnero del préstamo por favor,estatus_solicitud,responder,estatus_solicitud-14,error_tecleo
+C00178,buenas tardes hice una transferencia y no se refleja me urge,pago_no_reflejado,responder,pago_no_reflejado-01,cortesia
+C00179,"buen día, si pago un día después me cobran algo gracias",fecha_pago,responder,fecha_pago-06,cortesia
+C00180,cuándo tengo que hacer el sgiuiente pago por favor,fecha_pago,responder,fecha_pago-09,error_tecleo
+C00181,"una pregunta, quiero levantr una aclaración porfa",aclaracion,escalar,aclaracion-04,error_tecleo
+C00182,"una pregunta, puedo sacar un crédito si soy independiente gracias",requisitos_credito,responder,requisitos_credito-03,cortesia
+C00183,"una pregunta, estoy muy molesto con el servicio",queja,escalar,queja-02,cortesia
+C00184,se pued domiciliar el pago?,medios_pago,responder,medios_pago-07,error_tecleo
+C00185,"Una pregunta, nunca contstan el tel?",queja,escalar,queja-17,error_tecleo
+C00186,"buen dia, me pasas los datos para transferir por favor",medios_pago,responder,medios_pago-12,sin_acentos
+C00187,"buen dia, quiero saber si me autorizaron me urge",estatus_solicitud,responder,estatus_solicitud-05,sin_acentos
+C00188,oye estoy muy molesto con el servicio me urge,queja,escalar,queja-02,sin_acentos
+C00189,"una pregunta, puedo pagar menos este mes",reestructura,responder,reestructura-04,cortesia
+C00190,buenas tardes horario de sucursal entre semana porfa,sucursales_horarios,responder,sucursales_horarios-15,cortesia
+C00191,oye cuanto seria ara pagar todo de una vez?,consultar_saldo,responder,consultar_saldo-15,error_tecleo
+C00192,me cambié de domicilio,actualizar_datos,responder,actualizar_datos-02,original
+C00193,me descontaron dos veces,aclaracion,escalar,aclaracion-02,original
+C00194,disculpe mee siguen cobrando aunque ya pague me urge,pago_no_reflejado,responder,pago_no_reflejado-12,error_tecleo
+C00195,me prestan con ine solamente de favor,requisitos_credito,responder,requisitos_credito-11,sin_acentos
+C00196,oye cuál es el cat promeedio?,tasa_cat,responder,tasa_cat-11,error_tecleo
+C00197,no veo reflejado mi deposito,pago_no_reflejado,responder,pago_no_reflejado-10,sin_acentos
+C00198,me pueden prestar si estoy en buró,requisitos_credito,responder,requisitos_credito-07,original
+C00199,cuando me depositan el dinnero del prestamo de favor,estatus_solicitud,responder,estatus_solicitud-14,error_tecleo
+C00200,"buen día, estoy enfermo y no puedo paggar gracias",reestructura,responder,reestructura-15,error_tecleo
+C00201,hola nunca contestan el tel,queja,escalar,queja-17,abreviado
+C00202,"Una pregunta, corregir mi nombre en el sistema?",actualizar_datos,responder,actualizar_datos-13,sin_acentos
+C00203,disculpe info dee mi saldo me urge,consultar_saldo,responder,consultar_saldo-16,error_tecleo
+C00204,fecha de vencimiento de mi crédito,fecha_pago,responder,fecha_pago-13,original
+C00205,"Una pregunta, cuál es la sucursal más cercana",sucursales_horarios,responder,sucursales_horarios-03,cortesia
+C00206,disculpe dónde consulto lo que debo por favor,consultar_saldo,responder,consultar_saldo-04,cortesia
+C00207,necesito un documento que diga que ya pagué,estado_cuenta,responder,estado_cuenta-11,original
+C00208,"una preguntta, tengo problemas para pagar que opciones hay",reestructura,responder,reestructura-07,error_tecleo
+C00209,que papeles necesito gracias,requisitos_credito,responder,requisitos_credito-08,sin_acentos
+C00210,NECESITO AYUDA PARA PAGAR GRACIAS,reestructura,responder,reestructura-08,mayusculas
+C00211,"una pregunta, cuánto tardan en responder mi solicitud",estatus_solicitud,responder,estatus_solicitud-03,cortesia
+C00212,oye sigue pendiente mi trámite?,estatus_solicitud,responder,estatus_solicitud-12,cortesia
+C00213,"buen día, cuándo cae mi pago de este mes?",fecha_pago,responder,fecha_pago-14,cortesia
+C00214,hola ubicación de sus oficinas gracias,sucursales_horarios,responder,sucursales_horarios-17,cortesia
+C00215,oye cuanto es la comision por apertura?,tasa_cat,responder,tasa_cat-07,sin_acentos
+C00216,quiero aactualizar mi información,actualizar_datos,responder,actualizar_datos-08,error_tecleo
+C00217,oye tengo problemas para pagar qué opciones hay por favor,reestructura,responder,reestructura-07,cortesia
+C00218,oye no me registraron el abono de favor,pago_no_reflejado,responder,pago_no_reflejado-06,sin_acentos
+C00219,buenas tardes me cargaron intereses que no corresponden me urge,aclaracion,escalar,aclaracion-14,cortesia
+C00220,dónde consulto lo que debo,consultar_saldo,responder,consultar_saldo-04,original
+C00221,oye cuánto es mi deuda total,consultar_saldo,responder,consultar_saldo-09,cortesia
+C00222,quiero cambiar mi número de teléfono,actualizar_datos,responder,actualizar_datos-00,original
+C00223,buenas tadres fecha de vencimiento de mi crédito por favor,fecha_pago,responder,fecha_pago-13,error_tecleo
+C00224,hola me cobraron doble el pago?,aclaracion,escalar,aclaracion-11,cortesia
+C00225,"Buen día, no reconozzco este cobro",aclaracion,escalar,aclaracion-08,error_tecleo
+C00226,oye deopsité ayer y sigue saliendo que debo,pago_no_reflejado,responder,pago_no_reflejado-03,error_tecleo
+C00227,hay algún programa de apoyo,reestructura,responder,reestructura-13,original
+C00228,"buen día, puedo diferir mis pagos de favor",reestructura,responder,reestructura-10,cortesia
+C00229,"ua pregunta, me pueden congelar los pagos",reestructura,responder,reestructura-17,error_tecleo
+C00230,"buen día, documento de liquidación de mi cred gracias",estado_cuenta,responder,estado_cuenta-17,abreviado
+C00231,buenas tardes me amenazaron por telefono para cobrar me urge,queja,escalar,queja-07,sin_acentos
+C00232,me prestan con ine solamente,requisitos_credito,responder,requisitos_credito-11,original
+C00233,hola me estan cobrando algo que no es,aclaracion,escalar,aclaracion-09,sin_acentos
+C00234,me cobraron una comision que no debia?,aclaracion,escalar,aclaracion-05,sin_acentos
+C00235,cual es mi saldo l dia de hoy porfa,consultar_saldo,responder,consultar_saldo-13,error_tecleo
+C00236,"una pregunta, cuanto cobran de interes al mes gracias",tasa_cat,responder,tasa_cat-02,sin_acentos
+C00237,"buen día, me pueeden congelar los pagos",reestructura,responder,reestructura-17,error_tecleo
+C00238,buenas tardes cául es el costo anual total gracias,tasa_cat,responder,tasa_cat-06,error_tecleo
+C00239,cómo actualizo mi correo,actualizar_datos,responder,actualizar_datos-01,original
+C00240,"Una preunta, carta de no adeudo",estado_cuenta,responder,estado_cuenta-12,error_tecleo
+C00241,"buen día, q documentos piden",requisitos_credito,responder,requisitos_credito-02,abreviado
+C00242,"buen día, dirección de la sucursal en qrétaro de favor",sucursales_horarios,responder,sucursales_horarios-05,abreviado
+C00243,mi correo está mal escrito,actualizar_datos,responder,actualizar_datos-06,original
+C00244,"una preguntta, cuáles son los requisitos para un préstamo?",requisitos_credito,responder,requisitos_credito-01,error_tecleo
+C00245,si pago un día después me cobran algo me urge,fecha_pago,responder,fecha_pago-06,cortesia
+C00246,BUENAS TARDES DIRECCIÓN DE LA SUCURSAL EN QUERÉTARO GRACIAS,sucursales_horarios,responder,sucursales_horarios-05,mayusculas
+C00247,Diisculpe cual es el cat promedio porfa,tasa_cat,responder,tasa_cat-11,error_tecleo
+C00248,Disculpe cuales son los requisitos para un prestamo,requisitos_credito,responder,requisitos_credito-01,sin_acentos
+C00249,Cnto me pueden prestar de favor,requisitos_credito,responder,requisitos_credito-13,abreviado
+C00250,Oye pague a tiempo pero me marca ataso me urge,pago_no_reflejado,responder,pago_no_reflejado-07,error_tecleo
+C00251,qué cat tiene el crédito,tasa_cat,responder,tasa_cat-01,original
+C00252,nunca contestan el teléfono,queja,escalar,queja-17,original
+C00253,Oye se puede reestructurar mi credito,reestructura,responder,reestructura-03,sin_acentos
+C00254,"buen día, mi pago es los días 15 o los 30 me urge",fecha_pago,responder,fecha_pago-17,cortesia
+C00255,puedo pagar por spei de favor,medios_pago,responder,medios_pago-10,sin_acentos
+C00256,"buen dia, no veo relfejado mi deposito porfa",pago_no_reflejado,responder,pago_no_reflejado-10,error_tecleo
+C00257,el pago que hice no se ve,pago_no_reflejado,responder,pago_no_reflejado-11,original
+C00258,Buenas tardes cuál es el cat promedio de favor,tasa_cat,responder,tasa_cat-11,cortesia
+C00259,OYE QUIERO PONER OTRO TELÉFONO DE CONTACTO DE FAVOR,actualizar_datos,responder,actualizar_datos-07,mayusculas
+C00260,oye número de cuenta para pagar?,medios_pago,responder,medios_pago-15,cortesia
+C00261,disculpe ya transferí pero sigue igual mi aldo de favor,pago_no_reflejado,responder,pago_no_reflejado-09,error_tecleo
+C00262,hola cuál es mi día de pago porfa,fecha_pago,responder,fecha_pago-10,cortesia
+C00263,"una pregunta, requisitos para pyme de favor",requisitos_credito,responder,requisitos_credito-16,cortesia
+C00264,Hola monto para liquidar anticipadamente porfa,consultar_saldo,responder,consultar_saldo-12,cortesia
+C00265,Oye cuanto debo todavia por favor,consultar_saldo,responder,consultar_saldo-14,sin_acentos
+C00266,hola necesito saber el monto para liquidar,consultar_saldo,responder,consultar_saldo-05,cortesia
+C00267,buenas tardes me siguen cobrando aunque ya pagué,pago_no_reflejado,responder,pago_no_reflejado-12,cortesia
+C00268,"una pregunta, cnto tardan en responder mi solicitud?",estatus_solicitud,responder,estatus_solicitud-03,abreviado
+C00269,En qué bancos puedo depositar,medios_pago,responder,medios_pago-08,original
+C00270,"una pregunta, nunca contestan l teléfono",queja,escalar,queja-17,error_tecleo
+C00271,"buen día, el trato fue rosero",queja,escalar,queja-12,error_tecleo
+C00272,dirección de la sucursal en querétaro,sucursales_horarios,responder,sucursales_horarios-05,original
+C00273,disculpe necesito la carta de liquidacion,estado_cuenta,responder,estado_cuenta-07,sin_acentos
+C00274,bueas tardes piden aval para el préstamo,requisitos_credito,responder,requisitos_credito-04,error_tecleo
+C00275,quiro el resumen de mis pagos,estado_cuenta,responder,estado_cuenta-16,error_tecleo
+C00276,hola cmo actualizo mi correo,actualizar_datos,responder,actualizar_datos-01,error_tecleo
+C00277,disculpe me amenazaron por teléfono para cobrar,queja,escalar,queja-07,cortesia
+C00278,oey hay algún programa de apoyo por favor,reestructura,responder,reestructura-13,error_tecleo
+C00279,cambio de datos de contacto,actualizar_datos,responder,actualizar_datos-17,original
+C00280,"una pregunta, hace dos días pagué y nada",pago_no_reflejado,responder,pago_no_reflejado-13,cortesia
+C00281,oye pague por spei y no aparece en mi cuenta xfa,pago_no_reflejado,responder,pago_no_reflejado-15,abreviado
+C00282,OYE PIDEN AVAL PARA EL PRÉSTAMO PORFA,requisitos_credito,responder,requisitos_credito-04,mayusculas
+C00283,Hay oficina en el cento?,sucursales_horarios,responder,sucursales_horarios-11,error_tecleo
+C00284,están abiertos hoy,sucursales_horarios,responder,sucursales_horarios-10,original
+C00285,Buenas tardes cuádo vence mi próxima quincena porfa,fecha_pago,responder,fecha_pago-07,error_tecleo
+C00286,"Buen día, me pueden mandar mi estado de cuenta por correo",estado_cuenta,responder,estado_cuenta-04,cortesia
+C00287,"buen día, mi saldo no coincide con lo que pagué me urge",aclaracion,escalar,aclaracion-07,cortesia
+C00288,disculpe qué necesito para pedir un crédito me urge,requisitos_credito,responder,requisitos_credito-00,cortesia
+C00289,buenas tardes puedo ampliar el plazo de mi crédito porfa,reestructura,responder,reestructura-14,cortesia
+C00290,ya pasó una semana y no sé nada de mi solicitud,estatus_solicitud,responder,estatus_solicitud-15,original
+C00291,beunas tardes actualizar domicilio me urge,actualizar_datos,responder,actualizar_datos-11,error_tecleo
+C00292,Monto para liquidar anticipadamente gracias,consultar_saldo,responder,consultar_saldo-12,sin_acentos
+C00293,cuánto es la comisión por apertura,tasa_cat,responder,tasa_cat-07,original
+C00294,ME HICIERON ESPERAR HORSA,queja,escalar,queja-11,error_tecleo
+C00295,"buen dia, aceptan pago con tarjeta gracias",medios_pago,responder,medios_pago-03,sin_acentos
+C00296,horario de atencion?,sucursales_horarios,responder,sucursales_horarios-09,sin_acentos
+C00297,"UNA PREGUNTA, CUAL ES LA EDAD MINIMA PARA SOLICITAAR",requisitos_credito,responder,requisitos_credito-06,error_tecleo
+C00298,"una pregunta, aparece un pago q yo no hice xfa",aclaracion,escalar,aclaracion-06,abreviado
+C00299,Cada cuándo tengo que pagar porfa,fecha_pago,responder,fecha_pago-05,cortesia
+C00300,"BUEN DÍA, QUIERO LEVANTTAR UNA ACLARACIÓN",aclaracion,escalar,aclaracion-04,error_tecleo
+C00301,qué referencia uso para depositar,medios_pago,responder,medios_pago-06,original
+C00302,quiero poner otro teléfono de contacto,actualizar_datos,responder,actualizar_datos-07,original
+C00303,hay algún programa de apoyo gracias,reestructura,responder,reestructura-13,cortesia
+C00304,no puedo pagar este mes de favor,reestructura,responder,reestructura-00,cortesia
+C00305,cómo pago desde la app?,medios_pago,responder,medios_pago-04,cortesia
+C00306,oye como pago desde la app de favor,medios_pago,responder,medios_pago-04,sin_acentos
+C00307,oye abren en días festivos,sucursales_horarios,responder,sucursales_horarios-16,cortesia
+C00308,ya deposite y me sigue saliendo vencido,pago_no_reflejado,responder,pago_no_reflejado-16,sin_acentos
+C00309,"una preguntta, ya deposité y me sigue saliendo vencido de favor",pago_no_reflejado,responder,pago_no_reflejado-16,error_tecleo
+C00310,"Unaa pregunta, esto es un pesimo servicio",queja,escalar,queja-09,error_tecleo
+C00311,"una pregunta, hasta cuándo tengo para pagar este mes me urge",fecha_pago,responder,fecha_pago-02,cortesia
+C00312,monto para liquidar anticipadamente,consultar_saldo,responder,consultar_saldo-12,original
+C00313,hola puedo pagar con mi tarjeta de débito desde el celular xfa,medios_pago,responder,medios_pago-17,abreviado
+C00314,disculpe actualizar domicilio,actualizar_datos,responder,actualizar_datos-11,cortesia
+C00315,CORREGIR MI NOMBRE EN EL SISTEMA,actualizar_datos,responder,actualizar_datos-13,mayusculas
+C00316,Hola que paso con mi solicitud me urge,estatus_solicitud,responder,estatus_solicitud-08,sin_acentos
+C00317,hola me dices mi adeudo porfa,consultar_saldo,responder,consultar_saldo-10,cortesia
+C00318,cómo hago el pago en línea de favor,medios_pago,responder,medios_pago-16,cortesia
+C00319,hola qué cat tiene el crédito gracias,tasa_cat,responder,tasa_cat-01,cortesia
+C00320,Puedo pagar menos este mes de favor,reestructura,responder,reestructura-04,sin_acentos
+C00321,hola me pueden prestar si estoy en buró gracias,requisitos_credito,responder,requisitos_credito-07,cortesia
+C00322,"buen día, me llaman a cada rato para cobrarme por favor",queja,escalar,queja-03,cortesia
+C00323,hasta cuándo tengo para pagar este mes,fecha_pago,responder,fecha_pago-02,original
+C00324,Oye quiero hablar con un supervisor,queja,escalar,queja-08,cortesia
+C00325,puedo pagar en uan tienda de conveniencia,medios_pago,responder,medios_pago-05,error_tecleo
+C00326,"BUEN DÍA, QUIREO REPORTAR A UN EMPLEADO ME URGE",queja,escalar,queja-15,error_tecleo
+C00327,me pueden mandar mi estado de cuenta por coreo me urge,estado_cuenta,responder,estado_cuenta-04,error_tecleo
+C00328,hola pagué a tiempo pero me marca atraso me urge,pago_no_reflejado,responder,pago_no_reflejado-07,cortesia
+C00329,oye estoy harto de q no me atiendan?,queja,escalar,queja-14,abreviado
+C00330,hasta qué día puedo pagar sin recargo mme urge,fecha_pago,responder,fecha_pago-15,error_tecleo
+C00331,quiero una prórroga,reestructura,responder,reestructura-01,original
+C00332,tengo problemas para pagar qué opciones hay,reestructura,responder,reestructura-07,original
+C00333,cuál es el saldo de mi préstamo,consultar_saldo,responder,consultar_saldo-02,original
+C00334,buenas tardes sigue en revision mi solicitud gracias,estatus_solicitud,responder,estatus_solicitud-07,sin_acentos
+C00335,disculpe horario de atencion me urge,sucursales_horarios,responder,sucursales_horarios-09,sin_acentos
+C00336,Buenas tardes mi teléfono ya no es el mismo,actualizar_datos,responder,actualizar_datos-10,cortesia
+C00337,me aprobaro o me rechazaron?,estatus_solicitud,responder,estatus_solicitud-13,error_tecleo
+C00338,disculpe mi abono no aparece de favor,pago_no_reflejado,responder,pago_no_reflejado-08,cortesia
+C00339,"Una pregunta, en qué bancos puedo depositar gracias",medios_pago,responder,medios_pago-08,cortesia
+C00340,hola de cuanto es la penalizacion por taraso xfa,tasa_cat,responder,tasa_cat-17,error_tecleo
+C00341,Hola num de cuenta para pagar fxa,medios_pago,responder,medios_pago-15,error_tecleo
+C00342,hola me prestan con ine solamente,requisitos_credito,responder,requisitos_credito-11,cortesia
+C00343,sigue pendiente mi trámite,estatus_solicitud,responder,estatus_solicitud-12,original
+C00344,"una pregunta, cambio de datos de contacto de favor",actualizar_datos,responder,actualizar_datos-17,cortesia
+C00345,"buen día, cuánto es mi deuda total porfa",consultar_saldo,responder,consultar_saldo-09,cortesia
+C00346,disculpe seguimiento a mi solicitud de préstamo gracias,estatus_solicitud,responder,estatus_solicitud-17,cortesia
+C00347,bunas tardes el interés es muy alto de favor,tasa_cat,responder,tasa_cat-14,error_tecleo
+C00348,a qué hora abren,sucursales_horarios,responder,sucursales_horarios-01,original
+C00349,"buen día, la tasa es fija o variable me urge",tasa_cat,responder,tasa_cat-04,cortesia
+C00350,BUENAS TARDES SE PUEDE REESTRUCTURAR MI CRDITO POR FAVOR,reestructura,responder,reestructura-03,error_tecleo
+C00351,quiero poner una queja,queja,escalar,queja-00,original
+C00352,"bue ndía, hace dos días pagué y nada",pago_no_reflejado,responder,pago_no_reflejado-13,error_tecleo
+C00353,tengo respuesta de mi crédito gracias,estatus_solicitud,responder,estatus_solicitud-10,cortesia
+C00354,DISCULPE CÓMO CAMBIO MI DIRECCIÓN,actualizar_datos,responder,actualizar_datos-05,mayusculas
+C00355,"buen dia, me llaman a cada rato para cobrarme",queja,escalar,queja-03,sin_acentos
+C00356,qué día me toca pagar,fecha_pago,responder,fecha_pago-01,original
+C00357,disculpe abren n días festivos,sucursales_horarios,responder,sucursales_horarios-16,error_tecleo
+C00358,oye quiero una constancia de mis pagos,estado_cuenta,responder,estado_cuenta-05,sin_acentos
+C00359,Buenas tardes ya revisaron mis documentos gracias,estatus_solicitud,responder,estatus_solicitud-09,sin_acentos
+C00360,"buen dia, necesito modificar mis datos personales me urge",actualizar_datos,responder,actualizar_datos-03,sin_acentos
+C00361,me hicieron esperar horas de favor,queja,escalar,queja-11,cortesia
+C00362,aparece un pago que yo no hice por fvor,aclaracion,escalar,aclaracion-06,error_tecleo
+C00363,hola me cobraron de más gracias,aclaracion,escalar,aclaracion-00,cortesia
+C00364,"una pregunta, cuál es la dirrección",sucursales_horarios,responder,sucursales_horarios-12,error_tecleo
+C00365,buenas tardes se puede domiciliar el pago me urge,medios_pago,responder,medios_pago-07,sin_acentos
+C00366,disculpe ubicacion de sus oficinas xfa,sucursales_horarios,responder,sucursales_horarios-17,abreviado
+C00367,"buen dia, estado de cuenta del mes pasado me urge",estado_cuenta,responder,estado_cuenta-15,sin_acentos
+C00368,me dices mi adeudo gracias,consultar_saldo,responder,consultar_saldo-10,cortesia
+C00369,quiero mi comprobante de pago?,estado_cuenta,responder,estado_cuenta-09,sin_acentos
+C00370,buenas tardes me upeden mandar mi estado de cuenta por correo gracias,estado_cuenta,responder,estado_cuenta-04,error_tecleo
+C00371,oye pagué en oxxo y noo me lo han aplicado gracias,pago_no_reflejado,responder,pago_no_reflejado-04,error_tecleo
+C00372,de cnto es el interés anual,tasa_cat,responder,tasa_cat-09,abreviado
+C00373,cuánto pago de intereses a lfinal por favor,tasa_cat,responder,tasa_cat-13,error_tecleo
+C00374,buenas tardes sigue en revisión mi solicitud,estatus_solicitud,responder,estatus_solicitud-07,cortesia
+C00375,aparece un pago que yo no hice,aclaracion,escalar,aclaracion-06,original
+C00376,Se puede pagar en walmart o en farmacias xfa,medios_pago,responder,medios_pago-14,abreviado
+C00377,buenas tardes como obtengo un comprobante de pago por favor,estado_cuenta,responder,estado_cuenta-06,sin_acentos
+C00378,me aprobaroon o me rechazaron de favor,estatus_solicitud,responder,estatus_solicitud-13,error_tecleo
+C00379,hice una transferencia y no se refleja de favor,pago_no_reflejado,responder,pago_no_reflejado-01,sin_acentos
+C00380,ya revisaron mis documentos,estatus_solicitud,responder,estatus_solicitud-09,original
+C00381,Donde consulto lo que debo,consultar_saldo,responder,consultar_saldo-04,sin_acentos
+C00382,hola ya aaprobaron mi prestamo me urge,estatus_solicitud,responder,estatus_solicitud-01,error_tecleo
+C00383,HOLA CCOBRAN COMISIONES,tasa_cat,responder,tasa_cat-12,error_tecleo
+C00384,"buen día, necesito un documento que diga que ya pagué",estado_cuenta,responder,estado_cuenta-11,cortesia
+C00385,hola hay algun programa de paoyo,reestructura,responder,reestructura-13,error_tecleo
+C00386,dicsulpe no se ha acreditado mi pago,pago_no_reflejado,responder,pago_no_reflejado-14,error_tecleo
+C00387,buenas tardes si tengo mal historial me dan crédito gracias,requisitos_credito,responder,requisitos_credito-15,cortesia
+C00388,me puueden prestar si estoy en buro de favor,requisitos_credito,responder,requisitos_credito-07,error_tecleo
+C00389,quiero el resumen de mis pagos me urge,estado_cuenta,responder,estado_cuenta-16,cortesia
+C00390,discullpe cómo saco mis movimientos,estado_cuenta,responder,estado_cuenta-13,error_tecleo
+C00391,"buen dia, como cambio mi drieccion gracias",actualizar_datos,responder,actualizar_datos-05,error_tecleo
+C00392,cual es el costo anual total me urge,tasa_cat,responder,tasa_cat-06,sin_acentos
+C00393,disculpe donde consulto lo q debo porfa,consultar_saldo,responder,consultar_saldo-04,abreviado
+C00394,buenas tardes estoy harto de que no me atiendan me urge,queja,escalar,queja-14,sin_acentos
+C00395,Oye quiero negociar mi deuda,reestructura,responder,reestructura-16,cortesia
+C00396,necesito mis movimientos del ms xfa,estado_cuenta,responder,estado_cuenta-02,error_tecleo
+C00397,oye como hago el pago en linea porfa,medios_pago,responder,medios_pago-16,sin_acentos
+C00398,"buen dia, como descargo mi estado de cuenta porfa",estado_cuenta,responder,estado_cuenta-00,sin_acentos
+C00399,oye cuánto me pueden prestaar,requisitos_credito,responder,requisitos_credito-13,error_tecleo
+C00400,"buen dia, se puede domiciliar el pago",medios_pago,responder,medios_pago-07,sin_acentos
+C00401,hola quiero hablar con un supervisor por faavor,queja,escalar,queja-08,error_tecleo
+C00402,a qué hora puedo ir a la sucursal,sucursales_horarios,responder,sucursales_horarios-13,original
+C00403,"buen dia, tengo respuesta de mi credito por favor",estatus_solicitud,responder,estatus_solicitud-10,sin_acentos
+C00404,necesito un ocumento que diga que ya pague de favor,estado_cuenta,responder,estado_cuenta-11,error_tecleo
+C00405,disculpe a que hora cierran hoy de favor,sucursales_horarios,responder,sucursales_horarios-06,sin_acentos
+C00406,buenas tardes por qué me cobran tantos inteeses por favor,tasa_cat,responder,tasa_cat-05,error_tecleo
+C00407,buenas tardes que documentos piden por favor,requisitos_credito,responder,requisitos_credito-02,sin_acentos
+C00408,hola como veo mi salo en la app?,consultar_saldo,responder,consultar_saldo-07,error_tecleo
+C00409,disculpe cómo saco mis movimientos gracias,estado_cuenta,responder,estado_cuenta-13,cortesia
+C00410,necesito modificar mis datos personales,actualizar_datos,responder,actualizar_datos-03,original
+C00411,cuál es la edad mínima para solicitar,requisitos_credito,responder,requisitos_credito-06,original
+C00412,buenas tardes donde hago mi deposito?,medios_pago,responder,medios_pago-11,sin_acentos
+C00413,cuál es el saldo dde mi préstamo,consultar_saldo,responder,consultar_saldo-02,error_tecleo
+C00414,como va mi solicitud de credito por favor,estatus_solicitud,responder,estatus_solicitud-00,sin_acentos
+C00415,DISCULPE REQUISITOS PARA PYME,requisitos_credito,responder,requisitos_credito-16,mayusculas
+C00416,hola quiero hablar con un supervisor de favoor,queja,escalar,queja-08,error_tecleo
+C00417,hoal mi telefono ya no es el mismo de favor,actualizar_datos,responder,actualizar_datos-10,error_tecleo
+C00418,oye actuualizar domicilio,actualizar_datos,responder,actualizar_datos-11,error_tecleo
+C00419,sigue en revisión mi solicitud,estatus_solicitud,responder,estatus_solicitud-07,original
+C00420,oey aceptan pago con tarjeta?,medios_pago,responder,medios_pago-03,error_tecleo
+C00421,oye me pueden congelar los pagos porfa,reestructura,responder,reestructura-17,sin_acentos
+C00422,NO ME REGISTRARON EL ABONO,pago_no_reflejado,responder,pago_no_reflejado-06,mayusculas
+C00423,"buen dia, pague en oxxo y no me lo han aplicado de favor",pago_no_reflejado,responder,pago_no_reflejado-04,sin_acentos
+C00424,buenas tardes a qué hora abren,sucursales_horarios,responder,sucursales_horarios-01,cortesia
+C00425,"Buen día, qué día es el corte por favor",fecha_pago,responder,fecha_pago-08,cortesia
+C00426,"una pregunta, me quedé sin trabajo y no puedo pagar por favor",reestructura,responder,reestructura-02,cortesia
+C00427,puedo pagar en oxxo de favor,medios_pago,responder,medios_pago-01,cortesia
+C00428,en qué bancos puedo depositar?,medios_pago,responder,medios_pago-08,cortesia
+C00429,HOLA CUAL ES LA SUCURSAL MAS CERCANA,sucursales_horarios,responder,sucursales_horarios-03,mayusculas
+C00430,Buenas tardes dónde están buicados?,sucursales_horarios,responder,sucursales_horarios-08,error_tecleo
+C00431,cuándo me depositan el dineero del préstamo?,estatus_solicitud,responder,estatus_solicitud-14,error_tecleo
+C00432,mi pago de la semana pasada no aparece,pago_no_reflejado,responder,pago_no_reflejado-17,original
+C00433,puedo diferir mis pagos?,reestructura,responder,reestructura-10,cortesia
+C00434,Hola el monto que me cobran no es correcto,aclaracion,escalar,aclaracion-03,cortesia
+C00435,oye cuánto sería para pagar todo de un vez,consultar_saldo,responder,consultar_saldo-15,error_tecleo
+C00436,"una pregunta, por qué me cobran tantos intereses",tasa_cat,responder,tasa_cat-05,cortesia
+C00437,"una pregunta, acceptan pago con tarjeta gracias",medios_pago,responder,medios_pago-03,error_tecleo
+C00438,disculpe no puedo pagar este mes por favor,reestructura,responder,reestructura-00,cortesia
+C00439,"BUEN DÍA, NO RECONOZCO ESTE COBRO",aclaracion,escalar,aclaracion-08,mayusculas
+C00440,cuándo vence mi próxima quincena gracias,fecha_pago,responder,fecha_pago-07,cortesia
+C00441,"Una pregunta, cómo veo mi saldo en la app gracias",consultar_saldo,responder,consultar_saldo-07,cortesia
+C00442,como saber si fui acetpado me urge,estatus_solicitud,responder,estatus_solicitud-16,error_tecleo
+C00443,Disculpe mdoificar mi numero de contacto,actualizar_datos,responder,actualizar_datos-16,error_tecleo
+C00444,cuanto tardan en responder mi solicitud,estatus_solicitud,responder,estatus_solicitud-03,sin_acentos
+C00445,"una pregunta, me siento engañado gracias",queja,escalar,queja-10,cortesia
+C00446,TASA ANUAL DEL PRÉSTAMO POR FAVOR,tasa_cat,responder,tasa_cat-15,mayusculas
+C00447,Oye quiero ver cuánto llevo pagado y cuánto falta por favor,consultar_saldo,responder,consultar_saldo-11,cortesia
+C00448,"buen dia, me pueden prestar si estoy en buro",requisitos_credito,responder,requisitos_credito-07,sin_acentos
+C00449,qué papeles necesito,requisitos_credito,responder,requisitos_credito-08,original
+C00450,tengo respuesta de mi crédito,estatus_solicitud,responder,estatus_solicitud-10,original
+C00451,"buen día, puedo diferir mis pagos",reestructura,responder,reestructura-10,cortesia
+C00452,cuánto voy a pagar en total de intereses,tasa_cat,responder,tasa_cat-03,original
+C00453,cobran comisiones por favor,tasa_cat,responder,tasa_cat-12,cortesia
+C00454,Hola no se ha acreditado mi pago me urge,pago_no_reflejado,responder,pago_no_reflejado-14,cortesia
+C00455,cuando tengo que hacer el siguiente pago,fecha_pago,responder,fecha_pago-09,sin_acentos
+C00456,en q esttus está mi trámite porfa,estatus_solicitud,responder,estatus_solicitud-02,error_tecleo
+C00457,"buen día, de cuánto es el interés anual",tasa_cat,responder,tasa_cat-09,cortesia
+C00458,Oye voy a reportarlos a condusef de favor,queja,escalar,queja-05,cortesia
+C00459,me pasas los datos para transferir,medios_pago,responder,medios_pago-12,original
+C00460,cuanto debo todavia gracias,consultar_saldo,responder,consultar_saldo-14,sin_acentos
+C00461,me cobraron doble el pago,aclaracion,escalar,aclaracion-11,original
+C00462,oye pésima atención e nla sucursal por favor,queja,escalar,queja-06,error_tecleo
+C00463,Cual es el csto anual total?,tasa_cat,responder,tasa_cat-06,error_tecleo
+C00464,"una pregunta, cuanto pago de intereses al final por favor",tasa_cat,responder,tasa_cat-13,sin_acentos
+C00465,"buen día, quiero una constancia de mis pagos porfa",estado_cuenta,responder,estado_cuenta-05,cortesia
+C00466,por qué me cobran tantos intereses,tasa_cat,responder,tasa_cat-05,original
+C00467,quiero saber si me autorizaron,estatus_solicitud,responder,estatus_solicitud-05,original
+C00468,no me llego mi estado de uenta de favor,estado_cuenta,responder,estado_cuenta-01,error_tecleo
+C00469,dónde puedo pagar mi crédito,medios_pago,responder,medios_pago-00,original
+C00470,oye nceesito la carta de liquidación porfa,estado_cuenta,responder,estado_cuenta-07,error_tecleo
+C00471,"Una pregunta, dirección de la sucursal en querétaro?",sucursales_horarios,responder,sucursales_horarios-05,cortesia
+C00472,"una pregunta, me acosan con llamadas de cobranza",queja,escalar,queja-16,sin_acentos
+C00473,buenas tardes pagué por spei y no aparece en mi cuenta de favor,pago_no_reflejado,responder,pago_no_reflejado-15,cortesia
+C00474,cambié de celular y quiero registrarlo,actualizar_datos,responder,actualizar_datos-04,original
+C00475,oye no encuentro mi estado de cuenta en la app porfa,estado_cuenta,responder,estado_cuenta-14,cortesia
+C00476,disculpe me cambie de domcilio me urge,actualizar_datos,responder,actualizar_datos-02,error_tecleo
+C00477,"Una pregunta, de cuánto es el interés anual",tasa_cat,responder,tasa_cat-09,cortesia
+C00478,buenas tardes piden aval para el préstamo por favor,requisitos_credito,responder,requisitos_credito-04,cortesia
+C00479,corregir mi nombre en el sistema,actualizar_datos,responder,actualizar_datos-13,original
+C00480,el interés es muy alto,tasa_cat,responder,tasa_cat-14,original
+C00481,hoa cuándo depositan el crédito aprobado,estatus_solicitud,responder,estatus_solicitud-06,error_tecleo
+C00482,Aceptan efectivo en suucrsal de favor,medios_pago,responder,medios_pago-13,error_tecleo
+C00483,buenas tardes cuánto cobran por pagar tarde de favor,tasa_cat,responder,tasa_cat-16,cortesia
+C00484,"una preunta, por qué me cobran tantos intereses gracias",tasa_cat,responder,tasa_cat-05,error_tecleo
+C00485,"buen día, mi abono no aparece me urge",pago_no_reflejado,responder,pago_no_reflejado-08,cortesia
+C00486,disculpe monto para liquidar anticipadamente de favor,consultar_saldo,responder,consultar_saldo-12,cortesia
+C00487,cada cuándo tengo que pagar,fecha_pago,responder,fecha_pago-05,original
+C00488,OYE PUEDO SACAR UN CREDITO SI SOY INDEPENDIENTE DE FAVOR,requisitos_credito,responder,requisitos_credito-03,mayusculas
+C00489,"buen dia, donde estan ubicados gracias",sucursales_horarios,responder,sucursales_horarios-08,sin_acentos
+C00490,quiero el resumen de mis pagos de favor,estado_cuenta,responder,estado_cuenta-16,sin_acentos
+C00491,dónde hay una sucursal,sucursales_horarios,responder,sucursales_horarios-00,original
+C00492,Disculpe mi correo está mal escrito,actualizar_datos,responder,actualizar_datos-06,cortesia
+C00493,"buen día, el pago quee hice no se ve",pago_no_reflejado,responder,pago_no_reflejado-11,error_tecleo
+C00494,"una pregunta, sse puede reestructurar mi crédito",reestructura,responder,reestructura-03,error_tecleo
+C00495,buenas tardes cuanto me pueden prestar,requisitos_credito,responder,requisitos_credito-13,sin_acentos
+C00496,esto es un pesimo servicio,queja,escalar,queja-09,sin_acentos
+C00497,disculpe exijo una solucóin ya porfa,queja,escalar,queja-13,error_tecleo
+C00498,como tramito un credito gracias,requisitos_credito,responder,requisitos_credito-17,sin_acentos
+C00499,disculpe cuanto es la comision por apertura gracias,tasa_cat,responder,tasa_cat-07,sin_acentos
+C00500,en qué estatus está mi trámite por favor,estatus_solicitud,responder,estatus_solicitud-02,cortesia
+C00501,oye me pueden dar más plazo?,reestructura,responder,reestructura-06,cortesia
+C00502,"uan pregunta, el monto que me cobran no es correcto",aclaracion,escalar,aclaracion-03,error_tecleo
+C00503,disculpe cual es la fecha limite de mi mensualidad me urge,fecha_pago,responder,fecha_pago-03,sin_acentos
+C00504,donde consulto lo q debo xfa,consultar_saldo,responder,consultar_saldo-04,abreviado
+C00505,cuánto debo de mi crédito,consultar_saldo,responder,consultar_saldo-00,original
+C00506,hola cuánto interés cobran?,tasa_cat,responder,tasa_cat-08,cortesia
+C00507,mi pago no sale en la app de favor,pago_no_reflejado,responder,pago_no_reflejado-02,cortesia
+C00508,hola me mandas mi historial,estado_cuenta,responder,estado_cuenta-10,cortesia
+C00509,me amenazaron por teléfono para cobrar,queja,escalar,queja-07,original
+C00510,Oye cuanto debo de mi credito,consultar_saldo,responder,consultar_saldo-00,sin_acentos
+C00511,no reconozco est cobro de favor,aclaracion,escalar,aclaracion-08,error_tecleo
+C00512,quiero mi comprobante de pago,estado_cuenta,responder,estado_cuenta-09,original
+C00513,hola necesito mis movimientos del mes,estado_cuenta,responder,estado_cuenta-02,sin_acentos
+C00514,cuál es la fecha límite de mi mensualidad,fecha_pago,responder,fecha_pago-03,original
+C00515,DISCULPE ME PASAS LOS DATOS PARA TRANSFERIR,medios_pago,responder,medios_pago-12,mayusculas
+C00516,cambié mi correo electrónico,actualizar_datos,responder,actualizar_datos-09,original
+C00517,buenas tardes cuánto tengo que pagar para terminar mi crédito,consultar_saldo,responder,consultar_saldo-06,cortesia
+C00518,EL INTERÉS ES MUY ALTO POR FAVOR,tasa_cat,responder,tasa_cat-14,mayusculas
+C00519,hola ha algun programa de apoyo xfa,reestructura,responder,reestructura-13,error_tecleo
+C00520,"UNA PREGUNTA, NADIE ME RESUELVE NADA",queja,escalar,queja-04,mayusculas
+C00521,disculpe me atrasé y no sé qué hacer porfa,reestructura,responder,reestructura-11,cortesia
+C00522,"una pregunta, no reconozco este cobro porfa",aclaracion,escalar,aclaracion-08,cortesia
+C00523,Disculpe cómmo solicito un préstamo?,requisitos_credito,responder,requisitos_credito-09,error_tecleo
+C00524,NUMERO DE CUENTA PARA PAGGAR XFA,medios_pago,responder,medios_pago-15,error_tecleo
+C00525,CUANDO TENGO QUE HACER EL SIGUIENTE PAGO,fecha_pago,responder,fecha_pago-09,mayusculas
+C00526,"buen dia, me aplicaron un cargo indebido porfa",aclaracion,escalar,aclaracion-10,sin_acentos
+C00527,cuándo vence mi próxima quincena me urge,fecha_pago,responder,fecha_pago-07,cortesia
+C00528,sigue en rvision mi solicitud por favor,estatus_solicitud,responder,estatus_solicitud-07,error_tecleo
+C00529,DISCULPE CAMBIO DE DATOS DE CONTACTO PORFA,actualizar_datos,responder,actualizar_datos-17,mayusculas
+C00530,buenas tardes dónde descargo mi estado de cuenta?,estado_cuenta,responder,estado_cuenta-08,cortesia
+C00531,me atrase y no se que hacer de favor,reestructura,responder,reestructura-11,sin_acentos
+C00532,buenas tardes como solicito un prestamo?,requisitos_credito,responder,requisitos_credito-09,sin_acentos
+C00533,acepan efectivo en sucursal gracias,medios_pago,responder,medios_pago-13,error_tecleo
+C00534,como tramito un credito me urge,requisitos_credito,responder,requisitos_credito-17,sin_acentos
+C00535,disculpe el trato fue ggrosero,queja,escalar,queja-12,error_tecleo
+C00536,a q hora puedo ir a la sucursal grcias,sucursales_horarios,responder,sucursales_horarios-13,error_tecleo
+C00537,buenas tardes abren en domingo porfa,sucursales_horarios,responder,sucursales_horarios-04,cortesia
+C00538,oye pagué en oxxo y no me lo han aplicado,pago_no_reflejado,responder,pago_no_reflejado-04,cortesia
+C00539,disculpe aparece un pago que yo no hice,aclaracion,escalar,aclaracion-06,cortesia
+C00540,cómo veo mi saldo en la app,consultar_saldo,responder,consultar_saldo-07,original
+C00541,"buen dia, me amenazaron por telefono para cobrar gracias",queja,escalar,queja-07,sin_acentos
+C00542,"una pregunta, quiero hablar con un supervisor?",queja,escalar,queja-08,cortesia
+C00543,me estan cobrando algo q no es me urge,aclaracion,escalar,aclaracion-09,abreviado
+C00544,oye mi pago de la semana pasada no aparece por favor,pago_no_reflejado,responder,pago_no_reflejado-17,sin_acentos
+C00545,quiero que revisen un cobro,aclaracion,escalar,aclaracion-12,original
+C00546,buenas tardes mi pago nno sale en la app,pago_no_reflejado,responder,pago_no_reflejado-02,error_tecleo
+C00547,"buen día, cnto tarda en verse mi pago xfa",pago_no_reflejado,responder,pago_no_reflejado-05,abreviado
+C00548,cuánto interés cobran,tasa_cat,responder,tasa_cat-08,original
+C00549,me cobraron de más,aclaracion,escalar,aclaracion-00,original
+C00550,oye como descargo mi estao de cuenta gracias,estado_cuenta,responder,estado_cuenta-00,error_tecleo
+C00551,Disculpe quiero que revvisen un cobro,aclaracion,escalar,aclaracion-12,error_tecleo
+C00552,buenas tardes puedo pagar por spei gracias,medios_pago,responder,medios_pago-10,cortesia
+C00553,"una pregunta, neesito mis movimientos del mes porfa",estado_cuenta,responder,estado_cuenta-02,error_tecleo
+C00554,no veo reflejado mi deposito me ureg,pago_no_reflejado,responder,pago_no_reflejado-10,error_tecleo
+C00555,"una pregunta, la tasa es fija o variabe",tasa_cat,responder,tasa_cat-04,error_tecleo
+C00556,cuanto seria para pagar todo de una vez,consultar_saldo,responder,consultar_saldo-15,sin_acentos
+C00557,oye quiero una prórroga xfa,reestructura,responder,reestructura-01,abreviado
+C00558,tengo problemas para pagar que opciones hay de favor,reestructura,responder,reestructura-07,sin_acentos
+C00559,de cuánto es la penalización por atraso,tasa_cat,responder,tasa_cat-17,original
+C00560,"una pregunta, puedo pagar en una tienda de conveniencia",medios_pago,responder,medios_pago-05,cortesia
+C00561,me cobraron dooble el pago?,aclaracion,escalar,aclaracion-11,error_tecleo
+C00562,oye sigue pendiente mi trámite porfa,estatus_solicitud,responder,estatus_solicitud-12,cortesia
+C00563,no encuentro mi estado de cuenta en la app,estado_cuenta,responder,estado_cuenta-14,original
+C00564,Qué se necesita para un préstamo personal de favor,requisitos_credito,responder,requisitos_credito-12,cortesia
+C00565,"buen día, requisitos para pyme?",requisitos_credito,responder,requisitos_credito-16,cortesia
+C00566,ya deposité y me sigue saliendo vencido,pago_no_reflejado,responder,pago_no_reflejado-16,original
+C00567,"buen día, dirección de la sucursal en querétaro me urge",sucursales_horarios,responder,sucursales_horarios-05,cortesia
+C00568,qué se necesita para un préstamo personal,requisitos_credito,responder,requisitos_credito-12,original
+C00569,me cargaron intereses que no corresponden,aclaracion,escalar,aclaracion-14,original
+C00570,"una preguunta, cómo registro mi nuevo número",actualizar_datos,responder,actualizar_datos-12,error_tecleo
+C00571,qué día me toca pagar gracias,fecha_pago,responder,fecha_pago-01,cortesia
+C00572,no me alcanza para la mensualidad por favor,reestructura,responder,reestructura-09,sin_acentos
+C00573,Cómo saber si fui aceptado,estatus_solicitud,responder,estatus_solicitud-16,original
+C00574,"buen día, puedo pagar menos este mes",reestructura,responder,reestructura-04,cortesia
+C00575,buenas tardes abren en días festvos,sucursales_horarios,responder,sucursales_horarios-16,error_tecleo
+C00576,Hay un cargo que no reconozco por favor,aclaracion,escalar,aclaracion-01,cortesia
+C00577,me siento engañado gracias,queja,escalar,queja-10,cortesia
+C00578,oye cuándo depositan el cred aprobado?,estatus_solicitud,responder,estatus_solicitud-06,abreviado
+C00579,hola mi abono no aparece me urge,pago_no_reflejado,responder,pago_no_reflejado-08,cortesia
+C00580,cambio de datos de contacto porfa,actualizar_datos,responder,actualizar_datos-17,cortesia
+C00581,cuándo me dicen si me dan el préstamo,estatus_solicitud,responder,estatus_solicitud-11,original
+C00582,oye hay un cargo q no reconozco,aclaracion,escalar,aclaracion-01,abreviado
+C00583,puedo sacar un crédito si soy independiente,requisitos_credito,responder,requisitos_credito-03,original
+C00584,hola cuanto tarda en verse mi pago de ffavor,pago_no_reflejado,responder,pago_no_reflejado-05,error_tecleo
+C00585,pésima atención en la sucursal,queja,escalar,queja-06,original
+C00586,quiero actualizar mi información,actualizar_datos,responder,actualizar_datos-08,original
+C00587,"buen día, deposité ayer y sigue saliendo q debo porfa",pago_no_reflejado,responder,pago_no_reflejado-03,abreviado
+C00588,no me alcanza para la mesnualidad,reestructura,responder,reestructura-09,error_tecleo
+C00589,cuánto me queda de deuda,consultar_saldo,responder,consultar_saldo-17,original
+C00590,si tengo mal historial me dan crédito,requisitos_credito,responder,requisitos_credito-15,original
+C00591,dónde hay una sucursal me urge,sucursales_horarios,responder,sucursales_horarios-00,cortesia
+C00592,cómo descargo mi estado de cuenta,estado_cuenta,responder,estado_cuenta-00,original
+C00593,Hola quiero levantar una aclaracion porfa,aclaracion,escalar,aclaracion-04,sin_acentos
+C00594,Disculpe seguimiento a mi solicitud de prestamo me urge,estatus_solicitud,responder,estatus_solicitud-17,sin_acentos
+C00595,Cual es la clabe para transerir mi pago por favor,medios_pago,responder,medios_pago-02,error_tecleo
+C00596,aceptan efectivo en sucursal me urge,medios_pago,responder,medios_pago-13,sin_acentos
+C00597,"buen día, no me llegó mi estado de cuenta",estado_cuenta,responder,estado_cuenta-01,cortesia
+C00598,cuál es el saldo de mi présttamo de favor,consultar_saldo,responder,consultar_saldo-02,error_tecleo
+C00599,"buen día, no entiendo este cargo y creo que está mal de favor",aclaracion,escalar,aclaracion-17,cortesia
+C00600,qué porcentaje de interés manejan,tasa_cat,responder,tasa_cat-10,original
+C00601,"una preugnta, que paso con mi solicitud",estatus_solicitud,responder,estatus_solicitud-08,error_tecleo
+C00602,exijo una solución ya porfa,queja,escalar,queja-13,cortesia
+C00603,buenas tardes cuando me dicen si me dan el pretsamo,estatus_solicitud,responder,estatus_solicitud-11,error_tecleo
+C00604,cntto debo de mi cred,consultar_saldo,responder,consultar_saldo-00,error_tecleo
+C00605,oye a qué hora cierran hoy,sucursales_horarios,responder,sucursales_horarios-06,cortesia
+C00606,hola necesito modifficar mis datos personales?,actualizar_datos,responder,actualizar_datos-03,error_tecleo
+C00607,cnto interés cobran me urge,tasa_cat,responder,tasa_cat-08,abreviado
+C00608,disculpe cómo registro mi nuevo número porfa,actualizar_datos,responder,actualizar_datos-12,cortesia
+C00609,puedo pedir crédito sin comprobante de ingresos,requisitos_credito,responder,requisitos_credito-14,original
+C00610,Buenas tardes estoy muy molesto con el servicio porfa,queja,escalar,queja-02,cortesia
+C00611,estado de cuenta del mes pasado gracias,estado_cuenta,responder,estado_cuenta-15,cortesia
+C00612,"una pregunta, vence manana mi pago o pasado de favor",fecha_pago,responder,fecha_pago-12,sin_acentos
+C00613,hola me cambié de domicilio,actualizar_datos,responder,actualizar_datos-02,cortesia
+C00614,deposité ayer y sigue saliendo que debo,pago_no_reflejado,responder,pago_no_reflejado-03,original
+C00615,hay un error en mi estado de cuenta,aclaracion,escalar,aclaracion-15,original
+C00616,buenas tardes quué pasó con mi solicitud?,estatus_solicitud,responder,estatus_solicitud-08,error_tecleo
+C00617,Oye me hicieron esperar hras xfa,queja,escalar,queja-11,error_tecleo
+C00618,estoy harto de que no me atiendan me urge,queja,escalar,queja-14,cortesia
+C00619,quiero saber is me autorizaron me urge,estatus_solicitud,responder,estatus_solicitud-05,error_tecleo
+C00620,hola aparece un paggo q yo no hice porfa,aclaracion,escalar,aclaracion-06,error_tecleo
+C00621,"una pregunta, no me alcanza para la mensualidad me urge",reestructura,responder,reestructura-09,sin_acentos
+C00622,buenas tardes me mandas mi historial,estado_cuenta,responder,estado_cuenta-10,sin_acentos
+C00623,mi saldo no coincide con lo que pagué,aclaracion,escalar,aclaracion-07,original
+C00624,hola puedo pagar con mi tarjeta de debito desde el celular de favor,medios_pago,responder,medios_pago-17,sin_acentos
+C00625,me cobraron doble el ppago porfa,aclaracion,escalar,aclaracion-11,error_tecleo
+C00626,oye abren en domingo porfa,sucursales_horarios,responder,sucursales_horarios-04,sin_acentos
+C00627,necesito un documento q diga q ya pagué gracias,estado_cuenta,responder,estado_cuenta-11,abreviado
+C00628,oye ya revisaron mis documentos,estatus_solicitud,responder,estatus_solicitud-09,cortesia
+C00629,disculpe me aprobaron o me rechazaron por favor,estatus_solicitud,responder,estatus_solicitud-13,cortesia
+C00630,oye me cargaron intereses que no corresponden,aclaracion,escalar,aclaracion-14,cortesia
+C00631,información de mi saldo,consultar_saldo,responder,consultar_saldo-16,original
+C00632,"Una pregunta, cuanto debo de mi credito porfa",consultar_saldo,responder,consultar_saldo-00,sin_acentos
+C00633,si tengo mal historial me dan credito,requisitos_credito,responder,requisitos_credito-15,sin_acentos
+C00634,"una pregunta, como sco mis movimientos",estado_cuenta,responder,estado_cuenta-13,error_tecleo
+C00635,quiero una prorroga,reestructura,responder,reestructura-01,sin_acentos
+C00636,"buen día, neccesito ayuda para pagar xfa",reestructura,responder,reestructura-08,error_tecleo
+C00637,Hola qéu día se vence la mensualidad?,fecha_pago,responder,fecha_pago-16,error_tecleo
+C00638,Hola necesito modificar mis datos personales,actualizar_datos,responder,actualizar_datos-03,cortesia
+C00639,"una pregunta, me cobraron una comision que no debia",aclaracion,escalar,aclaracion-05,sin_acentos
+C00640,buenas tardes sigue pendiente mi tramite por favor,estatus_solicitud,responder,estatus_solicitud-12,sin_acentos
+C00641,hola formas de pag disponibles,medios_pago,responder,medios_pago-09,error_tecleo
+C00642,hola puedo pagar en oxxo,medios_pago,responder,medios_pago-01,sin_acentos
+C00643,nadie me resuelve nada,queja,escalar,queja-04,original
+C00644,hloa el monto q me cobran no es correcto?,aclaracion,escalar,aclaracion-03,error_tecleo
+C00645,HOLA ME SIGUEN COBRANDO AUNQUE YA PAGUE ME URGE,pago_no_reflejado,responder,pago_no_reflejado-12,mayusculas
+C00646,pagué por spei y no aparece en mi cuenta,pago_no_reflejado,responder,pago_no_reflejado-15,original
+C00647,el interés es muy alto rgacias,tasa_cat,responder,tasa_cat-14,error_tecleo
+C00648,que horario tienen los sabados,sucursales_horarios,responder,sucursales_horarios-02,sin_acentos
+C00649,Disculpe cuánto voy a pagar en total de intereses,tasa_cat,responder,tasa_cat-03,cortesia
+C00650,buenas tardes cuánto me queda de deuda,consultar_saldo,responder,consultar_saldo-17,cortesia
+C00651,hola q necesito para pedi un cred?,requisitos_credito,responder,requisitos_credito-00,error_tecleo
+C00652,Hay un error en mi estado de cuenta porfa,aclaracion,escalar,aclaracion-15,cortesia
+C00653,disculpe como pago desde la app por favor,medios_pago,responder,medios_pago-04,sin_acentos
+C00654,"buen día, formas de pago disponibles?",medios_pago,responder,medios_pago-09,cortesia
+C00655,como actualizo mi correo mme urge,actualizar_datos,responder,actualizar_datos-01,error_tecleo
+C00656,cuánto tengo que pagar para terminar mi crédito,consultar_saldo,responder,consultar_saldo-06,original
+C00657,oye por q me cobran tantos intereses porfa,tasa_cat,responder,tasa_cat-05,abreviado
+C00658,Dónde descargo mi estado de cuenta de favor,estado_cuenta,responder,estado_cuenta-08,cortesia
+C00659,disculpe cuanto pago de intereses al final de favor,tasa_cat,responder,tasa_cat-13,sin_acentos
+C00660,oye donde estan ubicados porfa,sucursales_horarios,responder,sucursales_horarios-08,sin_acentos
+C00661,"buen día, puedo ammpliar el plazo de mi cred porfa",reestructura,responder,reestructura-14,error_tecleo
+C00662,disculpe puedo pagar menos este mes gracias,reestructura,responder,reestructura-04,cortesia
+C00663,oye cuándo ess mi fecha de pago me urge,fecha_pago,responder,fecha_pago-00,error_tecleo
+C00664,me llaman a cada rato para cobrarme me urge,queja,escalar,queja-03,cortesia
+C00665,hola me cargaron intereses q no corresponden xfa,aclaracion,escalar,aclaracion-14,abreviado
+C00666,DISCULPE A QUÉ HORA PUEDO IR A LA SUCURSAL?,sucursales_horarios,responder,sucursales_horarios-13,mayusculas
+C00667,hola quiero actualizar mi informacion,actualizar_datos,responder,actualizar_datos-08,sin_acentos
+C00668,Oye qué necesito para pedir un crédito,requisitos_credito,responder,requisitos_credito-00,cortesia
+C00669,dónde hago mi depósito,medios_pago,responder,medios_pago-11,original
+C00670,se puede reestructurar mi crédito,reestructura,responder,reestructura-03,original
+C00671,vence mañana mi pago o pasado,fecha_pago,responder,fecha_pago-12,original
+C00672,quiero cambiar mi númer ode teléfono,actualizar_datos,responder,actualizar_datos-00,error_tecleo
+C00673,buenas tarrdes cuando cae mi pago de este mes?,fecha_pago,responder,fecha_pago-14,error_tecleo
+C00674,"una pregunta, se puede pagar en walmart o en farmacias xfa",medios_pago,responder,medios_pago-14,abreviado
+C00675,hasta qué día puedo pagar sin recargo,fecha_pago,responder,fecha_pago-15,original
+C00676,cómo va mi solicitud de crédito,estatus_solicitud,responder,estatus_solicitud-00,original
+C00677,oye me cobraron una comisión q no debía gracias,aclaracion,escalar,aclaracion-05,abreviado
+C00678,buenas tardes cnto cobran de interés al mes me urge,tasa_cat,responder,tasa_cat-02,abreviado
+C00679,disculpe como cambio mi direccion por favor,actualizar_datos,responder,actualizar_datos-05,sin_acentos
+C00680,disculpe informacion de mi saldo gracias,consultar_saldo,responder,consultar_saldo-16,sin_acentos
+C00681,ya transferí pero sigue igual mi saldo,pago_no_reflejado,responder,pago_no_reflejado-09,original
+C00682,buenas tardes puedo pagar por spei me urge,medios_pago,responder,medios_pago-10,sin_acentos
+C00683,oye cuánto tardan en responder mi solicitud,estatus_solicitud,responder,estatus_solicitud-03,cortesia
+C00684,cuánto es mi deuda total,consultar_saldo,responder,consultar_saldo-09,original
+C00685,mi pago no sale en la app gracias,pago_no_reflejado,responder,pago_no_reflejado-02,sin_acentos
+C00686,cuándo me depositan el dinero del préstamo gracias,estatus_solicitud,responder,estatus_solicitud-14,cortesia
+C00687,hola cuánto es la coisión por apertura gracias,tasa_cat,responder,tasa_cat-07,error_tecleo
+C00688,buenas tardes me aprobaron o me rechazaron graciaas,estatus_solicitud,responder,estatus_solicitud-13,error_tecleo
+C00689,disculpe mme cobraron doble el pago porfa,aclaracion,escalar,aclaracion-11,error_tecleo
+C00690,oye cuándo vence mi próxima quincena de faovr,fecha_pago,responder,fecha_pago-07,error_tecleo
+C00691,"una pregnta, dónde hay una sucursal de favor",sucursales_horarios,responder,sucursales_horarios-00,error_tecleo
+C00692,YA APROBAON MI PRÉSTAMO POR FAVOR,estatus_solicitud,responder,estatus_solicitud-01,error_tecleo
+C00693,hay un crgo que no reconozco,aclaracion,escalar,aclaracion-01,error_tecleo
+C00694,Hola cnto debo todavía,consultar_saldo,responder,consultar_saldo-14,abreviado
+C00695,quiero nua prórroga,reestructura,responder,reestructura-01,error_tecleo
+C00696,Disculpe hasta cuándo tengo para pagar este mes gracias,fecha_pago,responder,fecha_pago-02,cortesia
+C00697,"buen día, formas de pago disponibles de favor",medios_pago,responder,medios_pago-09,cortesia
+C00698,hola pesima atencion en la sucursal porfa,queja,escalar,queja-06,sin_acentos
+C00699,quiero q revisen un cobro,aclaracion,escalar,aclaracion-12,abreviado
+C00700,modificar mi número de contacto,actualizar_datos,responder,actualizar_datos-16,original
+C00701,buenas tardes cuál es la sucursal más cercana?,sucursales_horarios,responder,sucursales_horarios-03,cortesia
+C00702,buenas tardes ya revisaron mis documentos de favor,estatus_solicitud,responder,estatus_solicitud-09,cortesia
+C00703,oye cuál es la dirección,sucursales_horarios,responder,sucursales_horarios-12,cortesia
+C00704,formas de pago disponibles me urge,medios_pago,responder,medios_pago-09,sin_acentos
+C00705,Buenas tardes necesito un convenio de pago,reestructura,responder,reestructura-05,sin_acentos
+C00706,disculpe el asesor me trató muy mal,queja,escalar,queja-01,cortesia
+C00707,Quiero cambiar mi número de teléfono,actualizar_datos,responder,actualizar_datos-00,original
+C00708,disculpe cual es la sucursal mas cercana,sucursales_horarios,responder,sucursales_horarios-03,sin_acentos
+C00709,cuándo es mi fecha de pago por favor,fecha_pago,responder,fecha_pago-00,cortesia
+C00710,hola cuándo es mi fecha e pago de favor,fecha_pago,responder,fecha_pago-00,error_tecleo
+C00711,el monto que me cobran no es correcto,aclaracion,escalar,aclaracion-03,original
+C00712,quiero el resumen de mis pagos,estado_cuenta,responder,estado_cuenta-16,original
+C00713,cuantoo me qda de deuda gracias,consultar_saldo,responder,consultar_saldo-17,error_tecleo
+C00714,me aplicaron un cargo indebido porfa,aclaracion,escalar,aclaracion-10,cortesia
+C00715,Quiero poer una queja?,queja,escalar,queja-00,error_tecleo
+C00716,me atrasé y no sé qué hacer,reestructura,responder,reestructura-11,original
+C00717,oye como saco mis movimientos grcaias,estado_cuenta,responder,estado_cuenta-13,error_tecleo
+C00718,cuál es mi día de pago,fecha_pago,responder,fecha_pago-10,original
+C00719,dónde veo mi historial de pagos porfa,estado_cuenta,responder,estado_cuenta-03,cortesia
+C00720,quiero actualizar mi informacion gracias,actualizar_datos,responder,actualizar_datos-08,sin_acentos
+C00721,quiero ver cuanto llevo pagado y cuanto falta porfa,consultar_saldo,responder,consultar_saldo-11,sin_acentos
+C00722,oye cuanto cobran por pagar tarde,tasa_cat,responder,tasa_cat-16,sin_acentos
+C00723,HOLA HORARIO DE SUCURSAL ENTRE SEMANA POR FAVOR,sucursales_horarios,responder,sucursales_horarios-15,mayusculas
+C00724,Que dia se vence la mensualidad de favor,fecha_pago,responder,fecha_pago-16,sin_acentos
+C00725,Ya paso una semana y no se nada de mi solicitud,estatus_solicitud,responder,estatus_solicitud-15,sin_acentos
+C00726,oye ssi tengo mal historial me dan credito,requisitos_credito,responder,requisitos_credito-15,error_tecleo
+C00727,nadie me resuelve nada de favor,queja,escalar,queja-04,cortesia
+C00728,oye necesito un documento que diga que ya pagué,estado_cuenta,responder,estado_cuenta-11,cortesia
+C00729,mi abono no aparece,pago_no_reflejado,responder,pago_no_reflejado-08,original
+C00730,Disculpe puedo pagar en oxxo,medios_pago,responder,medios_pago-01,sin_acentos
+C00731,Hola se me olvidó q día vence mi pago xfa,fecha_pago,responder,fecha_pago-04,abreviado
+C00732,cuándo es mi fecha de pago,fecha_pago,responder,fecha_pago-00,original
+C00733,no entiendo este cargo y creo que está mal,aclaracion,escalar,aclaracion-17,original
+C00734,"una pregunta, q día ees el corte?",fecha_pago,responder,fecha_pago-08,error_tecleo
+C00735,"bune día, cuánto voy a pagar en total de intereses de favor",tasa_cat,responder,tasa_cat-03,error_tecleo
+C00736,Hola quiiero saber si me autorizaron,estatus_solicitud,responder,estatus_solicitud-05,error_tecleo
+C00737,cobran comisiones gracias,tasa_cat,responder,tasa_cat-12,cortesia
+C00738,quiero una constancia de mis pagos,estado_cuenta,responder,estado_cuenta-05,original
+C00739,oye donde queda la oficina mas cerca de mi me urge,sucursales_horarios,responder,sucursales_horarios-14,sin_acentos
+C00740,ya pasó una semana y no sé nada de mi solicitud por favor,estatus_solicitud,responder,estatus_solicitud-15,cortesia
+C00741,estoy enfermo y no puedo pagar,reestructura,responder,reestructura-15,original
+C00742,Buenas tardes quiero pedir un crédito nuevo de favor,requisitos_credito,responder,requisitos_credito-10,cortesia
+C00743,disculpe mi pago es los días 15 o los 30 por favor,fecha_pago,responder,fecha_pago-17,cortesia
+C00744,pagué en oxxo y no me lo han aplicado,pago_no_reflejado,responder,pago_no_reflejado-04,original
+C00745,disculpe estoy enfermo y no puedo pagar por favor,reestructura,responder,reestructura-15,cortesia
+C00746,disculpe estado de cuenta del mes pasado gracias,estado_cuenta,responder,estado_cuenta-15,sin_acentos
+C00747,"Buen día, me acosan con llamadas de cobranza porfa",queja,escalar,queja-16,cortesia
+C00748,oye no encuentro mi estado de cuenta en la app me urge,estado_cuenta,responder,estado_cuenta-14,sin_acentos
+C00749,sigue en revisión mi solicitud gracias,estatus_solicitud,responder,estatus_solicitud-07,cortesia
+C00750,"Buen dia, voy a reportarlos a condusef porfa",queja,escalar,queja-05,sin_acentos
+C00751,Puedo diferir mis pagos pro favor,reestructura,responder,reestructura-10,error_tecleo
+C00752,oye cuál es el saldo ed mi préstamo porfa,consultar_saldo,responder,consultar_saldo-02,error_tecleo
+C00753,mi teléfono ya no es el mismo de favor,actualizar_datos,responder,actualizar_datos-10,cortesia
+C00754,hola me dices mi adeudo?,consultar_saldo,responder,consultar_saldo-10,cortesia
+C00755,"una pregunta, sigue penndiente mi tramite gracias",estatus_solicitud,responder,estatus_solicitud-12,error_tecleo
+C00756,dónde están ubicados,sucursales_horarios,responder,sucursales_horarios-08,original
+C00757,oye cual es mi saldo al dia de hoy me urge,consultar_saldo,responder,consultar_saldo-13,sin_acentos
+C00758,"Buen da, qué porcentaje de interés manejan",tasa_cat,responder,tasa_cat-10,error_tecleo
+C00759,exijo una solución ya,queja,escalar,queja-13,original
+C00760,buenas tardes de cnto es la penalización por atraaso,tasa_cat,responder,tasa_cat-17,error_tecleo
+C00761,disculpe cuánto cobran de interés al mes,tasa_cat,responder,tasa_cat-02,cortesia
+C00762,Buenas tardes la tasa es fija o variable me urge,tasa_cat,responder,tasa_cat-04,cortesia
+C00763,"Buen día, puedo pagar en una tienda de conveniencia de favor",medios_pago,responder,medios_pago-05,cortesia
+C00764,neesito comprobante de ingresos,requisitos_credito,responder,requisitos_credito-05,error_tecleo
+C00765,no me llego mi estado de cuenta me urge,estado_cuenta,responder,estado_cuenta-01,sin_acentos
+C00766,cuánto debo todavía,consultar_saldo,responder,consultar_saldo-14,original
+C00767,"una pregunta, cuanto pago de intereses al final porfa",tasa_cat,responder,tasa_cat-13,sin_acentos
+C00768,Disculpe se puede pagar en walmart o en farmacias,medios_pago,responder,medios_pago-14,cortesia
+C00769,buenas tardes quiero cambiar el correo donde me llegan las notificaciones?,actualizar_datos,responder,actualizar_datos-14,cortesia
+C00770,buenas tardes cuánto sería para paagr todo de una vez?,consultar_saldo,responder,consultar_saldo-15,error_tecleo
+C00771,estan abiertos hoy,sucursales_horarios,responder,sucursales_horarios-10,sin_acentos
+C00772,quiero bajar la mensualidad,reestructura,responder,reestructura-12,original
+C00773,"una pregunta, cuanto cobran por pagar tarde",tasa_cat,responder,tasa_cat-16,sin_acentos
+C00774,"buen dia, mi telefono ya no es el mismo porfa",actualizar_datos,responder,actualizar_datos-10,sin_acentos
+C00775,hola cómo obtengo un comprobante de pago,estado_cuenta,responder,estado_cuenta-06,cortesia
+C00776,esto es un pésimo servicio por favor,queja,escalar,queja-09,cortesia
+C00777,"una pregunta, la tasa es fija o variable",tasa_cat,responder,tasa_cat-04,cortesia
+C00778,disculpe ya revisaron mis docuemntos me urge,estatus_solicitud,responder,estatus_solicitud-09,error_tecleo
+C00779,"buuen día, qué papeles necesito",requisitos_credito,responder,requisitos_credito-08,error_tecleo
+C00780,puedo pagar en una tienda de conveniencia,medios_pago,responder,medios_pago-05,original
+C00781,quiero cambiar mi número de teléfono de favor,actualizar_datos,responder,actualizar_datos-00,cortesia
+C00782,seguimiento a mi solicitud de préstamo,estatus_solicitud,responder,estatus_solicitud-17,original
+C00783,me descontaron dos veces de favor,aclaracion,escalar,aclaracion-02,cortesia
+C00784,cuál es el costo anual total,tasa_cat,responder,tasa_cat-06,original
+C00785,hola me dijeron que me llamarían y no me han dicho nada porfa,estatus_solicitud,responder,estatus_solicitud-04,cortesia
+C00786,"una pregunta, cuál es la tasa de interés",tasa_cat,responder,tasa_cat-00,cortesia
+C00787,ya deposité y me sigue saliendo vencido me urge,pago_no_reflejado,responder,pago_no_reflejado-16,cortesia
+C00788,"buen dia, como solicito un prestamo porfa",requisitos_credito,responder,requisitos_credito-09,sin_acentos
+C00789,hola horario de sucursal entre semana,sucursales_horarios,responder,sucursales_horarios-15,sin_acentos
+C00790,buenas tardes cuándo vence mi próxima quicena?,fecha_pago,responder,fecha_pago-07,error_tecleo
+C00791,Hola como registro mi nuevo numero,actualizar_datos,responder,actualizar_datos-12,sin_acentos
+C00792,cual es la fecha limite de mi mensualidad,fecha_pago,responder,fecha_pago-03,sin_acentos
+C00793,hola cambi ede celular y quiero registrarlo?,actualizar_datos,responder,actualizar_datos-04,error_tecleo
+C00794,"buen dí, cuándo depositan el cred aprobado",estatus_solicitud,responder,estatus_solicitud-06,error_tecleo
+C00795,quiero una consatncia de mis pagos,estado_cuenta,responder,estado_cuenta-05,error_tecleo
+C00796,me cobraron una penalizacion injusta de favvor,aclaracion,escalar,aclaracion-16,error_tecleo
+C00797,oye están abiertos hoy,sucursales_horarios,responder,sucursales_horarios-10,cortesia
+C00798,"buen día, el cobro está mal xfa",aclaracion,escalar,aclaracion-13,abreviado
+C00799,puedo pagar por spei,medios_pago,responder,medios_pago-10,original
+C00800,"una pregunta, no veo refflejado mi deposito",pago_no_reflejado,responder,pago_no_reflejado-10,error_tecleo
+C00801,buenas tardes mi saldo no coincide con lo q pagué,aclaracion,escalar,aclaracion-07,abreviado
+C00802,disculp eme descontaron dos veces gracias,aclaracion,escalar,aclaracion-02,error_tecleo
+C00803,MI PAGO NO SALE EN LA APP,pago_no_reflejado,responder,pago_no_reflejado-02,mayusculas
+C00804,formas de pago disponibles,medios_pago,responder,medios_pago-09,original
+C00805,"buen día, documento de liquidacinó de mi cred?",estado_cuenta,responder,estado_cuenta-17,error_tecleo
+C00806,número de cuenta para pagar porfa,medios_pago,responder,medios_pago-15,cortesia
+C00807,"buen dia, saldo actual de mi cuenta de favor",consultar_saldo,responder,consultar_saldo-08,sin_acentos
+C00808,oye cuándo es mi fecha de pago,fecha_pago,responder,fecha_pago-00,cortesia
+C00809,QUIERO EL RESUMEN DE MIS PAGOS DE FAVOR,estado_cuenta,responder,estado_cuenta-16,mayusculas
+C00810,Tienen sucursal en san juan del rio gracias,sucursales_horarios,responder,sucursales_horarios-07,sin_acentos
+C00811,"Buen día, en qué bancos uedo depositar",medios_pago,responder,medios_pago-08,error_tecleo
+C00812,disculpe me atrase y no se qeu hacer,reestructura,responder,reestructura-11,error_tecleo
+C00813,"buen día, hay oficina en el centro",sucursales_horarios,responder,sucursales_horarios-11,cortesia
+C00814,"buen día, cuánto debo de mi crédito?",consultar_saldo,responder,consultar_saldo-00,cortesia
+C00815,disculpe cuales son los requuisitos para un prestamo,requisitos_credito,responder,requisitos_credito-01,error_tecleo
+C00816,mi abono no aparece porfa,pago_no_reflejado,responder,pago_no_reflejado-08,cortesia
+C00817,disculpe nadie me resuelve nada?,queja,escalar,queja-04,sin_acentos
+C00818,hola cuándo cae mi pago de este mes,fecha_pago,responder,fecha_pago-14,cortesia
+C00819,cuánto sería para pagar todo de una vez,consultar_saldo,responder,consultar_saldo-15,original
+C00820,en qué fecha debo depositar,fecha_pago,responder,fecha_pago-11,original
+C00821,DISCULPE CUÁL ES LA CLABE PARA TRANSEFRIR MI PAGO ME URGE,medios_pago,responder,medios_pago-02,error_tecleo
+C00822,buenas tardes en q estatus esta mi tramite,estatus_solicitud,responder,estatus_solicitud-02,abreviado
+C00823,"buen día, tasa anual dl préstamo me urge",tasa_cat,responder,tasa_cat-15,error_tecleo
+C00824,cómo registro mi nuevo número,actualizar_datos,responder,actualizar_datos-12,original
+C00825,Disculpe quiero cambiar el correo donde me llegan las notificaciones?,actualizar_datos,responder,actualizar_datos-14,cortesia
+C00826,buenas tardes cnto me qda de deuda,consultar_saldo,responder,consultar_saldo-17,abreviado
+C00827,cada cuando tengo que pagar,fecha_pago,responder,fecha_pago-05,sin_acentos
+C00828,cómo saco mis movimientos,estado_cuenta,responder,estado_cuenta-13,original
+C00829,dónde qda la oficina más cerca de mí gracisa,sucursales_horarios,responder,sucursales_horarios-14,error_tecleo
+C00830,cuál es la clabe para transferir mi pago?,medios_pago,responder,medios_pago-02,cortesia
+C00831,HOLA ME COBRRON UNA COMISION QUE NO DEBIA,aclaracion,escalar,aclaracion-05,error_tecleo
+C00832,quiero actualizar mi informacion,actualizar_datos,responder,actualizar_datos-08,sin_acentos
+C00833,hola si tengo mal historial me dan crédito poorfa,requisitos_credito,responder,requisitos_credito-15,error_tecleo
+C00834,no me llegó mi estado de cuenta,estado_cuenta,responder,estado_cuenta-01,original
+C00835,Hasta cuando tengo para pagar este mes fxa,fecha_pago,responder,fecha_pago-02,error_tecleo
+C00836,QUÉ CAT TIENE EL CRÉDITO ME URGE,tasa_cat,responder,tasa_cat-01,mayusculas
+C00837,disculpe dónde queda la oficina más cerca de mí gracias,sucursales_horarios,responder,sucursales_horarios-14,cortesia
+C00838,oye quiero saber si me autorizaron,estatus_solicitud,responder,estatus_solicitud-05,sin_acentos
+C00839,hola quiero mi comprobante de pago,estado_cuenta,responder,estado_cuenta-09,sin_acentos
+C00840,se puede pagar en walmart o en farmacias me urge,medios_pago,responder,medios_pago-14,sin_acentos
+C00841,cómo obtengo un comprobante de pago,estado_cuenta,responder,estado_cuenta-06,original
+C00842,saldo actual de mi cuenta,consultar_saldo,responder,consultar_saldo-08,original
+C00843,puedo pedir cred sin comprobante de ingresos gracias,requisitos_credito,responder,requisitos_credito-14,abreviado
+C00844,disculpe quiero que revisen un cobro,aclaracion,escalar,aclaracion-12,cortesia
+C00845,puedo pagar con mi tarjeta de debito desde el celular porfa,medios_pago,responder,medios_pago-17,sin_acentos
+C00846,"buen día, a qué horra cierran hoy",sucursales_horarios,responder,sucursales_horarios-06,error_tecleo
+C00847,"buen día, piden aval para el préstamo de favor",requisitos_credito,responder,requisitos_credito-04,cortesia
+C00848,el trato fue grosero gracias,queja,escalar,queja-12,cortesia
+C00849,dónde descargo mi estado de cuenta,estado_cuenta,responder,estado_cuenta-08,original
+C00850,cuánto tarda en verse mi pago,pago_no_reflejado,responder,pago_no_reflejado-05,original
+C00851,disculpe q horairo tienen los sábados gracias,sucursales_horarios,responder,sucursales_horarios-02,error_tecleo
+C00852,me hicieron seperar horas por favor,queja,escalar,queja-11,error_tecleo
+C00853,"una pregunta, cambie de celular y quiero registrarlo por favor",actualizar_datos,responder,actualizar_datos-04,sin_acentos
+C00854,me aplicaron un cargo indebido,aclaracion,escalar,aclaracion-10,original
+C00855,documento de liquidación de mi crédito gracias,estado_cuenta,responder,estado_cuenta-17,cortesia
+C00856,disculpe me hicieron esperar horas pro favor,queja,escalar,queja-11,error_tecleo
+C00857,HOLA HAY UN CARGO QUE NO RECONOZCO DE FAVOR,aclaracion,escalar,aclaracion-01,mayusculas
+C00858,discullpe me atrase y no se q hacer de favor,reestructura,responder,reestructura-11,error_tecleo
+C00859,buenas tardes informacion de mi aldo de favor,consultar_saldo,responder,consultar_saldo-16,error_tecleo
+C00860,qué pasó con mi solicitud porfa,estatus_solicitud,responder,estatus_solicitud-08,cortesia
+C00861,quiero ver cuanto llevo pagado y cuanto falta me urge,consultar_saldo,responder,consultar_saldo-11,sin_acentos
+C00862,oye quiero hablar con uun supervisor de favor,queja,escalar,queja-08,error_tecleo
+C00863,"buen día, me amenazaron por teléfono para cobrar?",queja,escalar,queja-07,cortesia
+C00864,disculpe deposite ayer y sigue saliendo que debo me urge,pago_no_reflejado,responder,pago_no_reflejado-03,sin_acentos
+C00865,Cuánto tengo que pagar para terminar mi crédito,consultar_saldo,responder,consultar_saldo-06,original
+C00866,qué necesito para pedir un crédito,requisitos_credito,responder,requisitos_credito-00,original
+C00867,cuáles son los requisitos para un préstamo,requisitos_credito,responder,requisitos_credito-01,original
+C00868,"Una pregunta, cnto tngo q pagar para terminar mi cred",consultar_saldo,responder,consultar_saldo-06,error_tecleo
+C00869,"buen día, no se ha acreditado mi pago",pago_no_reflejado,responder,pago_no_reflejado-14,cortesia
+C00870,"Una pregunta, esto yenfermo y no puedo pagar de favor",reestructura,responder,reestructura-15,error_tecleo
+C00871,oye se me olvidó qué día vence mi pago porfa,fecha_pago,responder,fecha_pago-04,cortesia
+C00872,"una pregunta, necesito ayuda para pagar me urge",reestructura,responder,reestructura-08,sin_acentos
+C00873,disculpe cuándo depositan el crédito aprobado,estatus_solicitud,responder,estatus_solicitud-06,cortesia
+C00874,Oye cuanto debo de mi credito?,consultar_saldo,responder,consultar_saldo-00,sin_acentos
+C00875,oye q papeels necesito porfa,requisitos_credito,responder,requisitos_credito-08,error_tecleo
+C00876,ME PUEDEN DAR MÁS PPLAZO?,reestructura,responder,reestructura-06,error_tecleo
+C00877,"buen díía, qué cat tiene el crédito?",tasa_cat,responder,tasa_cat-01,error_tecleo
+C00878,me pueden decir cuánto me falta por pagar,consultar_saldo,responder,consultar_saldo-03,original
+C00879,"una pregunta, me pasas los datos para transferir me urge",medios_pago,responder,medios_pago-12,sin_acentos
+C00880,disculpe me pueden decir cuanto me falta por pagar de favor,consultar_saldo,responder,consultar_saldo-03,sin_acentos
+C00881,"una pregunta, q papeles necesito gracias",requisitos_credito,responder,requisitos_credito-08,abreviado
+C00882,Buenas tardes nunca contestan el telefono,queja,escalar,queja-17,sin_acentos
+C00883,no me llegó mi estado de cuenta de ffavor,estado_cuenta,responder,estado_cuenta-01,error_tecleo
+C00884,"Buen dia, me acosan con llamadas de cobranza pora",queja,escalar,queja-16,error_tecleo
+C00885,"buen día, hice una transferencia y no se refleja",pago_no_reflejado,responder,pago_no_reflejado-01,cortesia
+C00886,disculpe qué se necesita para un préstamo personal me urge,requisitos_credito,responder,requisitos_credito-12,cortesia
+C00887,buenas tardes voy a reportarlos a condusef,queja,escalar,queja-05,cortesia
+C00888,disculpe quiero saber si me autorizaron?,estatus_solicitud,responder,estatus_solicitud-05,sin_acentos
+C00889,hola quiero poner una queja,queja,escalar,queja-00,sin_acentos
+C00890,BUENAS TARDES HASTA CUANDO TENGO PARA PAGAR ESTE MES?,fecha_pago,responder,fecha_pago-02,mayusculas
+C00891,"una preggunta, exijo una solución ya de favor",queja,escalar,queja-13,error_tecleo
+C00892,puedo pagar por speei gracias,medios_pago,responder,medios_pago-10,error_tecleo
+C00893,carta de no adeudo,estado_cuenta,responder,estado_cuenta-12,original
+C00894,me aprobaron o me rechazaron,estatus_solicitud,responder,estatus_solicitud-13,original
+C00895,"una pregunta, sigue pendiente mi trámite porfa",estatus_solicitud,responder,estatus_solicitud-12,cortesia
+C00896,hola el trato fue grosero,queja,escalar,queja-12,sin_acentos
+C00897,saldo actual de mi cueta?,consultar_saldo,responder,consultar_saldo-08,error_tecleo
+C00898,Hasta q día puedo pagar sin recargo?,fecha_pago,responder,fecha_pago-15,abreviado
+C00899,buenas tardes donde descargo mi estado de cuenta de favor,estado_cuenta,responder,estado_cuenta-08,sin_acentos
+C00900,disculpe ya pagué y no aparece mi pago?,pago_no_reflejado,responder,pago_no_reflejado-00,cortesia
+C00901,me están cobrando algo que no es,aclaracion,escalar,aclaracion-09,original
+C00902,hola me pueden dar mas plazo,reestructura,responder,reestructura-06,sin_acentos
+C00903,hola en que estatus esta mi tramite,estatus_solicitud,responder,estatus_solicitud-02,sin_acentos
+C00904,oye me qdé sin trabajo y no puedo pagar de favor,reestructura,responder,reestructura-02,abreviado
+C00905,"buen dia, cuanto interes cobran",tasa_cat,responder,tasa_cat-08,sin_acentos
+C00906,"una pregunta, mi pago de la semana pasada no parece por favor",pago_no_reflejado,responder,pago_no_reflejado-17,error_tecleo
+C00907,buenas tards cuánto cobran de interés al mes por favor,tasa_cat,responder,tasa_cat-02,error_tecleo
+C00908,Oye el trato ue grosero,queja,escalar,queja-12,error_tecleo
+C00909,oye monto para liquidar anticipadamente,consultar_saldo,responder,consultar_saldo-12,cortesia
+C00910,disculpe me descontaron dos veces me urge,aclaracion,escalar,aclaracion-02,cortesia
+C00911,puedo diferir mis pagos,reestructura,responder,reestructura-10,original
+C00912,oye hay oficina en el cntro de favor,sucursales_horarios,responder,sucursales_horarios-11,error_tecleo
+C00913,"una pregunta, dónde veo mi historial de pagos gracias",estado_cuenta,responder,estado_cuenta-03,cortesia
+C00914,"una pregunta, cuánto me pueden prestar de favor",requisitos_credito,responder,requisitos_credito-13,cortesia
+C00915,Buenas tardes se puede reestructurar mi crédto gracias,reestructura,responder,reestructura-03,error_tecleo
+C00916,donde hago mi ddeposito de favor,medios_pago,responder,medios_pago-11,error_tecleo
+C00917,hola necesito comprobbante de ingresos,requisitos_credito,responder,requisitos_credito-05,error_tecleo
+C00918,oye quieero una constancia de mis pagos?,estado_cuenta,responder,estado_cuenta-05,error_tecleo
+C00919,puedo pagar en oxxo,medios_pago,responder,medios_pago-01,original
+C00920,"buen día, seguimiento a mi solicitud de préstamo",estatus_solicitud,responder,estatus_solicitud-17,cortesia
+C00921,"una pregunta, donde puedo pagar mi crediot",medios_pago,responder,medios_pago-00,error_tecleo
+C00922,Que se necesita para un prestamo personal,requisitos_credito,responder,requisitos_credito-12,sin_acentos
+C00923,no puedo pagar este mes porfa,reestructura,responder,reestructura-00,cortesia
+C00924,oye carta de no adeudo,estado_cuenta,responder,estado_cuenta-12,cortesia
+C00925,buenas tardes quiero ver cuánto llevo pagado y cuánto falt ade favor,consultar_saldo,responder,consultar_saldo-11,error_tecleo
+C00926,hola necesito comprobante de ingresos?,requisitos_credito,responder,requisitos_credito-05,sin_acentos
+C00927,aceptan pago con tarjeta?,medios_pago,responder,medios_pago-03,cortesia
+C00928,no reconozco este cobro,aclaracion,escalar,aclaracion-08,original
+C00929,disculpe no encuentro mi estado de cuenta en la app por favor,estado_cuenta,responder,estado_cuenta-14,cortesia
+C00930,buenas tardes horarrio de atención de favor,sucursales_horarios,responder,sucursales_horarios-09,error_tecleo
+C00931,cuál es la edad mínima para solicitar por favor,requisitos_credito,responder,requisitos_credito-06,cortesia
+C00932,"buen día, sigue en revisión mi solicitud",estatus_solicitud,responder,estatus_solicitud-07,cortesia
+C00933,hola dónde puedo pagar mi crédito me urge,medios_pago,responder,medios_pago-00,cortesia
+C00934,"buen día, el cobr oestá mal",aclaracion,escalar,aclaracion-13,error_tecleo
+C00935,disculpe como obtengo un comprobante de pago po favor,estado_cuenta,responder,estado_cuenta-06,error_tecleo
+C00936,disculpe qiuero saber mi saldo pendiente porfa,consultar_saldo,responder,consultar_saldo-01,error_tecleo
+C00937,"una pregunta, de cuánto es el interés anual porfa",tasa_cat,responder,tasa_cat-09,cortesia
+C00938,buenas tardes necesito mis movimientos del mes gracias,estado_cuenta,responder,estado_cuenta-02,cortesia
+C00939,"UNA PREGUNTA, QUIERO SABER MI SALDO PENDIENTE POR FAVOR",consultar_saldo,responder,consultar_saldo-01,mayusculas
+C00940,hola hasta cuando tengo para pagar este mes,fecha_pago,responder,fecha_pago-02,sin_acentos
+C00941,puedo pagar con mi tarjeta de débito desde el celular dde favor,medios_pago,responder,medios_pago-17,error_tecleo
+C00942,tienen sucursal en san juan del río,sucursales_horarios,responder,sucursales_horarios-07,original
+C00943,hola si pago un día después me cobran algo por favor,fecha_pago,responder,fecha_pago-06,cortesia
+C00944,"buen dia, necesito la carta de liquidacion",estado_cuenta,responder,estado_cuenta-07,sin_acentos
+C00945,ya transferi pero sigue igual mi saldo me urge,pago_no_reflejado,responder,pago_no_reflejado-09,sin_acentos
+C00946,la tasa es fija o variable,tasa_cat,responder,tasa_cat-04,original
+C00947,donde puedo pagar mi credito,medios_pago,responder,medios_pago-00,sin_acentos
+C00948,Disculpe mi salod no coincide con lo que pague,aclaracion,escalar,aclaracion-07,error_tecleo
+C00949,"buen dia, no puedo pagar este mes?",reestructura,responder,reestructura-00,sin_acentos
+C00950,esstoy harto de q no me atiendan,queja,escalar,queja-14,error_tecleo
+C00951,Hola documento de liquidación de mi crédito,estado_cuenta,responder,estado_cuenta-17,cortesia
+C00952,Disculpe donde estan ubicados,sucursales_horarios,responder,sucursales_horarios-08,sin_acentos
+C00953,hola no me llegó mi estado de cuenta porfa,estado_cuenta,responder,estado_cuenta-01,cortesia
+C00954,me acosan con llamadas de cobranza,queja,escalar,queja-16,original
+C00955,cuál es la dirección,sucursales_horarios,responder,sucursales_horarios-12,original
+C00956,disculpe vence mañana mi pago o pasado profa,fecha_pago,responder,fecha_pago-12,error_tecleo
+C00957,oyye q día me toca pagar?,fecha_pago,responder,fecha_pago-01,error_tecleo
+C00958,oye nunca conntestan el telefono por favor,queja,escalar,queja-17,error_tecleo
+C00959,oye hace dos días pagué y nada?,pago_no_reflejado,responder,pago_no_reflejado-13,cortesia
+C00960,disculpe me descontaron dos veces,aclaracion,escalar,aclaracion-02,sin_acentos
+C00961,Qué necesito para pedir un crédito de favor,requisitos_credito,responder,requisitos_credito-00,cortesia
+C00962,oye estoy muy molesto con el servicio de favor,queja,escalar,queja-02,cortesia
+C00963,cómo cambio mi dirección me urge,actualizar_datos,responder,actualizar_datos-05,cortesia
+C00964,mee siento enganado?,queja,escalar,queja-10,error_tecleo
+C00965,quiero levantar una aclaración gracias,aclaracion,escalar,aclaracion-04,cortesia
+C00966,se puede pagar en walmart o en farmacias,medios_pago,responder,medios_pago-14,original
+C00967,buenas tardes pague por spei y no aparece en mi cuenta,pago_no_reflejado,responder,pago_no_reflejado-15,sin_acentos
+C00968,quiero pedir un crédito nuevo,requisitos_credito,responder,requisitos_credito-10,original
+C00969,me mandas mi historial?,estado_cuenta,responder,estado_cuenta-10,sin_acentos
+C00970,oyee ya paso una semana y no se nada de mi solicitud,estatus_solicitud,responder,estatus_solicitud-15,error_tecleo
+C00971,"una pregunta, necesito saber el monto para liquidar me urge",consultar_saldo,responder,consultar_saldo-05,sin_acentos
+C00972,QUIERO PONER OTROO TELEFONO DE CONTACTO GRACIAS,actualizar_datos,responder,actualizar_datos-07,error_tecleo
+C00973,Hola me cobraron una penalizacion njusta,aclaracion,escalar,aclaracion-16,error_tecleo
+C00974,Me dijeron q me lamarían y no me han dicho nada?,estatus_solicitud,responder,estatus_solicitud-04,error_tecleo
+C00975,disculpe me dices mi adeudo por favor,consultar_saldo,responder,consultar_saldo-10,cortesia
+C00976,buenas tardes a q hora puedo ir a la sucursal graacias,sucursales_horarios,responder,sucursales_horarios-13,error_tecleo
+C00977,hola cómo tramito un crédito?,requisitos_credito,responder,requisitos_credito-17,cortesia
+C00978,"buen dia, cambie mi correo electronico",actualizar_datos,responder,actualizar_datos-09,sin_acentos
+C00979,oye se upede reestructurar mi credito,reestructura,responder,reestructura-03,error_tecleo
+C00980,no me registraron el abono porfa,pago_no_reflejado,responder,pago_no_reflejado-06,cortesia
+C00981,hola quiero bajar la mensualidad xfa,reestructura,responder,reestructura-12,abreviado
+C00982,buenas tardes quiero reportar a un empleado de favor,queja,escalar,queja-15,sin_acentos
+C00983,Ya aprobaron mi prestamo,estatus_solicitud,responder,estatus_solicitud-01,sin_acentos
+C00984,el pago que hice no se ve porfa,pago_no_reflejado,responder,pago_no_reflejado-11,cortesia
+C00985,"BUEN DÍA, CNTO ME PUEDEN PRESTAR ME URGE",requisitos_credito,responder,requisitos_credito-13,abreviado
+C00986,hola me cargaron intereses que no corresponden,aclaracion,escalar,aclaracion-14,cortesia
+C00987,"una pregunta, requisitos para pyme gracias",requisitos_credito,responder,requisitos_credito-16,cortesia
+C00988,"Buen dia, ya pague y no aparece mi pago gracias",pago_no_reflejado,responder,pago_no_reflejado-00,sin_acentos
+C00989,"Una pregunta, a qué hora puedo ir a la sucursal gracias",sucursales_horarios,responder,sucursales_horarios-13,cortesia
+C00990,puedo pagar por spei me urge,medios_pago,responder,medios_pago-10,cortesia
+C00991,disculpe me siento enganado xfa,queja,escalar,queja-10,abreviado
+C00992,Oye hay un reror en mi estado de cuenta gracias,aclaracion,escalar,aclaracion-15,error_tecleo
+C00993,"buen da, estoy enfermo y no puedo pagar gracias",reestructura,responder,reestructura-15,error_tecleo
+C00994,disculpe estoy enfermo y no puedo pagar de favor,reestructura,responder,reestructura-15,cortesia
+C00995,hola mi correo está mmal escrito,actualizar_datos,responder,actualizar_datos-06,error_tecleo
+C00996,"Una pregunta, ya aprobaron mi prestamo xfa",estatus_solicitud,responder,estatus_solicitud-01,abreviado
+C00997,cuándo me dicen si me dan el préstamo poor favor,estatus_solicitud,responder,estatus_solicitud-11,error_tecleo
+C00998,tasa anual del prestamo gracias,tasa_cat,responder,tasa_cat-15,sin_acentos
+C00999,"buen dia, como descargo mi estado de cuenta",estado_cuenta,responder,estado_cuenta-00,sin_acentos
+C01000,mi pago es los días 15 o los 30,fecha_pago,responder,fecha_pago-17,original
+C01001,horario de atencion de favor,sucursales_horarios,responder,sucursales_horarios-09,sin_acentos
+C01002,oye quiero una prorroga de favor,reestructura,responder,reestructura-01,sin_acentos
+C01003,buenas tardes puedo pagar con mi tarjeta de débito desde el celular,medios_pago,responder,medios_pago-17,cortesia
+C01004,buenas tardes quiero pedir un cred nuevo me urge,requisitos_credito,responder,requisitos_credito-10,abreviado
+C01005,Buenas tardes abren en domingo xfa,sucursales_horarios,responder,sucursales_horarios-04,abreviado
+C01006,voy a reportarlos a condusef,queja,escalar,queja-05,original
+C01007,disculpe como solicito un prestamo me urge,requisitos_credito,responder,requisitos_credito-09,sin_acentos
+C01008,me quedé sin trabajo y no puedo pagar,reestructura,responder,reestructura-02,original
+C01009,hace dos días pagué y nada,pago_no_reflejado,responder,pago_no_reflejado-13,original
+C01010,necesito mis movimientos del mes,estado_cuenta,responder,estado_cuenta-02,original
+C01011,oye exijo una solucion ya gracas,queja,escalar,queja-13,error_tecleo
+C01012,el interes es muy alto por favor,tasa_cat,responder,tasa_cat-14,sin_acentos
+C01013,"una pregunta, quiero poner otro teléfono de contacto gracias",actualizar_datos,responder,actualizar_datos-07,cortesia
+C01014,No entiendo este cargo y creo que está mal de favor,aclaracion,escalar,aclaracion-17,cortesia
+C01015,"UNA PREGUNTA, DE CUANTTO ES EL INTERES ANUAL",tasa_cat,responder,tasa_cat-09,error_tecleo
+C01016,disculpe hasta q día puedo pagar sin recargo de favor,fecha_pago,responder,fecha_pago-15,abreviado
+C01017,"una pregunta, en q fecha debo depositar de favor",fecha_pago,responder,fecha_pago-11,abreviado
+C01018,oye qué referencia uso para depoitar gracias,medios_pago,responder,medios_pago-06,error_tecleo
+C01019,"buen dia, cuando cae mi pago de este mes?",fecha_pago,responder,fecha_pago-14,sin_acentos
+C01020,"una pregunta, corregir mi nombre en el sistema de favor",actualizar_datos,responder,actualizar_datos-13,cortesia
+C01021,buenas tardes no se ha acreditado mi pago,pago_no_reflejado,responder,pago_no_reflejado-14,cortesia
+C01022,buenas tardes quiero poner una qja porfa,queja,escalar,queja-00,abreviado
+C01023,estoy harto de que no me atiendan,queja,escalar,queja-14,original
+C01024,Hola cambié de celular y quiero registrarlo,actualizar_datos,responder,actualizar_datos-04,cortesia
+C01025,oye necesito la arta de liquidación por favor,estado_cuenta,responder,estado_cuenta-07,error_tecleo
+C01026,Disculpe ya no vivo en la msma dirección?,actualizar_datos,responder,actualizar_datos-15,error_tecleo
+C01027,quiero pedir un credito nuevo de favor,requisitos_credito,responder,requisitos_credito-10,sin_acentos
+C01028,qué porcentaje de interés maanejan de favor,tasa_cat,responder,tasa_cat-10,error_tecleo
+C01029,fecha de vencimiento de mi cred porfa,fecha_pago,responder,fecha_pago-13,abreviado
+C01030,disculpe nadie e resuelve nada,queja,escalar,queja-04,error_tecleo
+C01031,el cobro está mal,aclaracion,escalar,aclaracion-13,original
+C01032,me cobraron una penalización injusta porfa,aclaracion,escalar,aclaracion-16,cortesia
+C01033,"buen día, quiero baajr la mensualidad?",reestructura,responder,reestructura-12,error_tecleo
+C01034,"buen día, se puede domiciliar el pago de favor",medios_pago,responder,medios_pago-07,cortesia
+C01035,me siento engañado porfa,queja,escalar,queja-10,cortesia
+C01036,cuánto tardan en responder mi solicitud,estatus_solicitud,responder,estatus_solicitud-03,original
+C01037,hola ddonde hago mi deposito de favor,medios_pago,responder,medios_pago-11,error_tecleo
+C01038,hola cuanto voy a pagar en total e intereses?,tasa_cat,responder,tasa_cat-03,error_tecleo
+C01039,buena stardes carta de no adeudo por favor,estado_cuenta,responder,estado_cuenta-12,error_tecleo
+C01040,en qué estatus está mi trámite,estatus_solicitud,responder,estatus_solicitud-02,original
+C01041,oye aceptan pago con tarjeta me urge,medios_pago,responder,medios_pago-03,cortesia
+C01042,hola cuanto cobran por pagar tarde porfa,tasa_cat,responder,tasa_cat-16,sin_acentos
+C01043,Apareec un pago q yo no hice,aclaracion,escalar,aclaracion-06,error_tecleo
+C01044,cómo hago el pago en línea,medios_pago,responder,medios_pago-16,original
+C01045,quiero una prórroga d favor,reestructura,responder,reestructura-01,error_tecleo
+C01046,me dices mi adeudo,consultar_saldo,responder,consultar_saldo-10,original
+C01047,buenas tardes no me alcanza para la mensualidad xfa,reestructura,responder,reestructura-09,abreviado
+C01048,puedo pagar en una tienda de conveniencia gracias,medios_pago,responder,medios_pago-05,cortesia
+C01049,cuándo me depositan el dinero del préstamo?,estatus_solicitud,responder,estatus_solicitud-14,cortesia
+C01050,"BUEN DÍA, TENGO PROBLEMAS PARA PAGAR Q OPCIONES HAY",reestructura,responder,reestructura-07,abreviado
+C01051,"buen dia, quiero saber mi saldo pendiente porfa",consultar_saldo,responder,consultar_saldo-01,sin_acentos
+C01052,dónde veo mi historial de pagos me urge,estado_cuenta,responder,estado_cuenta-03,cortesia
+C01053,q porcentaje de interés manejan me urge,tasa_cat,responder,tasa_cat-10,abreviado
+C01054,de cuánto es el interés anual,tasa_cat,responder,tasa_cat-09,original
+C01055,cómo pago desde la app,medios_pago,responder,medios_pago-04,original
+C01056,hola el asesor me trattó muy mal porfa,queja,escalar,queja-01,error_tecleo
+C01057,oye no me reigstraron el abono?,pago_no_reflejado,responder,pago_no_reflejado-06,error_tecleo
+C01058,oye me cobraron doble el pago,aclaracion,escalar,aclaracion-11,sin_acentos
+C01059,me prestan con ie solamente de favor,requisitos_credito,responder,requisitos_credito-11,error_tecleo
+C01060,Pague a tiempo pero me marca atraso me urge,pago_no_reflejado,responder,pago_no_reflejado-07,sin_acentos
+C01061,quiero que reisen un cobro,aclaracion,escalar,aclaracion-12,error_tecleo
+C01062,Disculpe cambié mi correo electrónico?,actualizar_datos,responder,actualizar_datos-09,cortesia
+C01063,me hicieron esperar horas,queja,escalar,queja-11,original
+C01064,qué horario tienen los sábados,sucursales_horarios,responder,sucursales_horarios-02,original
+C01065,hay un error en mi estado de cuenta porfa,aclaracion,escalar,aclaracion-15,sin_acentos
+C01066,buenas tardes mi pago de la semana pasada no aparece por favor,pago_no_reflejado,responder,pago_no_reflejado-17,cortesia
+C01067,qué día es el corte,fecha_pago,responder,fecha_pago-08,original
+C01068,me pueden mandar mi estado de cuenta por correo,estado_cuenta,responder,estado_cuenta-04,original
+C01069,cuándo vence mi próxima quincena,fecha_pago,responder,fecha_pago-07,original
+C01070,el monto q me cobran no es correcto xfa,aclaracion,escalar,aclaracion-03,abreviado
+C01071,buenaas tardes cómo veo mi saldo en la app,consultar_saldo,responder,consultar_saldo-07,error_tecleo
+C01072,"BUEN DÍA, QUIERO UNA CONSTANCIA DE MIS PAGOS PORFA",estado_cuenta,responder,estado_cuenta-05,mayusculas
+C01073,oye qué día se vence la mensualidad,fecha_pago,responder,fecha_pago-16,cortesia
+C01074,Hola tienen sucursal en san juan del río,sucursales_horarios,responder,sucursales_horarios-07,cortesia
+C01075,holaa ya deposité y me sigue saliendo vencido,pago_no_reflejado,responder,pago_no_reflejado-16,error_tecleo
+C01076,"UNA PREGUNTA, QUIERO PONER UNA QJA",queja,escalar,queja-00,abreviado
+C01077,"buen día, cómo obtengo un comprobante de pago",estado_cuenta,responder,estado_cuenta-06,cortesia
+C01078,Qué día es el corte,fecha_pago,responder,fecha_pago-08,original
+C01079,necesto un convenio de pago,reestructura,responder,reestructura-05,error_tecleo
+C01080,voy a reportarlos a condusfe porfa,queja,escalar,queja-05,error_tecleo
+C01081,seguimiento a mi solicitud de prestamo,estatus_solicitud,responder,estatus_solicitud-17,sin_acentos
+C01082,"buen día, cuál es la edad mínima para solicitar porfa",requisitos_credito,responder,requisitos_credito-06,cortesia
+C01083,me cobraron una penalización injusta de favor,aclaracion,escalar,aclaracion-16,cortesia
+C01084,oye dónde puedo pagar mi cred,medios_pago,responder,medios_pago-00,abreviado
+C01085,"una pregunta, puedo pagar en una tienda de conveniencia gracias",medios_pago,responder,medios_pago-05,cortesia
+C01086,como registro mi nuevo numero,actualizar_datos,responder,actualizar_datos-12,sin_acentos
+C01087,"una pregunta, puedo pagar en oxxo",medios_pago,responder,medios_pago-01,cortesia
+C01088,mi pago es los dias 15 o los 30 porfa,fecha_pago,responder,fecha_pago-17,sin_acentos
+C01089,cómoo veo mi saldo en la app me urge,consultar_saldo,responder,consultar_saldo-07,error_tecleo
+C01090,aceptan efectivo en sucursal,medios_pago,responder,medios_pago-13,original
+C01091,cuál es mi día de pago e urge,fecha_pago,responder,fecha_pago-10,error_tecleo
+C01092,puedo sacar un cred si soy independiente,requisitos_credito,responder,requisitos_credito-03,abreviado
+C01093,no me alcanza para la mensualidad,reestructura,responder,reestructura-09,original
+C01094,cómo saaber si fui aceptado,estatus_solicitud,responder,estatus_solicitud-16,error_tecleo
+C01095,cuál es la sucursal más cercana,sucursales_horarios,responder,sucursales_horarios-03,original
+C01096,disculpe cuándo me diicen si me dan el préstamo,estatus_solicitud,responder,estatus_solicitud-11,error_tecleo
+C01097,buenas tardes quiero que revisen un cobro me urge,aclaracion,escalar,aclaracion-12,cortesia
+C01098,me siguen cobrando aunque ya pagué,pago_no_reflejado,responder,pago_no_reflejado-12,original
+C01099,disculpe esto es un pésimo servicio de favor,queja,escalar,queja-09,cortesia
+C01100,buenas tardes cuánto tardan en responder mi solicitud,estatus_solicitud,responder,estatus_solicitud-03,cortesia
+C01101,Hola ya revisaron mis documentos,estatus_solicitud,responder,estatus_solicitud-09,cortesia
+C01102,ya transferi pero sigue igual mi saldo gracias,pago_no_reflejado,responder,pago_no_reflejado-09,sin_acentos
+C01103,buenas tardes el interés es muy alto,tasa_cat,responder,tasa_cat-14,cortesia
+C01104,"buen día, mi teléfono ya no es el mismoo gracias",actualizar_datos,responder,actualizar_datos-10,error_tecleo
+C01105,"BUEN DÍA, EN QUÉ BANCOS PUEEDO DEPOSITAR?",medios_pago,responder,medios_pago-08,error_tecleo
+C01106,Hola saldo actual de mi cuenta,consultar_saldo,responder,consultar_saldo-08,cortesia
+C01107,abren en domingo me urge,sucursales_horarios,responder,sucursales_horarios-04,cortesia
+C01108,"una pregunta, que dia es el corte?",fecha_pago,responder,fecha_pago-08,sin_acentos
+C01109,buenas tardes cuánto es mi deuda total?,consultar_saldo,responder,consultar_saldo-09,cortesia
+C01110,buenas tardes cómo hago el pago en línea por favor,medios_pago,responder,medios_pago-16,cortesia
+C01111,HOLA ME PUEDEN DECIR CUANTO ME FALTA POR PAGAR XFA,consultar_saldo,responder,consultar_saldo-03,abreviado
+C01112,buenas tardes tengo problemas para pagar que opciones hay me urge,reestructura,responder,reestructura-07,sin_acentos
+C01113,"buen día, saldo actual de mi cuenta porfa",consultar_saldo,responder,consultar_saldo-08,cortesia
+C01114,pésima atención en la sucursal porfa,queja,escalar,queja-06,cortesia
+C01115,oye fecha de vencimiento de mi credito gracias,fecha_pago,responder,fecha_pago-13,sin_acentos
+C01116,"buen día, pagué por spei y no aparece en mi cuenta porfa",pago_no_reflejado,responder,pago_no_reflejado-15,cortesia
+C01117,cuánto cobran de interés al mes,tasa_cat,responder,tasa_cat-02,original
+C01118,hola ya pagué y no aparece mi pago porfa,pago_no_reflejado,responder,pago_no_reflejado-00,cortesia
+C01119,disculpe coo saber si fui aceptado,estatus_solicitud,responder,estatus_solicitud-16,error_tecleo
+C01120,buenas tardes tienen sucrsal en san juan del rio xfa,sucursales_horarios,responder,sucursales_horarios-07,error_tecleo
+C01121,"una pergunta, cómo pago desde la app?",medios_pago,responder,medios_pago-04,error_tecleo
+C01122,me mandas mi historial,estado_cuenta,responder,estado_cuenta-10,original
+C01123,se puede domiciliar el pago,medios_pago,responder,medios_pago-07,original
+C01124,disculpe me cobraron de mas,aclaracion,escalar,aclaracion-00,sin_acentos
+C01125,"buen día, cuándo depositan el crédito aprobado por favor",estatus_solicitud,responder,estatus_solicitud-06,cortesia
+C01126,me cobraron de más de favor,aclaracion,escalar,aclaracion-00,cortesia
+C01127,quiero hablar con un supervisor,queja,escalar,queja-08,original
+C01128,disculpe no encuentro mi estado de cuenta en la app porfa,estado_cuenta,responder,estado_cuenta-14,cortesia
+C01129,hola cuá les la tasa de interés por favor,tasa_cat,responder,tasa_cat-00,error_tecleo
+C01130,hay oficina en el centro por favor,sucursales_horarios,responder,sucursales_horarios-11,cortesia
+C01131,hola cuanto tarda en verse mi pago me urge,pago_no_reflejado,responder,pago_no_reflejado-05,sin_acentos
+C01132,"buen día, tienen sucursal en san juan del río",sucursales_horarios,responder,sucursales_horarios-07,cortesia
+C01133,"una pregunta, se puede domiciliar el pago",medios_pago,responder,medios_pago-07,cortesia
+C01134,me cambié de omicilio,actualizar_datos,responder,actualizar_datos-02,error_tecleo
+C01135,cunto me queda de deuda gracias,consultar_saldo,responder,consultar_saldo-17,error_tecleo
+C01136,"una pregunta, donde estan ubicados?",sucursales_horarios,responder,sucursales_horarios-08,sin_acentos
+C01137,el pago que hice no se ve de favor,pago_no_reflejado,responder,pago_no_reflejado-11,cortesia
+C01138,tienen sucursal en san juan del río?,sucursales_horarios,responder,sucursales_horarios-07,cortesia
+C01139,"buen día, no me alcanza para la mensualida porfa",reestructura,responder,reestructura-09,error_tecleo
+C01140,"buen día, tengo respuesta de mi cred",estatus_solicitud,responder,estatus_solicitud-10,abreviado
+C01141,quiero poner una queja de ffavor,queja,escalar,queja-00,error_tecleo
+C01142,PAGUE EN OXXO Y NO ME LO HAN APLICADO,pago_no_reflejado,responder,pago_no_reflejado-04,mayusculas
+C01143,Dicsulpe cual es el costo anual total me urge,tasa_cat,responder,tasa_cat-06,error_tecleo
+C01144,"buen dia, cual es la tasa de inteeres?",tasa_cat,responder,tasa_cat-00,error_tecleo
+C01145,estado de cuenta del mes pasado,estado_cuenta,responder,estado_cuenta-15,original
+C01146,a que hora abren gracias,sucursales_horarios,responder,sucursales_horarios-01,sin_acentos
+C01147,"buen dia, como hago el pago en linea xfa",medios_pago,responder,medios_pago-16,abreviado
+C01148,saldo actual de mi uenta porfa,consultar_saldo,responder,consultar_saldo-08,error_tecleo
+C01149,"una pregunta, necesito saber el monto para liquidar",consultar_saldo,responder,consultar_saldo-05,sin_acentos
+C01150,"una pregunta, quiero ngeociar mi deuda por favor",reestructura,responder,reestructura-16,error_tecleo
+C01151,"UNA PREGUNTA, QUIERO BAJAR LA MENSUALIDAD",reestructura,responder,reestructura-12,mayusculas
+C01152,oye quiero saber mi saldo pedniente gracias,consultar_saldo,responder,consultar_saldo-01,error_tecleo
+C01153,tengo respuesta de mi crédito por favor,estatus_solicitud,responder,estatus_solicitud-10,cortesia
+C01154,horario de sucursl entre semana,sucursales_horarios,responder,sucursales_horarios-15,error_tecleo
+C01155,puedo pedir crédito sin comprobante de ingresos porfa,requisitos_credito,responder,requisitos_credito-14,cortesia
+C01156,"buen día, qué necesio para pedir un crédito de favor",requisitos_credito,responder,requisitos_credito-00,error_tecleo
+C01157,buenas tardes cuáles son los requisitos para un préstamo de favor,requisitos_credito,responder,requisitos_credito-01,cortesia
+C01158,"una pregunta, e cobraron de más",aclaracion,escalar,aclaracion-00,error_tecleo
+C01159,buenas tardes necesito un documento que diga que ya pagué me urge,estado_cuenta,responder,estado_cuenta-11,cortesia
+C01160,"Buen día, me dijeron que me llamarían y no me han dicho nada",estatus_solicitud,responder,estatus_solicitud-04,cortesia
+C01161,a qué horaa abren,sucursales_horarios,responder,sucursales_horarios-01,error_tecleo
+C01162,"una pregunta, cuál es el saldo de mi préstamo",consultar_saldo,responder,consultar_saldo-02,cortesia
+C01163,horario de atención,sucursales_horarios,responder,sucursales_horarios-09,original
+C01164,oye dónde queda la oficina ms cerca de mí?,sucursales_horarios,responder,sucursales_horarios-14,error_tecleo
+C01165,Quiero cambiar el correo donde me llegan las notificaciones xfa,actualizar_datos,responder,actualizar_datos-14,abreviado
+C01166,cuál es el cat promedio gracias,tasa_cat,responder,tasa_cat-11,cortesia
+C01167,"buen día, q referenciaa uso para depositar",medios_pago,responder,medios_pago-06,error_tecleo
+C01168,modificar mi nu mde contacto,actualizar_datos,responder,actualizar_datos-16,error_tecleo
+C01169,Oye me siguen cobrando aunque ya pagué gracias,pago_no_reflejado,responder,pago_no_reflejado-12,cortesia
+C01170,me llaman a cada rato para cobrarme,queja,escalar,queja-03,original
+C01171,abren en domingo,sucursales_horarios,responder,sucursales_horarios-04,original
+C01172,oye necesito ayuda para pagar?,reestructura,responder,reestructura-08,cortesia
+C01173,me acosan con lamadas de cobranza,queja,escalar,queja-16,error_tecleo
+C01174,"beun dia, me amenazaron por telefono para cobrar porfa",queja,escalar,queja-07,error_tecleo
+C01175,no entiendo este cargo y creo q esta mal xfa,aclaracion,escalar,aclaracion-17,abreviado
+C01176,"buen día, buicación de sus oficinas",sucursales_horarios,responder,sucursales_horarios-17,error_tecleo
+C01177,"una pregunta, q papeles necesito",requisitos_credito,responder,requisitos_credito-08,abreviado
+C01178,quiero ver cuánto llevo pagado y cuánto falta,consultar_saldo,responder,consultar_saldo-11,original
+C01179,Hola quiero mi comprobante de pago,estado_cuenta,responder,estado_cuenta-09,cortesia
+C01180,quiero poner oro teléfono de contacto por favor,actualizar_datos,responder,actualizar_datos-07,error_tecleo
+C01181,qué día se vence la mensualidad,fecha_pago,responder,fecha_pago-16,original
+C01182,OYE NECESITO UN CONVENIO DE PAGO,reestructura,responder,reestructura-05,mayusculas
+C01183,necesito la carta de liquidación gracias,estado_cuenta,responder,estado_cuenta-07,cortesia
+C01184,Disculpe me pueden congelar los pagos gracias,reestructura,responder,reestructura-17,sin_acentos
+C01185,Dónde queda la ofician más cerca de mí por favor,sucursales_horarios,responder,sucursales_horarios-14,error_tecleo
+C01186,me cobraron una comisión que no debía,aclaracion,escalar,aclaracion-05,original
+C01187,"Buen día, vence mañana mi pago o pasado",fecha_pago,responder,fecha_pago-12,cortesia
+C01188,disculpe mi pago ess los días 15 o los 30,fecha_pago,responder,fecha_pago-17,error_tecleo
+C01189,hola en qué ffecha debo depositar,fecha_pago,responder,fecha_pago-11,error_tecleo
+C01190,"buen día, hhasta qué día puedo pagar sin recargo",fecha_pago,responder,fecha_pago-15,error_tecleo
+C01191,"buen dia, cual es la edad minima para solicitar de favor",requisitos_credito,responder,requisitos_credito-06,sin_acentos
+C01192,"una pregunta, cómo cambio mi dirección",actualizar_datos,responder,actualizar_datos-05,cortesia
+C01193,"una pregunta, me pueden prestar si estoy en buró porfa",requisitos_credito,responder,requisitos_credito-07,cortesia
+C01194,hola abren en domingo,sucursales_horarios,responder,sucursales_horarios-04,sin_acentos
+C01195,disculpe cambie de celular y quiero registrarlo gracias,actualizar_datos,responder,actualizar_datos-04,sin_acentos
+C01196,necesito un convenio de pago de faovr,reestructura,responder,reestructura-05,error_tecleo
+C01197,Oye hice una transferencia y no se refleja,pago_no_reflejado,responder,pago_no_reflejado-01,cortesia
+C01198,Disculpe necesito ayuda para pagar por favor,reestructura,responder,reestructura-08,sin_acentos
+C01199,oye no me registraron el abono porfa,pago_no_reflejado,responder,pago_no_reflejado-06,sin_acentos
+C01200,"una pregunta, a que hora abren",sucursales_horarios,responder,sucursales_horarios-01,sin_acentos
+C01201,me cargaron intereses que no correspoonden?,aclaracion,escalar,aclaracion-14,error_tecleo
+C01202,oye me están cobrando algo que no es me urge,aclaracion,escalar,aclaracion-09,cortesia
+C01203,Hola me cobraron una penalizacion injusta,aclaracion,escalar,aclaracion-16,sin_acentos
+C01204,ME ESTÁN COBRANDO ALGO QUE NO S?,aclaracion,escalar,aclaracion-09,error_tecleo
+C01205,Cual es el costo anual total,tasa_cat,responder,tasa_cat-06,sin_acentos
+C01206,"una pregunta, quiero el resumen de mis pagos gracias",estado_cuenta,responder,estado_cuenta-16,cortesia
+C01207,"Buen dia, como actualizo mi correo porfa",actualizar_datos,responder,actualizar_datos-01,sin_acentos
+C01208,necesito un convenio de pago,reestructura,responder,reestructura-05,original
+C01209,Cobra comisiones,tasa_cat,responder,tasa_cat-12,error_tecleo
+C01210,cobran comisiones,tasa_cat,responder,tasa_cat-12,original
+C01211,dónde queda la oficina más cerca de mí,sucursales_horarios,responder,sucursales_horarios-14,original
+C01212,buenas tardes horario de sucursal entre semaa?,sucursales_horarios,responder,sucursales_horarios-15,error_tecleo
+C01213,Actualizar domicilio por favor,actualizar_datos,responder,actualizar_datos-11,sin_acentos
+C01214,oye me estan cobranod algo q no es,aclaracion,escalar,aclaracion-09,error_tecleo
+C01215,qué referencia uso para depositar me urge,medios_pago,responder,medios_pago-06,cortesia
+C01216,disculpe quiero mi comprobante de pago,estado_cuenta,responder,estado_cuenta-09,cortesia
+C01217,oye puedo pedir credito sin comprobante de ingresos gracias,requisitos_credito,responder,requisitos_credito-14,sin_acentos
+C01218,cuánto me pueden prestar,requisitos_credito,responder,requisitos_credito-13,original
+C01219,necesito saber el monto para liquidar porfa,consultar_saldo,responder,consultar_saldo-05,sin_acentos
+C01220,buenas tardes cuánto cobran por pagar tard porfa,tasa_cat,responder,tasa_cat-16,error_tecleo
+C01221,oye dónde hay una sucursal,sucursales_horarios,responder,sucursales_horarios-00,cortesia
+C01222,oye me aplicaron un cargo indebido,aclaracion,escalar,aclaracion-10,sin_acentos
+C01223,disculpe quiero negociar mi deeuda?,reestructura,responder,reestructura-16,error_tecleo
+C01224,disculpe el pago que hice no se ve,pago_no_reflejado,responder,pago_no_reflejado-11,cortesia
+C01225,disculpe mi pago de la semana pasada on aparece gracias,pago_no_reflejado,responder,pago_no_reflejado-17,error_tecleo
+C01226,"una pregunta, q porcentaje de interes manejan",tasa_cat,responder,tasa_cat-10,abreviado
+C01227,buenas tardes ya aprobaron mi préstamo gracias,estatus_solicitud,responder,estatus_solicitud-01,cortesia
+C01228,disculpe qué horario tienen los sábados pofa,sucursales_horarios,responder,sucursales_horarios-02,error_tecleo
+C01229,"buen día, mi pago no sale en la app",pago_no_reflejado,responder,pago_no_reflejado-02,cortesia
+C01230,me pueden dar más plazo gracias,reestructura,responder,reestructura-06,cortesia
+C01231,"Una pregunta, ubicacion de sus oficinaas?",sucursales_horarios,responder,sucursales_horarios-17,error_tecleo
+C01232,no veo reflejado mi depósito,pago_no_reflejado,responder,pago_no_reflejado-10,original
+C01233,"buen dia, en que estatus sta mi tramite",estatus_solicitud,responder,estatus_solicitud-02,error_tecleo
+C01234,disculpe monto para liquidar anticipadmente gracias,consultar_saldo,responder,consultar_saldo-12,error_tecleo
+C01235,Hasta qué día puedo pagar sin recargo?,fecha_pago,responder,fecha_pago-15,cortesia
+C01236,"buen día, me aplicaron un cargo indebido porfa",aclaracion,escalar,aclaracion-10,cortesia
+C01237,diculpe cambié mi correo electrónico de favor,actualizar_datos,responder,actualizar_datos-09,error_tecleo
+C01238,qué referencia uso para depositar?,medios_pago,responder,medios_pago-06,cortesia
+C01239,buenas tardes cambié mi correo electrónico me urge,actualizar_datos,responder,actualizar_datos-09,cortesia
+C01240,oye quiero saber mi saldo pendiente,consultar_saldo,responder,consultar_saldo-01,cortesia
+C01241,disculpe estado de cuenta del mes pasado,estado_cuenta,responder,estado_cuenta-15,sin_acentos
+C01242,me siento engañado,queja,escalar,queja-10,original
+C01243,"Buen día, cuál es la dirección",sucursales_horarios,responder,sucursales_horarios-12,cortesia
+C01244,hola cual es la clabe para transferir mi pago,medios_pago,responder,medios_pago-02,sin_acentos
+C01245,Me aplicaron un cargo idnebido,aclaracion,escalar,aclaracion-10,error_tecleo
+C01246,"buen día, dónde descargo mi estado de cuenta de favor",estado_cuenta,responder,estado_cuenta-08,cortesia
+C01247,hola se puede pagar en walmart o en farmacias me urge,medios_pago,responder,medios_pago-14,sin_acentos
+C01248,"una pregunta, ómo registro mi nuevo num",actualizar_datos,responder,actualizar_datos-12,error_tecleo
+C01249,"Una pregunta, número de cuenta paara pagar",medios_pago,responder,medios_pago-15,error_tecleo
+C01250,"una pregunta, donde consulto lo q debo me urge",consultar_saldo,responder,consultar_saldo-04,abreviado
+C01251,cuál es la tasa de interés,tasa_cat,responder,tasa_cat-00,original
+C01252,buenas tardes cuánto cobran de interés al mes gracias,tasa_cat,responder,tasa_cat-02,cortesia
+C01253,"una pregunta, aceptan efectivo en sucursal gracias",medios_pago,responder,medios_pago-13,cortesia
+C01254,"buen día, me pueden congelar los pagos por favor",reestructura,responder,reestructura-17,cortesia
+C01255,qué día es el corte porfa,fecha_pago,responder,fecha_pago-08,cortesia
+C01256,el trato fue grosero,queja,escalar,queja-12,original
+C01257,Disculpe me cobraron una comision que no debia?,aclaracion,escalar,aclaracion-05,sin_acentos
+C01258,esto es un pésimo servicio,queja,escalar,queja-09,original
+C01259,Me pueden decir cuánto me falta por pagar?,consultar_saldo,responder,consultar_saldo-03,cortesia
+C01260,A QUÉ HORA CIERRAN HOY?,sucursales_horarios,responder,sucursales_horarios-06,mayusculas
+C01261,disculpe puedo ampliar el plazo de mi credito,reestructura,responder,reestructura-14,sin_acentos
+C01262,cuánto pago de intereses al final,tasa_cat,responder,tasa_cat-13,original
+C01263,cómo cambio mi dirección,actualizar_datos,responder,actualizar_datos-05,original
+C01264,"buen día, ya pagué y no aparece mi pago por favor",pago_no_reflejado,responder,pago_no_reflejado-00,cortesia
+C01265,me qde sin trabajo y no puedo pagar me urge,reestructura,responder,reestructura-02,abreviado
+C01266,Cómo descargo mi estado de cuenta,estado_cuenta,responder,estado_cuenta-00,original
+C01267,buenas tardes necesito mis movimientos del mes porfa,estado_cuenta,responder,estado_cuenta-02,cortesia
+C01268,ubicación de sus oficinas,sucursales_horarios,responder,sucursales_horarios-17,original
+C01269,disculpe cuál es el cat promedio?,tasa_cat,responder,tasa_cat-11,cortesia
+C01270,oye hace dos días pagué y nada m eurge,pago_no_reflejado,responder,pago_no_reflejado-13,error_tecleo
+C01271,mi pago no sale en la app,pago_no_reflejado,responder,pago_no_reflejado-02,original
+C01272,me prestan con ine solamente me urge,requisitos_credito,responder,requisitos_credito-11,cortesia
+C01273,hoa cuánto interés cobran,tasa_cat,responder,tasa_cat-08,error_tecleo
+C01274,disculpe me cambie de domicilio,actualizar_datos,responder,actualizar_datos-02,sin_acentos
+C01275,oye fecha de veencimiento de mi crédito,fecha_pago,responder,fecha_pago-13,error_tecleo
+C01276,"una pregunta, no entiendo este cargo y creo que está mal por favor",aclaracion,escalar,aclaracion-17,cortesia
+C01277,Mi abonoo no aparece,pago_no_reflejado,responder,pago_no_reflejado-08,error_tecleo
+C01278,"una preguta, cómo saber si fui aceptado",estatus_solicitud,responder,estatus_solicitud-16,error_tecleo
+C01279,ya aprobaron mi préstamo,estatus_solicitud,responder,estatus_solicitud-01,original
+C01280,documento de liquidación de mi crédito,estado_cuenta,responder,estado_cuenta-17,original
+C01281,ubicacion de sus oficinas de favor,sucursales_horarios,responder,sucursales_horarios-17,sin_acentos
+C01282,mi teléfono ya no es el mismo,actualizar_datos,responder,actualizar_datos-10,original
+C01283,buenas tardes me prestan con ine solamente de favor,requisitos_credito,responder,requisitos_credito-11,cortesia
+C01284,buena tardes cuando tengo que hacer el siguiente pago,fecha_pago,responder,fecha_pago-09,error_tecleo
+C01285,disculpe cuál es la dirección prfa,sucursales_horarios,responder,sucursales_horarios-12,error_tecleo
+C01286,hola puedo sacar un credito si soy independiente por favor,requisitos_credito,responder,requisitos_credito-03,sin_acentos
+C01287,Buenas tardes cada cuando tego que pagar,fecha_pago,responder,fecha_pago-05,error_tecleo
+C01288,me pasas los datos para transferir?,medios_pago,responder,medios_pago-12,sin_acentos
+C01289,cual es mi dia de pago,fecha_pago,responder,fecha_pago-10,sin_acentos
+C01290,no me registraron el abono,pago_no_reflejado,responder,pago_no_reflejado-06,original
+C01291,cuándo me depositan el dinero del préstamo,estatus_solicitud,responder,estatus_solicitud-14,original
+C01292,qué documentos piden,requisitos_credito,responder,requisitos_credito-02,original
+C01293,quiero cambiar mi numero de telefono,actualizar_datos,responder,actualizar_datos-00,sin_acentos
+C01294,Cómo veo mi saldo en la app porfa,consultar_saldo,responder,consultar_saldo-07,cortesia
+C01295,como va mi solicitud de credito?,estatus_solicitud,responder,estatus_solicitud-00,sin_acentos
+C01296,cuándo es im fecha de pago por favor,fecha_pago,responder,fecha_pago-00,error_tecleo
+C01297,disculpe el asesor me trato muy mal,queja,escalar,queja-01,sin_acentos
+C01298,Hola estoy harto de q no me atiendan,queja,escalar,queja-14,abreviado
+C01299,"Una pergunta, me cambié de domicilio por favor",actualizar_datos,responder,actualizar_datos-02,error_tecleo
+C01300,tasa anual del prréstamo gracias,tasa_cat,responder,tasa_cat-15,error_tecleo
+C01301,cuál es la fecha límite dde mi mensualidad me urge,fecha_pago,responder,fecha_pago-03,error_tecleo
+C01302,"buen día, cuál es la sucursal más cercana?",sucursales_horarios,responder,sucursales_horarios-03,cortesia
+C01303,oye mi saldo no cincide con lo que pagué,aclaracion,escalar,aclaracion-07,error_tecleo
+C01304,oye me dices mi adeudo dee favor,consultar_saldo,responder,consultar_saldo-10,error_tecleo
+C01305,hay algún progrrama de apoyo?,reestructura,responder,reestructura-13,error_tecleo
+C01306,Qué cat tiene el crédito,tasa_cat,responder,tasa_cat-01,original
+C01307,"Buen día, cómo va mi solicitud de cred?",estatus_solicitud,responder,estatus_solicitud-00,abreviado
+C01308,disculpe aceptan efectivo en sucursal de favor,medios_pago,responder,medios_pago-13,cortesia
+C01309,disculpe modificar mi número de contacto gracias,actualizar_datos,responder,actualizar_datos-16,cortesia
+C01310,puedo pagar con mi tarjeta de débito desde el celular,medios_pago,responder,medios_pago-17,original
+C01311,me pueden dar más plazo,reestructura,responder,reestructura-06,original
+C01312,cuál es mi saldo al día de hoy,consultar_saldo,responder,consultar_saldo-13,original
+C01313,actualizar domicilio,actualizar_datos,responder,actualizar_datos-11,original
+C01314,necesito comprobante de ingresos,requisitos_credito,responder,requisitos_credito-05,original
+C01315,aceptan pago con tarjeta,medios_pago,responder,medios_pago-03,original
+C01316,Hola cómo descargo mi estado de cuenta por favor,estado_cuenta,responder,estado_cuenta-00,cortesia
+C01317,cómo va mi solicitud de crédito por favor,estatus_solicitud,responder,estatus_solicitud-00,cortesia
+C01318,oye dónd veo mi historial de pagos xfa,estado_cuenta,responder,estado_cuenta-03,error_tecleo
+C01319,hola no reconozco este cobro porfa,aclaracion,escalar,aclaracion-08,cortesia
+C01320,"una pregunta, cuanto interes cobran me urge",tasa_cat,responder,tasa_cat-08,sin_acentos
+C01321,buenas tardes cuál es la tasa de interés,tasa_cat,responder,tasa_cat-00,cortesia
+C01322,se me olvidó qué día vence mi pago,fecha_pago,responder,fecha_pago-04,original
+C01323,La tasa es fija o variiable xfa,tasa_cat,responder,tasa_cat-04,error_tecleo
+C01324,hay oficina en el centro,sucursales_horarios,responder,sucursales_horarios-11,original
+C01325,no se ha acreditado mi pago,pago_no_reflejado,responder,pago_no_reflejado-14,original
+C01326,disculpe necesito modificar mis datos personales,actualizar_datos,responder,actualizar_datos-03,cortesia
+C01327,oye horario de atención,sucursales_horarios,responder,sucursales_horarios-09,cortesia
+C01328,disculpe dónde peudo pagar mi crédito me urge,medios_pago,responder,medios_pago-00,error_tecleo
+C01329,pague a tiempo pero e marca atraso?,pago_no_reflejado,responder,pago_no_reflejado-07,error_tecleo
+C01330,en qué fecha debo depositar?,fecha_pago,responder,fecha_pago-11,cortesia
+C01331,"Una pregunta, puedo pagar en oxxo porfa",medios_pago,responder,medios_pago-01,sin_acentos
+C01332,quiero cambiar el correo donde me llegan las notificaciones de favor,actualizar_datos,responder,actualizar_datos-14,sin_acentos
+C01333,Disculpe me quede sin trabajo y no puedo pagar,reestructura,responder,reestructura-02,sin_acentos
+C01334,oye me llaman a cada rato para cobrarme,queja,escalar,queja-03,cortesia
+C01335,Ya no vivo en la misma direccion,actualizar_datos,responder,actualizar_datos-15,sin_acentos
+C01336,ya no vivo en la misma dirección,actualizar_datos,responder,actualizar_datos-15,original
+C01337,cuál es el cat promedio,tasa_cat,responder,tasa_cat-11,original
+C01338,"buen día, fecha de vencimiento de mi cred",fecha_pago,responder,fecha_pago-13,abreviado
+C01339,corregir mi nombre en el sistema xfa,actualizar_datos,responder,actualizar_datos-13,abreviado
+C01340,a qué hora cierran oy gracias,sucursales_horarios,responder,sucursales_horarios-06,error_tecleo
+C01341,me dijeron que me llamarían y no me han dicho nada,estatus_solicitud,responder,estatus_solicitud-04,original
+C01342,si pago un dia despues me cobran algo,fecha_pago,responder,fecha_pago-06,sin_acentos
+C01343,"buen día, están abiertos hoy de favor",sucursales_horarios,responder,sucursales_horarios-10,cortesia
+C01344,hola puedo ampliar el plazo de mi crédiot,reestructura,responder,reestructura-14,error_tecleo
+C01345,ya pagué y no aparece mi pago,pago_no_reflejado,responder,pago_no_reflejado-00,original
+C01346,q horario tiennen los sábados porfa,sucursales_horarios,responder,sucursales_horarios-02,error_tecleo
+C01347,Cóm solicito un préstamo de favor,requisitos_credito,responder,requisitos_credito-09,error_tecleo
+C01348,hola mi pago es los días 15 o los 30,fecha_pago,responder,fecha_pago-17,cortesia
+C01349,disculpe cómo hago el pago en línea,medios_pago,responder,medios_pago-16,cortesia
+C01350,"buen dia, cual es el saldo de mi pprestamo",consultar_saldo,responder,consultar_saldo-02,error_tecleo
+C01351,oye me atrase y no se que haacer porfa,reestructura,responder,reestructura-11,error_tecleo
+C01352,hola cuándo me dicen si me dan el préstamo gracias,estatus_solicitud,responder,estatus_solicitud-11,cortesia
+C01353,BUENAS TARDES QUÉ DÍA ME TOCA PAGAR PORFA,fecha_pago,responder,fecha_pago-01,mayusculas
+C01354,me llaman a cada rato para cobrarme?,queja,escalar,queja-03,cortesia
+C01355,el cobro está mal gracias,aclaracion,escalar,aclaracion-13,cortesia
+C01356,disculpe cnto debo todavía gracias,consultar_saldo,responder,consultar_saldo-14,abreviado
+C01357,Seguimiento a mi solicitud de préstamo me urge,estatus_solicitud,responder,estatus_solicitud-17,cortesia
+C01358,disculpe cambie mi correo electronico?,actualizar_datos,responder,actualizar_datos-09,sin_acentos
+C01359,oye me mandas mi historial,estado_cuenta,responder,estado_cuenta-10,cortesia
+C01360,horario de sucursal entre semana,sucursales_horarios,responder,sucursales_horarios-15,original
+C01361,cuál es mi día de paog me urge,fecha_pago,responder,fecha_pago-10,error_tecleo
+C01362,"buen dia, a que hora abren me urge",sucursales_horarios,responder,sucursales_horarios-01,sin_acentos
+C01363,me acosan con llamadas de cobranza por favor,queja,escalar,queja-16,sin_acentos
+C01364,"buen dia, hay un error en mi estado de cuenta me urge",aclaracion,escalar,aclaracion-15,sin_acentos
+C01365,carta de no adeudo por favor,estado_cuenta,responder,estado_cuenta-12,sin_acentos
+C01366,de cuanto es la penalizacion por atraso?,tasa_cat,responder,tasa_cat-17,sin_acentos
+C01367,"Buen día, mi correo está mal escrito",actualizar_datos,responder,actualizar_datos-06,cortesia
+C01368,en qué bancos puedo depositar,medios_pago,responder,medios_pago-08,original
+C01369,el cobro esta mal gracias,aclaracion,escalar,aclaracion-13,sin_acentos
+C01370,buenaas tardes a que hora puedo ir a la sucursal gracias,sucursales_horarios,responder,sucursales_horarios-13,error_tecleo
+C01371,"buen día, están abiertos hoy gracias",sucursales_horarios,responder,sucursales_horarios-10,cortesia
+C01372,"una pregunta, me pueden prestar si estoy en buro",requisitos_credito,responder,requisitos_credito-07,sin_acentos
+C01373,quiero reportar a un empleado de favor,queja,escalar,queja-15,sin_acentos
+C01374,disculpe cuál es mi saldo al día de hoy,consultar_saldo,responder,consultar_saldo-13,cortesia
+C01375,me pueden mandar mi estado de cuenta por coreo,estado_cuenta,responder,estado_cuenta-04,error_tecleo
+C01376,puedo ampliar el plazo de mi crédito,reestructura,responder,reestructura-14,original
+C01377,buenas tardes que referencia uso para depositar de favor,medios_pago,responder,medios_pago-06,sin_acentos
+C01378,Dónde hago mi depósito,medios_pago,responder,medios_pago-11,original
+C01379,"buen día, voy a reportarlos a condusef porfa",queja,escalar,queja-05,cortesia
+C01380,hola mi correo esta mal escrito por favor,actualizar_datos,responder,actualizar_datos-06,sin_acentos
+C01381,Ya pasó una semana y no sé nada de mi solicitud porfa,estatus_solicitud,responder,estatus_solicitud-15,cortesia
+C01382,oye cambio de datos de contacto,actualizar_datos,responder,actualizar_datos-17,sin_acentos
+C01383,cómo saber si fui aceptado,estatus_solicitud,responder,estatus_solicitud-16,original
+C01384,"buen dia, corregir mi nombre en el sistema gracias",actualizar_datos,responder,actualizar_datos-13,sin_acentos
+C01385,pagué a tiempo pero me marca atraso,pago_no_reflejado,responder,pago_no_reflejado-07,original
+C01386,buenas tardes si pago un día después me cobran algo me urge,fecha_pago,responder,fecha_pago-06,cortesia
+C01387,Buenas tardes vence mañana mi pgao o pasado?,fecha_pago,responder,fecha_pago-12,error_tecleo
+C01388,oye cobran comisiones,tasa_cat,responder,tasa_cat-12,cortesia
+C01389,cuánto cobran por pagar tarde,tasa_cat,responder,tasa_cat-16,original
+C01390,hola quiero negociar mi deuda por favor,reestructura,responder,reestructura-16,cortesia
+C01391,necesito comprobante de ingresos gracias,requisitos_credito,responder,requisitos_credito-05,cortesia
+C01392,disculpe cada cuando tengo q pagar de favor,fecha_pago,responder,fecha_pago-05,abreviado
+C01393,hice una transferencia y no se refleja,pago_no_reflejado,responder,pago_no_reflejado-01,original
+C01394,buenas tardes quiero pedir un crédito nuevo,requisitos_credito,responder,requisitos_credito-10,cortesia
+C01395,deposite ayer y sigue saiendo q debo porfa,pago_no_reflejado,responder,pago_no_reflejado-03,error_tecleo
+C01396,cómo tramito un crédito,requisitos_credito,responder,requisitos_credito-17,original
+C01397,buenas tardes actualizar domicilio,actualizar_datos,responder,actualizar_datos-11,cortesia
+C01398,cuándo cae mi pago de este mes,fecha_pago,responder,fecha_pago-14,original
+C01399,donde descargo mi estado de cuenta de fvor,estado_cuenta,responder,estado_cuenta-08,error_tecleo
+C01400,en qué fecha debo depositar gracias,fecha_pago,responder,fecha_pago-11,cortesia
+C01401,disculpe me pueden dar más plazo gracas,reestructura,responder,reestructura-06,error_tecleo
+C01402,"buen día, si tengo mal historial me dan crédito porfa",requisitos_credito,responder,requisitos_credito-15,cortesia
+C01403,oye me pasas los datos para transferir porfa,medios_pago,responder,medios_pago-12,cortesia
+C01404,necesito saber el monto para liquidar,consultar_saldo,responder,consultar_saldo-05,original

@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Parámetros del pipeline de Cenzi (fuente única de verdad del entrenamiento).
+# Cualquier cambio aquí pasa por pull request: CI reentrena y aplica las
+# compuertas de calidad antes de permitir el merge.
+# ---------------------------------------------------------------------------
+modelo:
+  version: "1.0.0"
+  descripcion: "Línea base: TF-IDF (palabras + caracteres) + regresión logística"
+  semilla: 42
+  algoritmo: regresion_logistica      # regresion_logistica | svm_lineal_calibrado
+  C: 10.0
+  class_weight: null                  # null | balanced
+  ngramas_palabras: [1, 2]
+  ngramas_caracteres: [2, 5]
+  min_df_caracteres: 2
+
+datos:
+  base: data/consultas_cenzi.csv
+  respuestas: data/respuestas_aprobadas_cenzi.csv
+  lotes: []                           # lotes adicionales etiquetados (data/lotes/*.csv)
+  sondas_equidad: data/sondas_equidad.csv
+  prueba: 0.20                        # fracción de frases base para prueba
+  validacion: 0.25                    # fracción del resto para validación
+
+decision:
+  meta_acierto_validacion: 0.90       # el umbral es el menor que logra este acierto en validación
+  politica_sensible: false            # escalar si P(queja)+P(aclaración) >= umbral_sensible
+  presupuesto_escalamiento_extra: 0.07  # máx. de consultas no sensibles escaladas por la política (OOF)
+
+compuertas:                           # el candidato debe cumplir TODAS para registrarse
+  acierto_respondidas_min: 0.90
+  cobertura_min: 0.50
+  error_total_max: 0.05
+  quejas_escaladas_min: 0.85          # meta de negocio 0.95: brecha abierta (ver CHANGELOG)
+  equidad_ratio_min: 0.80             # cobertura de cada estilo / cobertura global
+  latencia_p95_ms_max: 50.0           # una consulta, sólo el modelo, CPU del runner
+  no_regresion:                       # no inferioridad contra el campeón (modelos/registro.json)
+    alfa_mcnemar: 0.05                # más respuestas equivocadas de forma significativa -> rechaza
+    cobertura_tolerancia_pp: 3.0
+    f1_tolerancia_pp: 2.0

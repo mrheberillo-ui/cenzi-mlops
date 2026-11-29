@@ -1,0 +1,14 @@
+{
+  "data/consultas_cenzi.csv": {
+    "sha256": "839e58aa7e95f436fb559b381146bb3c0819c66122c3d42b622574a5605765c2",
+    "filas": 1404
+  },
+  "data/respuestas_aprobadas_cenzi.csv": {
+    "sha256": "bf0f3476f48e734eb13074e15d30a263d0694ea6c420622017b6b323403f483d",
+    "filas": 13
+  },
+  "data/sondas_equidad.csv": {
+    "sha256": "b008112671a090b748adf8908e09b9facd17dbecb59961f129ee809cc7b9cb72",
+    "filas": 54
+  }
+}
