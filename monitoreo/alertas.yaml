@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------------------
+# Reglas de alerta del monitoreo de Cenzi (las usa monitoreo/sonda.py y la
+# simulación de operación). Cada alerta tiene severidad y runbook asociado.
+# para_min: minutos que la condición debe sostenerse antes de notificar.
+# enfriamiento_min: minutos sin condición antes de dar la alerta por resuelta.
+# Las métricas de 6 h sólo se calculan con volumen suficiente (>= 300 consultas
+# o >= 30 auditorías); con menos datos no se evalúan.
+# ---------------------------------------------------------------------------
+slo:
+  disponibilidad: 0.995        # solicitudes sin error 5xx ni de conexión
+  latencia_p95_ms: 400         # medida desde el cliente
+  acierto_auditoria: 0.90      # acierto en lo respondido, auditoría aleatoria del 10 %
+
+alertas:
+  - id: AL-DISP-01
+    descripcion: Disponibilidad de la última hora por debajo del SLO
+    metrica: disponibilidad_1h
+    condicion: "< 0.995"
+    severidad: critica
+    runbook: RB-01 reiniciar o revertir
+    para_min: 0
+    enfriamiento_min: 30
+  - id: AL-LAT-01
+    descripcion: Latencia p95 de la última hora sobre el SLO
+    metrica: p95_ms_1h
+    condicion: "> 400"
+    severidad: alta
+    runbook: RB-02 escalar instancias
+    para_min: 10
+    enfriamiento_min: 30
+  - id: AL-CAL-01
+    descripcion: Evidencia de acierto por debajo de la meta (límite superior de Wilson 95 % de la auditoría de 6 h)
+    metrica: acierto_auditoria_6h_wsup
+    condicion: "< 0.90"
+    severidad: alta
+    runbook: RB-03 mitigar y reentrenar
+    para_min: 30
+    enfriamiento_min: 60
+  - id: AL-DRF-01
+    descripcion: Drift en la distribución de confianza (PSI de 6 h contra la referencia del modelo)
+    metrica: psi_confianza_6h
+    condicion: "> 0.20"
+    severidad: media
+    runbook: RB-03 mitigar y reentrenar
+    para_min: 60
+    enfriamiento_min: 120
+  - id: AL-DRF-02
+    descripcion: Términos emergentes (fuera del vocabulario, >= 10 apariciones en 6 h, no frecuentes en la línea base)
+    metrica: terminos_emergentes_6h
+    condicion: ">= 3"
+    severidad: media
+    runbook: RB-03 mitigar y reentrenar
+    para_min: 30
+    enfriamiento_min: 240
+  - id: AL-COB-01
+    descripcion: Cobertura de 6 h por debajo de la meta de contención del business case
+    metrica: cobertura_6h
+    condicion: "< 0.50"
+    severidad: media
+    runbook: RB-04 revisar umbral y catálogo
+    para_min: 60
+    enfriamiento_min: 120
+
+# Inhibición: si la API está caída, la latencia alta es un síntoma de la misma causa.
+inhibiciones:
+  - si: AL-DISP-01
+    suprime: [AL-LAT-01]

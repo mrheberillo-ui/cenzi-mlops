@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Monitoreo programado de producción
+# Cada día ejecuta la sonda contra la URL pública (variable PROD_URL): mide
+# disponibilidad, latencia, cobertura, acierto en el conjunto dorado y drift
+# (PSI de la confianza). Si una regla de monitoreo/alertas.yaml se dispara,
+# abre un issue «alerta-modelo» con el runbook que corresponde.
+# ---------------------------------------------------------------------------
+name: Monitoreo
+
+on:
+  schedule:
+    - cron: "17 15 * * *"      # 09:17 en Ciudad de México
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sonda:
+    if: vars.PROD_URL != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install requests pyyaml
+      - name: Ejecutar la sonda
+        id: sonda
+        run: python -m monitoreo.sonda --url ${{ vars.PROD_URL }} --salida resultados
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitoreo-${{ github.run_number }}
+          path: resultados/
+      - name: Abrir issue si hay alertas
+        if: steps.sonda.outputs.alertas != '0'
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh label create alerta-modelo --color B60205 --description "Alerta del monitoreo de Cenzi" 2>/dev/null || true
+          gh issue create --title "Alerta de monitoreo $(date -u +%F)" --body-file resultados/monitoreo.md --label alerta-modelo
