@@ -1,9 +1,9 @@
 {
-  "campeon": "1.0.0",
+  "campeon": "1.1.0",
   "versiones": [
     {
       "version": "1.0.0",
-      "estado": "campeon",
+      "estado": "archivado",
       "commit": "43090ae",
       "registrado_utc": "2026-11-29T23:32:45Z",
       "sha256_modelo": "ed5e9a9f4929a777f2e2ab01234971f1e4d9531894c866cceda0e23db041a60b",
@@ -60,6 +60,65 @@
       },
       "mlflow_run_id": "e3f993a0d201495eb888b10aacd433fd",
       "promovido_utc": "2026-11-29T23:32:50Z"
+    },
+    {
+      "version": "1.1.0",
+      "estado": "campeon",
+      "commit": "3e908ca",
+      "registrado_utc": "2026-11-29T23:44:56Z",
+      "sha256_modelo": "c49c9a085c92e7e77c33deaa328924ebe965f05e96a53e376f532b1018f3040b",
+      "imagen": "ghcr.io/mrheberillo-ui/cenzi-mlops-api:v1.1.0",
+      "umbral": 0.46,
+      "umbral_sensible": 0.25,
+      "resumen": {
+        "accuracy_modelo": 0.8226950354609929,
+        "f1_macro_modelo": 0.8062143551556351,
+        "cobertura": 0.5780141843971631,
+        "acierto_respondidas": 0.9631901840490797,
+        "error_total": 0.02127659574468085,
+        "quejas_escaladas": 0.8888888888888888,
+        "equidad_ratio_min": 0.884,
+        "latencia_p95_ms": 1.152149000040481
+      },
+      "prueba_base": {
+        "cobertura": 0.5780141843971631,
+        "acierto_respondidas": 0.9631901840490797,
+        "error_total": 0.02127659574468085,
+        "quejas_escaladas": 0.8888888888888888,
+        "f1_macro_modelo": 0.8062143551556351,
+        "ids_respuesta_equivocada": [
+          "C00112",
+          "C00615",
+          "C00652",
+          "C00992",
+          "C01065",
+          "C01364"
+        ]
+      },
+      "referencia_confianza": {
+        "cubetas": [
+          0.2,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "proporciones": [
+          0.0177,
+          0.234,
+          0.1383,
+          0.0745,
+          0.0674,
+          0.1454,
+          0.1631,
+          0.1596
+        ]
+      },
+      "mlflow_run_id": "da2cc335fa484057b0a4ae63fe232243",
+      "promovido_utc": "2026-11-29T23:45:01Z"
     }
   ],
   "historial": [
@@ -68,6 +127,12 @@
       "accion": "promocion",
       "de": null,
       "a": "1.0.0"
+    },
+    {
+      "utc": "2026-11-29T23:45:01Z",
+      "accion": "promocion",
+      "de": "1.0.0",
+      "a": "1.1.0"
     }
   ]
 }
