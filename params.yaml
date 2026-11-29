@@ -4,11 +4,11 @@
 # compuertas de calidad antes de permitir el merge.
 # ---------------------------------------------------------------------------
 modelo:
-  version: "1.1.0"
-  descripcion: "Regla de escalamiento con límites de palabra + política de escalamiento sensible"
+  version: "1.2.0"
+  descripcion: "Experimento: SVM lineal calibrado (sigmoide)"
   semilla: 42
-  algoritmo: regresion_logistica      # regresion_logistica | svm_lineal_calibrado
-  C: 10.0
+  algoritmo: svm_lineal_calibrado      # regresion_logistica | svm_lineal_calibrado
+  C: 1.0
   class_weight: null                  # null | balanced
   ngramas_palabras: [1, 2]
   ngramas_caracteres: [2, 5]
