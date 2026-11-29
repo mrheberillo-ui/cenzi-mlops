@@ -22,6 +22,7 @@ on:
 permissions:
   contents: write
   deployments: write
+  packages: read
 
 concurrency:
   group: despliegue-produccion
@@ -53,6 +54,7 @@ jobs:
       - name: Staging efímero con la imagen declarada
         if: steps.estado.outputs.activo == 'true'
         run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
           docker run -d --name api -p 8000:8000 ${{ steps.estado.outputs.imagen }}
           pip install requests
           python pruebas/humo.py --url http://localhost:8000 --version ${{ steps.estado.outputs.version }} \
