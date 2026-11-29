@@ -1,0 +1,116 @@
+# ---------------------------------------------------------------------------
+# Release · versionado del modelo y publicación de artefactos
+# Al fusionar en main un cambio que sube modelo.version en params.yaml:
+#   1. reentrena de forma reproducible y vuelve a aplicar las compuertas;
+#   2. construye y publica la imagen inmutable en GHCR (:vX.Y.Z y :sha);
+#   3. crea el GitHub Release «modelo-vX.Y.Z» con el artefacto, métricas,
+#      compuertas y tarjeta del modelo;
+#   4. abre un pull request de promoción (GitOps) que registra la versión en
+#      modelos/registro.json y cambia la imagen de producción en render.yaml.
+# La promoción a producción ocurre sólo cuando una persona aprueba y fusiona
+# ese pull request.
+# ---------------------------------------------------------------------------
+name: Release del modelo
+
+on:
+  push:
+    branches: [main]
+    paths: [params.yaml, "data/**", "app/**", "pipeline/**", "docker/**", requirements.txt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  packages: write
+  pull-requests: write
+
+env:
+  IMAGEN_API: ghcr.io/${{ github.repository_owner }}/cenzi-mlops-api
+  IMAGEN_WEB: ghcr.io/${{ github.repository_owner }}/cenzi-mlops-web
+  CENZI_ORIGEN: github-actions-release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: requirements-dev.txt }
+      - run: pip install -r requirements-dev.txt
+
+      - name: ¿Hay una versión nueva?
+        id: ver
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          VERSION=$(python -c "import yaml;print(yaml.safe_load(open('params.yaml'))['modelo']['version'])")
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+          if python -c "import json,sys;r=json.load(open('modelos/registro.json'));sys.exit(0 if any(v['version']=='$VERSION' for v in r['versiones']) else 1)" \
+             || gh release view "modelo-v$VERSION" >/dev/null 2>&1; then
+            echo "nueva=false" >> $GITHUB_OUTPUT
+            echo "La versión $VERSION ya está registrada o publicada: no se publica (sube modelo.version en params.yaml)." | tee -a $GITHUB_STEP_SUMMARY
+          else
+            echo "nueva=true" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Validar datos, entrenar y aplicar compuertas
+        if: steps.ver.outputs.nueva == 'true'
+        run: |
+          python -m pipeline.validar_datos
+          python -m pipeline.entrenar
+          python -m pipeline.compuertas
+
+      - name: Construir y publicar imágenes en GHCR
+        if: steps.ver.outputs.nueva == 'true'
+        run: |
+          V=${{ steps.ver.outputs.version }}
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
+          docker build -f docker/api.Dockerfile --build-arg CENZI_VERSION=$V --build-arg CENZI_COMMIT=${GITHUB_SHA::7} \
+            -t $IMAGEN_API:v$V -t $IMAGEN_API:sha-${GITHUB_SHA::7} .
+          docker push $IMAGEN_API:v$V
+          docker push $IMAGEN_API:sha-${GITHUB_SHA::7}
+          docker build -t $IMAGEN_WEB:v1 frontend
+          docker push $IMAGEN_WEB:v1
+          DIGEST=$(docker inspect --format='{{index .RepoDigests 0}}' $IMAGEN_API:v$V)
+          echo "DIGEST=$DIGEST" >> $GITHUB_ENV
+          echo "Imagen publicada: \`$DIGEST\`" >> $GITHUB_STEP_SUMMARY
+
+      - name: Prueba de humo de la imagen publicada
+        if: steps.ver.outputs.nueva == 'true'
+        run: |
+          docker run -d --name api -p 8000:8000 $IMAGEN_API:v${{ steps.ver.outputs.version }}
+          python pruebas/humo.py --url http://localhost:8000 --version ${{ steps.ver.outputs.version }} \
+            --dorado monitoreo/conjunto_dorado.csv --salida artefactos/humo_release.json
+
+      - name: Registrar la versión (registro + tarjeta de modelo + MLflow)
+        if: steps.ver.outputs.nueva == 'true'
+        run: python -m pipeline.registrar registrar --imagen $IMAGEN_API:v${{ steps.ver.outputs.version }}
+
+      - name: Crear GitHub Release
+        if: steps.ver.outputs.nueva == 'true'
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          V=${{ steps.ver.outputs.version }}
+          cp modelos/tarjetas/v$V.md artefactos/TARJETA_MODELO.md
+          { cat artefactos/compuertas.md; echo; echo "Imagen: \`$DIGEST\`"; echo; \
+            echo "Para promoverla a producción, aprueba y fusiona el PR «Promover modelo v$V»."; } > notas.md
+          gh release create "modelo-v$V" --title "Cenzi modelo v$V" --notes-file notas.md \
+            artefactos/cenzi_model.joblib artefactos/metricas.json artefactos/compuertas.json \
+            artefactos/TARJETA_MODELO.md artefactos/humo_release.json mlflow.db
+
+      - name: Abrir PR de promoción (GitOps)
+        if: steps.ver.outputs.nueva == 'true'
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          V=${{ steps.ver.outputs.version }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b promocion/v$V
+          python -m pipeline.registrar promover $V
+          git add modelos/ render.yaml
+          git commit -m "Promover modelo v$V a producción"
+          git push -f origin promocion/v$V
+          { echo "## Promoción a producción · Cenzi v$V"; echo; cat artefactos/compuertas.md; echo; \
+            echo "- Imagen: \`$DIGEST\`"; echo "- Release: modelo-v$V"; \
+            echo "- Al fusionar, el workflow **GitOps · Despliegue** prueba la imagen en staging, la despliega en Render y verifica producción; si falla, revierte automáticamente."; } > pr.md
+          gh pr create --base main --head promocion/v$V --title "Promover modelo v$V a producción" \
+            --body-file pr.md || \
+          echo "::warning::No se pudo abrir el PR automáticamente; ábrelo desde la rama promocion/v$V"

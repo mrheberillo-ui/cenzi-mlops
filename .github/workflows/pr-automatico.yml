@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# Abre automáticamente el pull request de una rama de trabajo hacia main.
+# Ramas: mejora/**, datos/**, experimento/**. El cuerpo del PR es el mensaje
+# del último commit; CI corre con cada push a la rama y su resultado aparece
+# en el PR.
+# ---------------------------------------------------------------------------
+name: PR automático
+
+on:
+  push:
+    branches: ["mejora/**", "datos/**", "experimento/**"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  abrir-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Abrir PR si no existe
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          RAMA=${GITHUB_REF_NAME}
+          if [ -n "$(gh pr list --head "$RAMA" --state open --json number -q '.[].number')" ]; then
+            echo "Ya existe un PR abierto para $RAMA"; exit 0
+          fi
+          TITULO=$(git log -1 --format=%s)
+          git log -1 --format=%b > cuerpo.md
+          printf "\n\n---\nCI entrena el candidato y publica la tabla de compuertas en la corrida del commit.\n" >> cuerpo.md
+          gh pr create --base main --head "$RAMA" --title "$TITULO" --body-file cuerpo.md || \
+            echo "::warning::Activa «Allow GitHub Actions to create and approve pull requests» en Settings → Actions"

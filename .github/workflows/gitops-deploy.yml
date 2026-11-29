@@ -1,0 +1,116 @@
+# ---------------------------------------------------------------------------
+# GitOps · Despliegue continuo
+# render.yaml es el estado deseado de producción. Cuando un cambio en ese
+# archivo llega a main (por el PR de promoción o por un rollback):
+#   1. staging: levanta en el runner la imagen EXACTA declarada y corre la
+#      prueba de humo con el conjunto dorado;
+#   2. producción: Render sincroniza el Blueprint (o se dispara el deploy hook
+#      si existe el secreto RENDER_DEPLOY_HOOK_API) y el workflow espera a que
+#      /version reporte la versión declarada;
+#   3. verificación en producción; si falla, revierte automáticamente
+#      (promueve la versión campeona anterior y hace push del cambio).
+# Variables del repositorio: PROD_URL (p. ej. https://cenzi-mlops-api.onrender.com)
+# ---------------------------------------------------------------------------
+name: GitOps · Despliegue
+
+on:
+  push:
+    branches: [main]
+    paths: [render.yaml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  deployments: write
+
+concurrency:
+  group: despliegue-produccion
+  cancel-in-progress: false
+
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    outputs:
+      imagen: ${{ steps.estado.outputs.imagen }}
+      version: ${{ steps.estado.outputs.version }}
+      activo: ${{ steps.estado.outputs.activo }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer el estado deseado
+        id: estado
+        run: |
+          IMAGEN=$(grep -m1 -oE 'ghcr.io/[^ ]*cenzi-mlops-api:[^ ]+' render.yaml)
+          VERSION=${IMAGEN##*:v}
+          echo "imagen=$IMAGEN" >> $GITHUB_OUTPUT
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+          if [ "$VERSION" = "0.0.0" ]; then
+            echo "activo=false" >> $GITHUB_OUTPUT
+            echo "Aún no hay versión promovida (v0.0.0): nada que desplegar." >> $GITHUB_STEP_SUMMARY
+          else
+            echo "activo=true" >> $GITHUB_OUTPUT
+          fi
+          echo "### Estado deseado: \`$IMAGEN\` (v$VERSION)" >> $GITHUB_STEP_SUMMARY
+      - name: Staging efímero con la imagen declarada
+        if: steps.estado.outputs.activo == 'true'
+        run: |
+          docker run -d --name api -p 8000:8000 ${{ steps.estado.outputs.imagen }}
+          pip install requests
+          python pruebas/humo.py --url http://localhost:8000 --version ${{ steps.estado.outputs.version }} \
+            --dorado monitoreo/conjunto_dorado.csv --salida resultados/humo_staging.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: humo-staging, path: resultados/ }
+
+  produccion:
+    needs: staging
+    if: needs.staging.outputs.activo == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: produccion
+      url: ${{ vars.PROD_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Disparar el despliegue en Render
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK_API }}
+        run: |
+          if [ -n "$HOOK" ]; then
+            IMG=$(python3 -c "import urllib.parse;print(urllib.parse.quote('${{ needs.staging.outputs.imagen }}', safe=''))")
+            curl -fsS -X POST "$HOOK&imgURL=$IMG" && echo "Deploy hook enviado"
+          else
+            echo "Sin deploy hook: Render aplica el cambio al sincronizar el Blueprint (render.yaml)."
+          fi
+      - name: Verificar producción
+        id: verificar
+        if: vars.PROD_URL != ''
+        run: |
+          pip install requests
+          for i in $(seq 1 40); do
+            V=$(curl -s --max-time 60 ${{ vars.PROD_URL }}/version | python3 -c "import sys,json;print(json.load(sys.stdin).get('version_modelo',''))" 2>/dev/null || true)
+            echo "intento $i: producción sirve v$V (esperada v${{ needs.staging.outputs.version }})"
+            [ "$V" = "${{ needs.staging.outputs.version }}" ] && break
+            sleep 30
+          done
+          python pruebas/humo.py --url ${{ vars.PROD_URL }} --version ${{ needs.staging.outputs.version }} \
+            --dorado monitoreo/conjunto_dorado.csv --espera 180 --salida resultados/humo_produccion.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: humo-produccion, path: resultados/ }
+      - name: Rollback automático
+        if: failure() && steps.verificar.outcome == 'failure'
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK_API }}
+        run: |
+          pip install pyyaml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          CENZI_MLFLOW=0 python -m pipeline.registrar revertir
+          git add modelos/registro.json render.yaml
+          git commit -m "Rollback automático: v${{ needs.staging.outputs.version }} falló la verificación en producción"
+          git push origin HEAD:main
+          # un push hecho con GITHUB_TOKEN no dispara otro workflow: se redespliega aquí la imagen anterior
+          PREVIA=$(grep -m1 -oE 'ghcr.io/[^ ]*cenzi-mlops-api:[^ ]+' render.yaml)
+          if [ -n "$HOOK" ]; then
+            curl -fsS -X POST "$HOOK&imgURL=$(python3 -c "import urllib.parse;print(urllib.parse.quote('$PREVIA', safe=''))")"
+          fi
+          echo "### ⚠️ Rollback automático ejecutado: producción vuelve a \`$PREVIA\`" >> $GITHUB_STEP_SUMMARY

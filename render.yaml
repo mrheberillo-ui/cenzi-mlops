@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------------------
+# ESTADO DESEADO DE PRODUCCIÓN (GitOps)
+# Este archivo no se edita a mano: lo cambia el PR de promoción que abre el
+# workflow «Release del modelo» (python -m pipeline.registrar promover X.Y.Z)
+# o el rollback automático. Render sincroniza el Blueprint al llegar a main.
+# Render → New → Blueprint → repositorio cenzi-mlops.
+# ---------------------------------------------------------------------------
+services:
+  - type: web
+    name: cenzi-mlops-api
+    runtime: image
+    image:
+      url: ghcr.io/mrheberillo-ui/cenzi-mlops-api:v0.0.0
+    plan: free
+    region: oregon
+    healthCheckPath: /ready
+    envVars:
+      - key: CENZI_ENV
+        value: render-produccion
+      - key: CENZI_LOG_LEVEL
+        value: INFO
+      - key: WEB_CONCURRENCY
+        value: "1"
+
+  - type: web
+    name: cenzi-mlops-web
+    runtime: image
+    image:
+      url: ghcr.io/mrheberillo-ui/cenzi-mlops-web:v1
+    plan: free
+    region: oregon
+    healthCheckPath: /healthz
+    envVars:
+      - key: BACKEND_URL
+        sync: false          # URL pública de la API, p. ej. https://cenzi-mlops-api.onrender.com
+      - key: BACKEND_TIMEOUT_S
+        value: "60"
