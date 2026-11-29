@@ -1,0 +1,66 @@
+id,texto,intencion,accion
+C00901,me están cobrando algo que no es,aclaracion,escalar
+C00543,me estan cobrando algo q no es me urge,aclaracion,escalar
+C00992,Oye hay un reror en mi estado de cuenta gracias,aclaracion,escalar
+C01222,oye me aplicaron un cargo indebido,aclaracion,escalar
+C00113,me cobraron una penalización injusta,aclaracion,escalar
+C00075,"buen día, quiero poner otro teléfono de contacto?",actualizar_datos,responder
+C01248,"una pregunta, ómo registro mi nuevo num",actualizar_datos,responder
+C00781,quiero cambiar mi número de teléfono de favor,actualizar_datos,responder
+C00120,"una pregunta, quiero cambiar mi número de teléfono me urge",actualizar_datos,responder
+C00492,Disculpe mi correo está mal escrito,actualizar_datos,responder
+C00684,cuánto es mi deuda total,consultar_saldo,responder
+C00029,hola cuanto es mi deuda total xfa,consultar_saldo,responder
+C00171,cuantto es mi deuda total gracias,consultar_saldo,responder
+C01109,buenas tardes cuánto es mi deuda total?,consultar_saldo,responder
+C00221,oye cuánto es mi deuda total,consultar_saldo,responder
+C00841,cómo obtengo un comprobante de pago,estado_cuenta,responder
+C00145,disculpe como obteng un comprobante de pago me urge,estado_cuenta,responder
+C00597,"buen día, no me llegó mi estado de cuenta",estado_cuenta,responder
+C00935,disculpe como obtengo un comprobante de pago po favor,estado_cuenta,responder
+C00043,buenas tardes carta de no adeudo?,estado_cuenta,responder
+C00212,oye sigue pendiente mi trámite?,estatus_solicitud,responder
+C00431,cuándo me depositan el dineero del préstamo?,estatus_solicitud,responder
+C00177,hola cuándo me depositan el dinnero del préstamo por favor,estatus_solicitud,responder
+C00562,oye sigue pendiente mi trámite porfa,estatus_solicitud,responder
+C01049,cuándo me depositan el dinero del préstamo?,estatus_solicitud,responder
+C00514,cuál es la fecha límite de mi mensualidad,fecha_pago,responder
+C00035,cda cuándo tengo que pagar por favor,fecha_pago,responder
+C00299,Cada cuándo tengo que pagar porfa,fecha_pago,responder
+C01301,cuál es la fecha límite dde mi mensualidad me urge,fecha_pago,responder
+C00126,disculpe cuál es la fecha límite de mi mensualidad de favor,fecha_pago,responder
+C00653,disculpe como pago desde la app por favor,medios_pago,responder
+C00941,puedo pagar con mi tarjeta de débito desde el celular dde favor,medios_pago,responder
+C00318,cómo hago el pago en línea de favor,medios_pago,responder
+C01087,"una pregunta, puedo pagar en oxxo",medios_pago,responder
+C00313,hola puedo pagar con mi tarjeta de débito desde el celular xfa,medios_pago,responder
+C01197,Oye hice una transferencia y no se refleja,pago_no_reflejado,responder
+C00352,"bue ndía, hace dos días pagué y nada",pago_no_reflejado,responder
+C01009,hace dos días pagué y nada,pago_no_reflejado,responder
+C00178,buenas tardes hice una transferencia y no se refleja me urge,pago_no_reflejado,responder
+C00155,oye hice una transferencia y no se refleja,pago_no_reflejado,responder
+C00889,hola quiero poner una queja,queja,escalar
+C00908,Oye el trato ue grosero,queja,escalar
+C00252,nunca contestan el teléfono,queja,escalar
+C00355,"buen dia, me llaman a cada rato para cobrarme",queja,escalar
+C00185,"Una pregunta, nunca contstan el tel?",queja,escalar
+C01333,Disculpe me quede sin trabajo y no puedo pagar,reestructura,responder
+C00200,"buen día, estoy enfermo y no puedo paggar gracias",reestructura,responder
+C00008,oye me quedé sin trabajo y no puedo pagar gracias,reestructura,responder
+C00872,"una pregunta, necesito ayuda para pagar me urge",reestructura,responder
+C00210,NECESITO AYUDA PARA PAGAR GRACIAS,reestructura,responder
+C01092,puedo sacar un cred si soy independiente,requisitos_credito,responder
+C00961,Qué necesito para pedir un crédito de favor,requisitos_credito,responder
+C00651,hola q necesito para pedi un cred?,requisitos_credito,responder
+C00488,OYE PUEDO SACAR UN CREDITO SI SOY INDEPENDIENTE DE FAVOR,requisitos_credito,responder
+C00583,puedo sacar un crédito si soy independiente,requisitos_credito,responder
+C01200,"una pregunta, a que hora abren",sucursales_horarios,responder
+C00952,Disculpe donde estan ubicados,sucursales_horarios,responder
+C00756,dónde están ubicados,sucursales_horarios,responder
+C00660,oye donde estan ubicados porfa,sucursales_horarios,responder
+C00430,Buenas tardes dónde están buicados?,sucursales_horarios,responder
+C01054,de cuánto es el interés anual,tasa_cat,responder
+C01262,cuánto pago de intereses al final,tasa_cat,responder
+C00457,"buen día, de cuánto es el interés anual",tasa_cat,responder
+C00247,Diisculpe cual es el cat promedio porfa,tasa_cat,responder
+C00905,"buen dia, cuanto interes cobran",tasa_cat,responder

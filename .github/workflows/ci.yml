@@ -1,0 +1,118 @@
+# ---------------------------------------------------------------------------
+# CI · Integración continua de código, datos y modelo
+# Se ejecuta en cada push a cualquier rama (los PR muestran el resultado de su
+# último commit). Un PR sólo se puede fusionar si todas las etapas pasan.
+#   1. calidad-codigo   lint (ruff) + pruebas unitarias sin modelo
+#   2. datos            contrato de datos (D01–D11)
+#   3. modelo           entrena, registra en MLflow, compuertas de calidad,
+#                       pruebas de API y de comportamiento
+#   4. contenedor       construye la imagen con el artefacto aprobado y corre
+#                       la prueba de humo contra el contenedor
+#   5. seguridad        auditoría de vulnerabilidades de dependencias
+# ---------------------------------------------------------------------------
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+    paths-ignore: ["docs/**", "*.md"]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.13"
+
+jobs:
+  calidad-codigo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-dev.txt }
+      - run: pip install -r requirements-dev.txt
+      - name: Lint (ruff)
+        run: ruff check .
+      - name: Pruebas unitarias (reglas y compuertas)
+        run: pytest -q tests/test_reglas.py tests/test_compuertas.py
+
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-dev.txt }
+      - run: pip install -r requirements-dev.txt
+      - name: Validar contrato de datos
+        run: python -m pipeline.validar_datos
+      - name: Pruebas de datos
+        run: pytest -q tests/test_datos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: validacion-datos, path: artefactos/validacion_datos.json }
+
+  modelo:
+    needs: [calidad-codigo, datos]
+    runs-on: ubuntu-latest
+    env:
+      CENZI_ORIGEN: github-actions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-dev.txt }
+      - run: pip install -r requirements-dev.txt
+      - name: Entrenar y evaluar (registra la corrida en MLflow)
+        run: python -m pipeline.entrenar
+      - name: Compuertas de calidad
+        run: python -m pipeline.compuertas
+      - name: Pruebas de API y de comportamiento
+        run: pytest -q
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: modelo-candidato
+          path: |
+            artefactos/
+            mlflow.db
+          retention-days: 30
+
+  contenedor:
+    needs: modelo
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: modelo-candidato, path: . }
+      - name: Construir imagen
+        run: |
+          VERSION=$(grep -m1 'version:' params.yaml | sed 's/.*"\(.*\)".*/\1/')
+          docker build -f docker/api.Dockerfile \
+            --build-arg CENZI_VERSION=$VERSION --build-arg CENZI_COMMIT=${GITHUB_SHA::7} \
+            -t cenzi-mlops-api:ci .
+          echo "VERSION=$VERSION" >> $GITHUB_ENV
+          docker image ls cenzi-mlops-api:ci
+      - name: Prueba de humo contra el contenedor
+        run: |
+          docker run -d --name api -p 8000:8000 cenzi-mlops-api:ci
+          pip install requests
+          python pruebas/humo.py --url http://localhost:8000 --version $VERSION \
+            --dorado monitoreo/conjunto_dorado.csv --salida resultados-ci/humo.json
+      - name: Bitácora del contenedor
+        if: always()
+        run: docker logs api | tail -n 40
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: humo-contenedor, path: resultados-ci/ }
+
+  seguridad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: Auditoría de dependencias (pip-audit)
+        run: |
+          pip install pip-audit
+          pip-audit -r requirements.txt --desc on
