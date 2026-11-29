@@ -1,4 +1,73 @@
 {
-  "campeon": null,
-  "versiones": []
+  "campeon": "1.0.0",
+  "versiones": [
+    {
+      "version": "1.0.0",
+      "estado": "campeon",
+      "commit": "43090ae",
+      "registrado_utc": "2026-11-29T23:32:45Z",
+      "sha256_modelo": "ed5e9a9f4929a777f2e2ab01234971f1e4d9531894c866cceda0e23db041a60b",
+      "imagen": "ghcr.io/mrheberillo-ui/cenzi-mlops-api:v1.0.0",
+      "umbral": 0.46,
+      "umbral_sensible": null,
+      "resumen": {
+        "accuracy_modelo": 0.8226950354609929,
+        "f1_macro_modelo": 0.8062143551556351,
+        "cobertura": 0.5815602836879432,
+        "acierto_respondidas": 0.9573170731707317,
+        "error_total": 0.024822695035460994,
+        "quejas_escaladas": 0.8703703703703703,
+        "equidad_ratio_min": 0.884,
+        "latencia_p95_ms": 0.8333524999994069
+      },
+      "prueba_base": {
+        "cobertura": 0.5815602836879432,
+        "acierto_respondidas": 0.9573170731707317,
+        "error_total": 0.024822695035460994,
+        "quejas_escaladas": 0.8703703703703703,
+        "f1_macro_modelo": 0.8062143551556351,
+        "ids_respuesta_equivocada": [
+          "C00112",
+          "C00252",
+          "C00615",
+          "C00652",
+          "C00992",
+          "C01065",
+          "C01364"
+        ]
+      },
+      "referencia_confianza": {
+        "cubetas": [
+          0.2,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "proporciones": [
+          0.0177,
+          0.234,
+          0.1383,
+          0.0745,
+          0.0674,
+          0.1454,
+          0.1631,
+          0.1596
+        ]
+      },
+      "mlflow_run_id": "e3f993a0d201495eb888b10aacd433fd",
+      "promovido_utc": "2026-11-29T23:32:50Z"
+    }
+  ],
+  "historial": [
+    {
+      "utc": "2026-11-29T23:32:50Z",
+      "accion": "promocion",
+      "de": null,
+      "a": "1.0.0"
+    }
+  ]
 }
