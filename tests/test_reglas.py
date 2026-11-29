@@ -32,3 +32,13 @@ def test_R06_clabe_y_curp_detectadas():
     assert reglas.contiene_datos_sensibles("curp GOML850101HQTRRS09")
     assert not reglas.contiene_datos_sensibles("mi contrato 12345")
 
+
+def test_R07_sin_falsos_escalamientos_por_subcadena():
+    """Hallazgo de equidad v1.0.0: la búsqueda por subcadena escalaba consultas benignas."""
+    for benigna in ("disculpe la molestia, cuándo pago", "cuánto es el enganche", "perdón por la molestia"):
+        assert reglas.palabra_de_escalamiento(benigna) is None, benigna
+
+
+def test_R08_sigue_escalando_lo_negativo():
+    for negativa in ("me molesta que no contesten", "me engañaron con la tasa", "fue un robo", "estoy harta"):
+        assert reglas.palabra_de_escalamiento(negativa), negativa

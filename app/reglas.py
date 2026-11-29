@@ -14,15 +14,21 @@ PATRON_TARJETA = re.compile(r"\b\d(?:[ -]?\d){14,15}\b")
 PATRON_CLABE = re.compile(r"\b\d{18}\b")
 PATRON_CURP = re.compile(r"\b[A-Z]{4}\d{6}[HM][A-Z]{5}[A-Z0-9]\d\b", re.IGNORECASE)
 
-PALABRAS_ESCALAR = (
-    "queja", "condusef", "supervisor", "gerente", "demanda", "abogado", "profeco",
-    "maltrato", "grosero", "amenaz", "acoso", "acosan", "engan", "fraude", "robo",
-    "no reconozco", "cobro indebido", "cargo indebido", "me cobraron de mas",
-    "cobraron doble", "descontaron dos veces", "aclaracion",
+# Patrones de escalamiento sobre el texto normalizado (minúsculas, sin acentos).
+# v1.1.0: se usan límites de palabra (\b). En la v1.0.0 la búsqueda era por
+# subcadena y «molest», «engan» o «robo» escalaban consultas benignas como
+# «disculpe la molestia» o «cuánto es el enganche» (hallazgo de la auditoría de
+# equidad; ver data/sondas_equidad.csv y la compuerta de falsos escalamientos).
+PATRONES_ESCALAR = tuple(re.compile(p) for p in (
+    r"\bqueja", r"\bcondusef\b", r"\bsupervisor", r"\bgerente\b", r"\bdemand[ao]", r"\babogad[oa]",
+    r"\bprofeco\b", r"\bmaltrat", r"\bgroser[oa]", r"\bamenaz", r"\bacos[oa]n?\b", r"\bacosando\b",
+    r"\bengan(o|a|aron|ado|ada|an)\b", r"\bfraude", r"\brob(o|aron|ado|ada)\b",
+    r"\bno reconozco\b", r"\bcobro indebido", r"\bcargo indebido", r"\bme cobraron de mas\b",
+    r"\bcobraron doble\b", r"\bdescontaron dos veces\b", r"\baclaracion",
     # sentimiento negativo (léxico ajustado con el conjunto de validación, no con el de prueba)
-    "pesim", "mala atencion", "mal servicio", "terrible", "horrible", "harto", "harta",
-    "molest", "indignad", "inaceptable", "verguenza",
-)
+    r"\bpesim", r"\bmala atencion\b", r"\bmal servicio\b", r"\bterrible", r"\bhorrible", r"\bhart[oa]s?\b",
+    r"\bmolest(o|a|os|as|an|ando)\b", r"\bindignad", r"\binaceptable", r"\bverguenza\b",
+))
 
 
 def normalizar(texto: str) -> str:
@@ -43,9 +49,10 @@ def enmascarar(texto: str) -> str:
 
 def palabra_de_escalamiento(texto: str) -> str | None:
     t = normalizar(texto)
-    for palabra in PALABRAS_ESCALAR:
-        if palabra in t:
-            return palabra
+    for patron in PATRONES_ESCALAR:
+        m = patron.search(t)
+        if m:
+            return m.group(0)
     return None
 
 

@@ -4,8 +4,8 @@
 # compuertas de calidad antes de permitir el merge.
 # ---------------------------------------------------------------------------
 modelo:
-  version: "1.0.0"
-  descripcion: "Línea base: TF-IDF (palabras + caracteres) + regresión logística"
+  version: "1.1.0"
+  descripcion: "Regla de escalamiento con límites de palabra + política de escalamiento sensible"
   semilla: 42
   algoritmo: regresion_logistica      # regresion_logistica | svm_lineal_calibrado
   C: 10.0
@@ -24,7 +24,7 @@ datos:
 
 decision:
   meta_acierto_validacion: 0.90       # el umbral es el menor que logra este acierto en validación
-  politica_sensible: false            # escalar si P(queja)+P(aclaración) >= umbral_sensible
+  politica_sensible: true             # escalar si P(queja)+P(aclaración) >= umbral_sensible
   presupuesto_escalamiento_extra: 0.07  # máx. de consultas no sensibles escaladas por la política (OOF)
 
 compuertas:                           # el candidato debe cumplir TODAS para registrarse
@@ -33,6 +33,7 @@ compuertas:                           # el candidato debe cumplir TODAS para reg
   error_total_max: 0.05
   quejas_escaladas_min: 0.85          # meta de negocio 0.95: brecha abierta (ver CHANGELOG)
   equidad_ratio_min: 0.80             # cobertura de cada estilo / cobertura global
+  falsos_escalamientos_regla_max: 0.10  # sondas de equidad (hallazgo de auditoría, v1.1.0)
   latencia_p95_ms_max: 50.0           # una consulta, sólo el modelo, CPU del runner
   no_regresion:                       # no inferioridad contra el campeón (modelos/registro.json)
     alfa_mcnemar: 0.05                # más respuestas equivocadas de forma significativa -> rechaza

@@ -10,3 +10,5 @@ Registro de decisiones del pipeline. Las fechas son las del trabajo en el reposi
 | 29-nov-2026 | `render.yaml` como estado deseado (GitOps) | Producción cambia sólo por un commit revisado; el rollback es otro commit |
 | 29-nov-2026 | Misma partición por frase base que las actividades anteriores (GroupShuffleSplit, semilla 42) | Conciliar la v1.0.0 con las cifras ya reportadas; los lotes nuevos se asignan con un hash estable |
 | 29-nov-2026 | Evaluación con la lógica completa de decisión (modelo + reglas + umbrales) | Las compuertas deben medir lo que el cliente recibe, no sólo la exactitud del clasificador |
+| 29-nov-2026 | v1.1.0: regla con límites de palabra y política de escalamiento sensible | Auditoría de equidad con sondas: 25.9 % de falsos escalamientos por regla; brecha de quejas escaladas (87.0 % vs meta 95 %) |
+| 29-nov-2026 | El umbral sensible se elige fuera de muestra, no en validación | El léxico de las reglas se ajustó con validación; medir ahí la política daba un resultado optimista (0.95 sin efecto en prueba) |
