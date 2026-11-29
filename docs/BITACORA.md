@@ -1,0 +1,12 @@
+# Bitácora de trabajo
+
+Registro de decisiones del pipeline. Las fechas son las del trabajo en el repositorio.
+
+| Fecha | Decisión | Por qué |
+|---|---|---|
+| 29-nov-2026 | Repositorio nuevo `cenzi-mlops` a partir de `cenzi-despliegue` | Separar el pipeline MLOps/GitOps del despliegue manual anterior y conservar un historial limpio como evidencia |
+| 29-nov-2026 | El modelo ya no se entrena dentro del `docker build` | La imagen debe contener exactamente el artefacto que pasó las compuertas; entrenar en el build hacía que cada imagen fuera un modelo distinto sin registro |
+| 29-nov-2026 | Registro de modelos en Git (`modelos/registro.json`) además de MLflow | El historial de Git da autor, fecha y revisión por PR de cada alta y promoción; MLflow en CI es efímero (se guarda como artefacto) |
+| 29-nov-2026 | `render.yaml` como estado deseado (GitOps) | Producción cambia sólo por un commit revisado; el rollback es otro commit |
+| 29-nov-2026 | Misma partición por frase base que las actividades anteriores (GroupShuffleSplit, semilla 42) | Conciliar la v1.0.0 con las cifras ya reportadas; los lotes nuevos se asignan con un hash estable |
+| 29-nov-2026 | Evaluación con la lógica completa de decisión (modelo + reglas + umbrales) | Las compuertas deben medir lo que el cliente recibe, no sólo la exactitud del clasificador |
