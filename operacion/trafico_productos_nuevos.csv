@@ -1,0 +1,139 @@
+id,texto,intencion,accion,frase_base,estilo
+T26110001,"buen dia, abono por DiMo sin aplicar?",pago_no_reflejado,responder,t2611-pago_no_reflejado-01,sin_acentos
+T26110002,buenas tardes me dejaron esperando una hora en la línea,queja,escalar,t2611-queja-01,cortesia
+T26110003,detalle de isposiciones de la línea gracias,estado_cuenta,responder,t2611-estado_cuenta-00,error_tecleo
+T26110004,hola abono por DiMo sin aplicar por favor,pago_no_reflejado,responder,t2611-pago_no_reflejado-01,cortesia
+T26110005,salió una disposición que yo no hice,aclaracion,escalar,t2611-aclaracion-00,original
+T26110006,oye dtalle de disposiciones de la línea?,estado_cuenta,responder,t2611-estado_cuenta-00,error_tecleo
+T26110007,El qr me cobró dos veces el mismo pago me urge,aclaracion,escalar,t2611-aclaracion-01,cortesia
+T26110008,detalle de disposiciones de la línea,estado_cuenta,responder,t2611-estado_cuenta-00,original
+T26110009,buenas tardes tiene anualidad Cenzi Plus?,tasa_cat,responder,t2611-tasa_cat-01,cortesia
+T26110010,buenas tardes salio una disposicion que yo no hice gracias,aclaracion,escalar,t2611-aclaracion-00,sin_acentos
+T26110011,me pueden subir el límite,requisitos_credito,responder,t2611-requisitos_credito-00,original
+T26110012,"una pregunta, constancia de mi pago con CoDi",estado_cuenta,responder,t2611-estado_cuenta-01,cortesia
+T26110013,disculpe acepta CoDi la app porfa,medios_pago,responder,t2611-medios_pago-01,cortesia
+T26110014,salió una disposiicón que yo no hice,aclaracion,escalar,t2611-aclaracion-00,error_tecleo
+T26110015,"Buen dia, que dia es el coorte de la linea?",fecha_pago,responder,t2611-fecha_pago-00,error_tecleo
+T26110016,el cobro por QR salió exitoso y la línea no se libera?,pago_no_reflejado,responder,t2611-pago_no_reflejado-00,cortesia
+T26110017,oye de cuánto es mi límite en la línea,consultar_saldo,responder,t2611-consultar_saldo-00,cortesia
+T26110018,quiero convertir lo que debo de la línea en mensualidades,reestructura,responder,t2611-reestructura-00,original
+T26110019,hola pago para no generar intereses en Cenzi Plus de favor,consultar_saldo,responder,t2611-consultar_saldo-02,cortesia
+T26110020,hasta cuándo cubro el mínimo,fecha_pago,responder,t2611-fecha_pago-01,original
+T26110021,qué día es el corte de la línea,fecha_pago,responder,t2611-fecha_pago-00,original
+T26110022,Pago para no generar intereses en cenzi plus gracias,consultar_saldo,responder,t2611-consultar_saldo-02,sin_acentos
+T26110023,buenas tardes que necesito para la linea revolvente,requisitos_credito,responder,t2611-requisitos_credito-01,sin_acentos
+T26110024,HOLA QUIERO CONVERTIR LO QUE DEBO DE LA LÍNEA EN MENSUALIDADES GRACIAS,reestructura,responder,t2611-reestructura-00,mayusculas
+T26110025,"buen dia, que dia es el corte de la linea de favor",fecha_pago,responder,t2611-fecha_pago-00,sin_acentos
+T26110026,El cobro por qr salió exitoso y la línea no se libera me urge,pago_no_reflejado,responder,t2611-pago_no_reflejado-00,cortesia
+T26110027,"una pregunta, quiero convertir lo q debo de la linea en mensualidades porfa",reestructura,responder,t2611-reestructura-00,abreviado
+T26110028,el cobro por QR salio exioso y la linea no se libera,pago_no_reflejado,responder,t2611-pago_no_reflejado-00,error_tecleo
+T26110029,"buen dia, me dejaron esperando una hora en la linea gacias",queja,escalar,t2611-queja-01,error_tecleo
+T26110030,hola pago para no generar intereses en Cenzi Plus gracias,consultar_saldo,responder,t2611-consultar_saldo-02,sin_acentos
+T26110031,dónde está el QR para abonarr gracias,medios_pago,responder,t2611-medios_pago-02,error_tecleo
+T26110032,acepta CoDi la app,medios_pago,responder,t2611-medios_pago-01,original
+T26110033,hola tiene anualidad Cenzi Plus gracias,tasa_cat,responder,t2611-tasa_cat-01,cortesia
+T26110034,oye cuánto cobran por sacar efectivo de la línea,tasa_cat,responder,t2611-tasa_cat-00,cortesia
+T26110035,Disculpe de cnto es mi límite en la línea,consultar_saldo,responder,t2611-consultar_saldo-00,abreviado
+T26110036,salio una disposicion q yo no hice,aclaracion,escalar,t2611-aclaracion-00,abreviado
+T26110037,oye el QR me cobró dos veces e lmismo pago porfa,aclaracion,escalar,t2611-aclaracion-01,error_tecleo
+T26110038,pago para no generar intereses en Cenzi Plus,consultar_saldo,responder,t2611-consultar_saldo-02,original
+T26110039,el QR me cobro dos veces el mismo pago?,aclaracion,escalar,t2611-aclaracion-01,sin_acentos
+T26110040,tiene anualidad Cenzi Plus,tasa_cat,responder,t2611-tasa_cat-01,original
+T26110041,buenas tardes qué día es el corte de la línea gracias,fecha_pago,responder,t2611-fecha_pago-00,cortesia
+T26110042,oye me pueden subir el limite de favor,requisitos_credito,responder,t2611-requisitos_credito-00,sin_acentos
+T26110043,hola abono por DiMo sin aplicar,pago_no_reflejado,responder,t2611-pago_no_reflejado-01,cortesia
+T26110044,disculpe pago para no generar intereses en Cenzi Plus por favor,consultar_saldo,responder,t2611-consultar_saldo-02,cortesia
+T26110045,Buenas tardes de cunto es mi límite en la línea,consultar_saldo,responder,t2611-consultar_saldo-00,error_tecleo
+T26110046,BUENAS TARDES DE CUANTO ES MI LIMITE EN LA LINEA,consultar_saldo,responder,t2611-consultar_saldo-00,mayusculas
+T26110047,el QR me cobró dos veces el mismo pago,aclaracion,escalar,t2611-aclaracion-01,original
+T26110048,oye se puede domiciliar Cenzi Plus a mi nomina,medios_pago,responder,t2611-medios_pago-00,sin_acentos
+T26110049,ya quedó mi incremento de línea,estatus_solicitud,responder,t2611-estatus_solicitud-00,original
+T26110050,buenas tardes acpta CoDi la app,medios_pago,responder,t2611-medios_pago-01,error_tecleo
+T26110051,hola cuánto puedo disponer todavía por favor,consultar_saldo,responder,t2611-consultar_saldo-01,cortesia
+T26110052,disculpe quiero convertir lo que debo de la línea en mensualidades,reestructura,responder,t2611-reestructura-00,cortesia
+T26110053,disculpe dónde está el QR para abonar,medios_pago,responder,t2611-medios_pago-02,cortesia
+T26110054,"buen día, nadie me da solución desde hace días?",queja,escalar,t2611-queja-00,cortesia
+T26110055,"buen día, dar de alta otro celular en DiMo",actualizar_datos,responder,t2611-actualizar_datos-00,cortesia
+T26110056,dónde está el QR para abonar,medios_pago,responder,t2611-medios_pago-02,original
+T26110057,acepta CoDi la pap de favor,medios_pago,responder,t2611-medios_pago-01,error_tecleo
+T26110058,qué necesito para la línea revolvente,requisitos_credito,responder,t2611-requisitos_credito-01,original
+T26110059,dar de alta otro celular en DiMo,actualizar_datos,responder,t2611-actualizar_datos-00,original
+T26110060,salió una disposición que yo no hice gracias,aclaracion,escalar,t2611-aclaracion-00,cortesia
+T26110061,constancia de mi pago con CoDi me urge,estado_cuenta,responder,t2611-estado_cuenta-01,cortesia
+T26110062,Buenas tardes cuánto puedo disponer todavía,consultar_saldo,responder,t2611-consultar_saldo-01,cortesia
+T26110063,buenas tardes nadie me da solucion desde hace dias por fvor,queja,escalar,t2611-queja-00,error_tecleo
+T26110064,"una pregunta, el cobro por QR salió exitoso y la línea no se libera gracias",pago_no_reflejado,responder,t2611-pago_no_reflejado-00,cortesia
+T26110065,hola constancia d emi pago con CoDi de favor,estado_cuenta,responder,t2611-estado_cuenta-01,error_tecleo
+T26110066,hola ya qdó mi nicremento de línea,estatus_solicitud,responder,t2611-estatus_solicitud-00,error_tecleo
+T26110067,Abono por dimo sin aplicar porfa,pago_no_reflejado,responder,t2611-pago_no_reflejado-01,cortesia
+T26110068,"una pregunta, bono por DiMo sin aplicar",pago_no_reflejado,responder,t2611-pago_no_reflejado-01,error_tecleo
+T26110069,"buen dia, ya quedo mi incremento de linea de favor",estatus_solicitud,responder,t2611-estatus_solicitud-00,sin_acentos
+T26110070,hola me dejaron esperando una hora en la línea de favor,queja,escalar,t2611-queja-01,cortesia
+T26110071,oye me pueden subir el límite?,requisitos_credito,responder,t2611-requisitos_credito-00,cortesia
+T26110072,hola hasta cuando cubro el minimo gracias,fecha_pago,responder,t2611-fecha_pago-01,sin_acentos
+T26110073,buenas tardes que dia e el corte de la linea por favor,fecha_pago,responder,t2611-fecha_pago-00,error_tecleo
+T26110074,nadie me da solución desde hace días,queja,escalar,t2611-queja-00,original
+T26110075,se puede domiciliar Cenzi Plus a mi nómina,medios_pago,responder,t2611-medios_pago-00,original
+T26110076,abono por DiMo sin aplicar,pago_no_reflejado,responder,t2611-pago_no_reflejado-01,original
+T26110077,YA QUEDÓ MI INCREMENTO DE LÍNEA,estatus_solicitud,responder,t2611-estatus_solicitud-00,mayusculas
+T26110078,"Un apregunta, de cuánto es mi límite en la línea de favor",consultar_saldo,responder,t2611-consultar_saldo-00,error_tecleo
+T26110079,buenas tardes me pueden subir el límite,requisitos_credito,responder,t2611-requisitos_credito-00,cortesia
+T26110080,QUÉ NECESITO PARA LA LÍNEA REVOLVENTE GRACIAS,requisitos_credito,responder,t2611-requisitos_credito-01,mayusculas
+T26110081,el QR me cobró dos veces el mismo pago de favor,aclaracion,escalar,t2611-aclaracion-01,cortesia
+T26110082,Oye dónde está el qr para abonar,medios_pago,responder,t2611-medios_pago-02,cortesia
+T26110083,HASTA CUANDO CUBRO EL MINIMO,fecha_pago,responder,t2611-fecha_pago-01,mayusculas
+T26110084,nadie me da solución desde hace días?,queja,escalar,t2611-queja-00,cortesia
+T26110085,disculpe hasta cuándo cubro el mínimo me urge,fecha_pago,responder,t2611-fecha_pago-01,cortesia
+T26110086,"una pregunta, me dejaron esperando una hora en la línea me urge",queja,escalar,t2611-queja-01,cortesia
+T26110087,"buen día, hasta cuándo cubro el mínimo gracias",fecha_pago,responder,t2611-fecha_pago-01,cortesia
+T26110088,cuánto cobran por sacar efectivo de la línea,tasa_cat,responder,t2611-tasa_cat-00,original
+T26110089,disuclpe constancia de mi pago con CoDi,estado_cuenta,responder,t2611-estado_cuenta-01,error_tecleo
+T26110090,me dejaron esperando una hora en la línea,queja,escalar,t2611-queja-01,original
+T26110091,dónd está el QR para abonar,medios_pago,responder,t2611-medios_pago-02,error_tecleo
+T26110092,TIENE ANUALIDAD CENZI PLUS DE FAVOR,tasa_cat,responder,t2611-tasa_cat-01,mayusculas
+T26110093,Que necesito para la linea revolvente porfa,requisitos_credito,responder,t2611-requisitos_credito-01,sin_acentos
+T26110094,Disculpe acepta codi la app gracias,medios_pago,responder,t2611-medios_pago-01,cortesia
+T26110095,hola aacepta CoDi la app porfa,medios_pago,responder,t2611-medios_pago-01,error_tecleo
+T26110096,buenas tardes se puede domiciliar Cenzi Plus a mi nómina,medios_pago,responder,t2611-medios_pago-00,cortesia
+T26110097,disculpe connstancia de mi pago con CoDi de favor,estado_cuenta,responder,t2611-estado_cuenta-01,error_tecleo
+T26110098,buenas tardes nto cobran por sacar efectivo de la línea,tasa_cat,responder,t2611-tasa_cat-00,error_tecleo
+T26110099,hola quiero convertir lo que debo d ela línea en mensualidades?,reestructura,responder,t2611-reestructura-00,error_tecleo
+T26110100,"Una pregutna, salió una disposición que yo no hice",aclaracion,escalar,t2611-aclaracion-00,error_tecleo
+T26110101,"una pregunta, detalle de dispposiciones de la linea",estado_cuenta,responder,t2611-estado_cuenta-00,error_tecleo
+T26110102,"Buen día, el qr me cobró dos veces el mismo pago por favor",aclaracion,escalar,t2611-aclaracion-01,cortesia
+T26110103,hola se puede domiciliar Cenzi Plus a mi ónmina,medios_pago,responder,t2611-medios_pago-00,error_tecleo
+T26110104,hola me pueden subir el limite porfa,requisitos_credito,responder,t2611-requisitos_credito-00,sin_acentos
+T26110105,buenas tardes hasta cuando cubro el minimo de favor,fecha_pago,responder,t2611-fecha_pago-01,sin_acentos
+T26110106,buenas tardes dar de alta otro celular en DiMo de favor,actualizar_datos,responder,t2611-actualizar_datos-00,cortesia
+T26110107,"buen día, tiene anualidad Cenzi Plus",tasa_cat,responder,t2611-tasa_cat-01,cortesia
+T26110108,hola cnto cobran por sacar efectivo de la línea,tasa_cat,responder,t2611-tasa_cat-00,abreviado
+T26110109,"buen día, se puede domiciliar Cenzi Plus a mi nómina?",medios_pago,responder,t2611-medios_pago-00,cortesia
+T26110110,"buen día, cnto cobran por sacar efectivo de la línea gracias",tasa_cat,responder,t2611-tasa_cat-00,abreviado
+T26110111,buenas tardes dar de alta otro celular en DiMo gracias,actualizar_datos,responder,t2611-actualizar_datos-00,sin_acentos
+T26110112,el cobro por QR salió exitoso y la línea no se libera,pago_no_reflejado,responder,t2611-pago_no_reflejado-00,original
+T26110113,disculpe cuánto puedo disponer todavía,consultar_saldo,responder,t2611-consultar_saldo-01,cortesia
+T26110114,detalle de dispoosiciones de la línea,estado_cuenta,responder,t2611-estado_cuenta-00,error_tecleo
+T26110115,disculpe nadie me da solución desde hace días,queja,escalar,t2611-queja-00,cortesia
+T26110116,nadie me da solucion desde hace dias porfa,queja,escalar,t2611-queja-00,sin_acentos
+T26110117,Hola dar de alta otro celular en dimo de favor,actualizar_datos,responder,t2611-actualizar_datos-00,cortesia
+T26110118,oye ya quedó mi incremento de línea por favor,estatus_solicitud,responder,t2611-estatus_solicitud-00,cortesia
+T26110119,detalle de disposiciones de la línea de favor,estado_cuenta,responder,t2611-estado_cuenta-00,cortesia
+T26110120,disculpe cuánto puedo disponer todavía gracias,consultar_saldo,responder,t2611-consultar_saldo-01,cortesia
+T26110121,"buen día, el cobro por QR salió exitoso y la línea no se libera?",pago_no_reflejado,responder,t2611-pago_no_reflejado-00,cortesia
+T26110122,que necesito para la linea revolvente,requisitos_credito,responder,t2611-requisitos_credito-01,sin_acentos
+T26110123,oye quiero convertir lo que debo de la linea en mensualidades gracias,reestructura,responder,t2611-reestructura-00,sin_acentos
+T26110124,Buenas tardes q día es el corte de la línea me urge,fecha_pago,responder,t2611-fecha_pago-00,abreviado
+T26110125,hola cuanto pedo disponer todavia?,consultar_saldo,responder,t2611-consultar_saldo-01,error_tecleo
+T26110126,de cuánto es mi límite en la línea,consultar_saldo,responder,t2611-consultar_saldo-00,original
+T26110127,Oye ya quedó mi incremento de línea,estatus_solicitud,responder,t2611-estatus_solicitud-00,cortesia
+T26110128,dar de alta otro celular en DiMo por favor,actualizar_datos,responder,t2611-actualizar_datos-00,cortesia
+T26110129,Me dejaron esperando una hora en la linea?,queja,escalar,t2611-queja-01,sin_acentos
+T26110130,cnto cobran por sacar efectivo de la línea gracias,tasa_cat,responder,t2611-tasa_cat-00,abreviado
+T26110131,se puede domiciliar Cenzi Plus a mi nomina?,medios_pago,responder,t2611-medios_pago-00,sin_acentos
+T26110132,"una pregunta, me pueden subir el limite de favor",requisitos_credito,responder,t2611-requisitos_credito-00,sin_acentos
+T26110133,constancia de mi pago con CoDi,estado_cuenta,responder,t2611-estado_cuenta-01,original
+T26110134,cuánto puedo disponer todavía,consultar_saldo,responder,t2611-consultar_saldo-01,original
+T26110135,disculpe q necesito para la línea revolvente,requisitos_credito,responder,t2611-requisitos_credito-01,abreviado
+T26110136,Oye dónd está el qr para abonar,medios_pago,responder,t2611-medios_pago-02,error_tecleo
+T26110137,buenas tardes tiene anualidad Cenzi Plus xfa,tasa_cat,responder,t2611-tasa_cat-01,abreviado
+T26110138,Disculpe pago apra no generar intereses en cenzi plus?,consultar_saldo,responder,t2611-consultar_saldo-02,error_tecleo

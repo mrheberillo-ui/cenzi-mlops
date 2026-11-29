@@ -4,8 +4,8 @@
 # compuertas de calidad antes de permitir el merge.
 # ---------------------------------------------------------------------------
 modelo:
-  version: "1.1.0"
-  descripcion: "Regla de escalamiento con límites de palabra + política de escalamiento sensible"
+  version: "1.2.0"
+  descripcion: "Reentrenamiento con el lote etiquetado de productos nuevos (Cenzi Plus, CoDi/DiMo, QR)"
   semilla: 42
   algoritmo: regresion_logistica      # regresion_logistica | svm_lineal_calibrado
   C: 10.0
@@ -17,7 +17,8 @@ modelo:
 datos:
   base: data/consultas_cenzi.csv
   respuestas: data/respuestas_aprobadas_cenzi.csv
-  lotes: []                           # lotes adicionales etiquetados (data/lotes/*.csv)
+  lotes:                              # lotes adicionales etiquetados (data/lotes/*.csv)
+    - data/lotes/2026-11_productos_nuevos.csv
   sondas_equidad: data/sondas_equidad.csv
   prueba: 0.20                        # fracción de frases base para prueba
   validacion: 0.25                    # fracción del resto para validación
