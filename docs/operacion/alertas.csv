@@ -1,0 +1,8 @@
+id,severidad,condicion_desde,inicio_sim,fin_sim,valor,runbook
+AL-DISP-01,critica,2026-11-25T15:20:00,2026-11-25T15:20:00,2026-11-25T16:50:00,0.9281,RB-01 reiniciar o revertir
+AL-DRF-02,media,2026-11-26T16:55:00,2026-11-26T17:25:00,2026-11-27T06:40:00,4.0,RB-03 mitigar y reentrenar
+AL-DRF-02,media,2026-11-27T09:00:00,2026-11-27T09:30:00,2026-11-28T07:10:00,4.0,RB-03 mitigar y reentrenar
+AL-COB-01,media,2026-11-27T15:10:00,2026-11-27T16:10:00,2026-11-28T04:30:00,0.4938,RB-04 revisar umbral y catálogo
+AL-COB-01,media,2026-11-28T08:20:00,2026-11-28T09:20:00,2026-11-28T14:00:00,0.4741,RB-04 revisar umbral y catálogo
+AL-DRF-02,media,2026-11-28T10:10:00,2026-11-28T10:40:00,2026-11-29T05:30:00,4.0,RB-03 mitigar y reentrenar
+AL-DRF-02,media,2026-11-29T11:45:00,2026-11-29T12:15:00,abierta,7.0,RB-03 mitigar y reentrenar

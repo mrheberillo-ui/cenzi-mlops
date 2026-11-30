@@ -14,3 +14,5 @@ Registro de decisiones del pipeline. Las fechas son las del trabajo en el reposi
 | 29-nov-2026 | El umbral sensible se elige fuera de muestra, no en validación | El léxico de las reglas se ajustó con validación; medir ahí la política daba un resultado optimista (0.95 sin efecto en prueba) |
 | 29-nov-2026 | Experimento SVM lineal calibrado descartado | Las compuertas lo rechazaron: F1 macro −8.2 pp contra la v1.1.0 (límite −2 pp) |
 | 29-nov-2026 | v1.2.0: lote de productos nuevos + frases de contraste | Drift de vocabulario detectado por el monitoreo; el análisis de errores del rc1 mostró la ambigüedad de «límite» |
+| 29-nov-2026 | Alertas con persistencia, enfriamiento, inhibición y límite de Wilson; términos emergentes como señal de drift | Con reglas ingenuas la semana simulada daba 38 notificaciones (cobertura y auditoría nocturnas ruidosas); el PSI de la confianza no superó 0.20 aunque sí hubo drift |
+| 29-nov-2026 | Render con Blueprint desde URL pública y aprobación manual de cada sincronización | Sin conectar la app de GitHub a Render; la aprobación en Render queda como segunda puerta humana de la promoción |

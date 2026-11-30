@@ -1,0 +1,16 @@
+{
+  "ingenuas": 38,
+  "ingenuas_por_id": {
+    "AL-CAL-01": 11,
+    "AL-DISP-01": 1,
+    "AL-LAT-01": 1,
+    "AL-DRF-02": 7,
+    "AL-COB-01": 18
+  },
+  "inteligentes": 7,
+  "inteligentes_por_id": {
+    "AL-DISP-01": 1,
+    "AL-DRF-02": 4,
+    "AL-COB-01": 2
+  }
+}
