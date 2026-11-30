@@ -145,7 +145,7 @@ def main() -> None:
                 color=TINTA)
     ax.set_yticks(list(y), ids)
     ax.set_xlabel("notificaciones en la semana")
-    ax.legend(frameon=False, loc="lower right", fontsize=8)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2, fontsize=8)
     ax.set_title(f"Notificaciones de alerta: {n_ing} ingenuas frente a {intel['notificaciones']} inteligentes",
                  loc="left", fontsize=10)
     fig.tight_layout()
