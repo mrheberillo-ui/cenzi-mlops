@@ -1,5 +1,5 @@
 {
-  "campeon": "1.1.0",
+  "campeon": "1.2.0",
   "versiones": [
     {
       "version": "1.0.0",
@@ -63,7 +63,7 @@
     },
     {
       "version": "1.1.0",
-      "estado": "campeon",
+      "estado": "archivado",
       "commit": "3e908ca",
       "registrado_utc": "2026-11-29T23:44:56Z",
       "sha256_modelo": "c49c9a085c92e7e77c33deaa328924ebe965f05e96a53e376f532b1018f3040b",
@@ -119,6 +119,68 @@
       },
       "mlflow_run_id": "da2cc335fa484057b0a4ae63fe232243",
       "promovido_utc": "2026-11-29T23:45:01Z"
+    },
+    {
+      "version": "1.2.0",
+      "estado": "campeon",
+      "commit": "5678e72",
+      "registrado_utc": "2026-11-30T00:09:13Z",
+      "sha256_modelo": "25d1b740732cffac465de352b27a52f1dc1c56dcbe8e399c011097bb5730c626",
+      "imagen": "ghcr.io/mrheberillo-ui/cenzi-mlops-api:v1.2.0",
+      "umbral": 0.48,
+      "umbral_sensible": 0.3,
+      "resumen": {
+        "accuracy_modelo": 0.8364197530864198,
+        "f1_macro_modelo": 0.8052547010033315,
+        "cobertura": 0.5987654320987654,
+        "acierto_respondidas": 0.9329896907216495,
+        "error_total": 0.040123456790123455,
+        "quejas_escaladas": 0.9090909090909091,
+        "equidad_ratio_min": 0.9309,
+        "latencia_p95_ms": 1.7779586999957075
+      },
+      "prueba_base": {
+        "cobertura": 0.5886524822695035,
+        "acierto_respondidas": 0.9457831325301205,
+        "error_total": 0.031914893617021274,
+        "quejas_escaladas": 0.8888888888888888,
+        "f1_macro_modelo": 0.8322532218976342,
+        "ids_respuesta_equivocada": [
+          "C00112",
+          "C00353",
+          "C00450",
+          "C00615",
+          "C00636",
+          "C00652",
+          "C00992",
+          "C01065",
+          "C01364"
+        ]
+      },
+      "referencia_confianza": {
+        "cubetas": [
+          0.2,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "proporciones": [
+          0.0031,
+          0.213,
+          0.0741,
+          0.0895,
+          0.0895,
+          0.1173,
+          0.1914,
+          0.2222
+        ]
+      },
+      "mlflow_run_id": "b88c3639b0264645a7aadb40651e4030",
+      "promovido_utc": "2026-11-30T00:09:17Z"
     }
   ],
   "historial": [
@@ -133,6 +195,12 @@
       "accion": "promocion",
       "de": "1.0.0",
       "a": "1.1.0"
+    },
+    {
+      "utc": "2026-11-30T00:09:17Z",
+      "accion": "promocion",
+      "de": "1.1.0",
+      "a": "1.2.0"
     }
   ]
 }
