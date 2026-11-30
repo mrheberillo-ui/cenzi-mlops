@@ -12,3 +12,5 @@ Registro de decisiones del pipeline. Las fechas son las del trabajo en el reposi
 | 29-nov-2026 | Evaluación con la lógica completa de decisión (modelo + reglas + umbrales) | Las compuertas deben medir lo que el cliente recibe, no sólo la exactitud del clasificador |
 | 29-nov-2026 | v1.1.0: regla con límites de palabra y política de escalamiento sensible | Auditoría de equidad con sondas: 25.9 % de falsos escalamientos por regla; brecha de quejas escaladas (87.0 % vs meta 95 %) |
 | 29-nov-2026 | El umbral sensible se elige fuera de muestra, no en validación | El léxico de las reglas se ajustó con validación; medir ahí la política daba un resultado optimista (0.95 sin efecto en prueba) |
+| 29-nov-2026 | Experimento SVM lineal calibrado descartado | Las compuertas lo rechazaron: F1 macro −8.2 pp contra la v1.1.0 (límite −2 pp) |
+| 29-nov-2026 | v1.2.0: lote de productos nuevos + frases de contraste | Drift de vocabulario detectado por el monitoreo; el análisis de errores del rc1 mostró la ambigüedad de «límite» |

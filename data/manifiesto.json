@@ -3,6 +3,10 @@
     "sha256": "839e58aa7e95f436fb559b381146bb3c0819c66122c3d42b622574a5605765c2",
     "filas": 1404
   },
+  "data/lotes/2026-11_productos_nuevos.csv": {
+    "sha256": "769ded0c5200ec7ac49e07db5aac530a06509337869a1b2013983b21c017dddd",
+    "filas": 252
+  },
   "data/respuestas_aprobadas_cenzi.csv": {
     "sha256": "bf0f3476f48e734eb13074e15d30a263d0694ea6c420622017b6b323403f483d",
     "filas": 13
