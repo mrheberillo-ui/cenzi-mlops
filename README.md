@@ -26,7 +26,7 @@ Proyecto final de **MSCA2102** (Maestría en Ciencia de Datos e IA, Tecmilenio).
 | Release (CD) | `.github/workflows/release.yml` | Imagen inmutable en GHCR (`:vX.Y.Z`, `:sha-…`), Release con artefactos, PR de promoción |
 | GitOps | `render.yaml` + `.github/workflows/gitops-deploy.yml` | Estado deseado en Git; staging efímero con la imagen exacta; verificación en producción; rollback automático |
 | Monitoreo | `app/main.py` (`/metrics`), `monitoreo/` | Métricas Prometheus, bitácora de auditoría por decisión, sonda diaria, 6 reglas de alerta con persistencia, enfriamiento e inhibición |
-| Operación | `operacion/` | Simulación de una semana de producción con incidentes inyectados y runbooks |
+| Operación | `operacion/`, `docs/RUNBOOKS.md`, `docs/operacion/` | Simulación de una semana de producción con incidentes inyectados, runbooks y resultados |
 
 ## Uso local
 
@@ -55,7 +55,15 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db
 - Settings → Branches: proteger `main` exigiendo los checks de CI.
 - Paquetes `cenzi-mlops-api` y `cenzi-mlops-web` en GHCR con visibilidad **pública** (para que Render los descargue).
 - Render → New → Blueprint → este repositorio. Variable del repositorio `PROD_URL` = URL pública de la API.
-- Opcional: secreto `RENDER_DEPLOY_HOOK_API` para disparar el despliegue sin esperar la sincronización del Blueprint.
+- Con el Blueprint creado desde la URL pública del repositorio, Render muestra cada cambio de `render.yaml` como
+  una sincronización que se **aprueba** (Blueprint → Manual sync → Approve): es la segunda aprobación humana de la
+  promoción. El workflow espera hasta 20 min a que `/version` reporte la versión declarada; si no, revierte.
+- Opcional: secreto `RENDER_DEPLOY_HOOK_API` para desplegar la imagen sin esa aprobación manual.
+
+## Despliegue actual
+
+- API: https://cenzi-mlops-api.onrender.com (`/docs`, `/version`, `/metrics`) · Web: https://cenzi-mlops-web.onrender.com
+- Plan gratuito de Render: el servicio se suspende sin tráfico y tarda ~30–50 s en despertar.
 
 ## Estructura
 

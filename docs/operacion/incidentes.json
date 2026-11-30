@@ -1,0 +1,30 @@
+[
+  {
+    "id": "INC-01",
+    "tipo": "caida_proceso",
+    "inicio_sim": "2026-11-25T15:20:00",
+    "detectado_sim": "2026-11-25T15:20:00",
+    "recuperado_sim": "2026-11-25T15:25:00",
+    "runbook": "RB-01",
+    "accion": "reinicio automático del proceso"
+  },
+  {
+    "id": "INC-02",
+    "tipo": "drift_vocabulario",
+    "inicio_sim": "2026-11-26T10:00:00",
+    "detectado_sim": "2026-11-26T17:25:00",
+    "alertas": [
+      "AL-DRF-02"
+    ],
+    "terminos_emergentes": [
+      "cenzi",
+      "codi",
+      "dimo",
+      "plus"
+    ],
+    "consultas_para_etiquetar": 4712,
+    "runbook": "RB-03",
+    "accion": "exportar consultas escaladas para etiquetado -> lote data/lotes/2026-11_productos_nuevos.csv -> PR v1.2.0 -> CI/compuertas -> release -> PR de promoción aprobado",
+    "promovido_sim": "2026-11-28T12:00:00"
+  }
+]

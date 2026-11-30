@@ -1,0 +1,195 @@
+{
+  "semana": {
+    "solicitudes": 32876,
+    "disponibilidad": 0.9993612361601169,
+    "cobertura": 0.5524273322173185,
+    "acierto_auditoria": 0.956964892412231,
+    "acierto_real": 0.9576308539944903,
+    "error_total_real": 0.023405874296149747,
+    "producto_nuevo": 3315,
+    "producto_resuelto": 0.326395173453997,
+    "quejas_escaladas": 0.9021385799828914,
+    "ventanas_p95_sobre_slo": 1
+  },
+  "por_dia": {
+    "2026-11-23": {
+      "solicitudes": 5198,
+      "disponibilidad": 1.0,
+      "cobertura": 0.5825317429780685,
+      "acierto_auditoria": 0.9525316455696202,
+      "acierto_real": 0.9517833553500661,
+      "error_total_real": 0.028087726048480186,
+      "producto_nuevo": 0,
+      "producto_resuelto": null,
+      "quejas_escaladas": 0.8786565547128927,
+      "ventanas_p95_sobre_slo": 0
+    },
+    "2026-11-24": {
+      "solicitudes": 5241,
+      "disponibilidad": 1.0,
+      "cobertura": 0.5731730585766075,
+      "acierto_auditoria": 0.9242424242424242,
+      "acierto_real": 0.9550599201065246,
+      "error_total_real": 0.02575844304522038,
+      "producto_nuevo": 0,
+      "producto_resuelto": null,
+      "quejas_escaladas": 0.8965163934426229,
+      "ventanas_p95_sobre_slo": 0
+    },
+    "2026-11-25": {
+      "solicitudes": 5163,
+      "disponibilidad": 0.9959325973271353,
+      "cobertura": 0.5820692337611825,
+      "acierto_auditoria": 0.9623287671232876,
+      "acierto_real": 0.954560641496826,
+      "error_total_real": 0.026448852586542202,
+      "producto_nuevo": 0,
+      "producto_resuelto": null,
+      "quejas_escaladas": 0.8817787418655098,
+      "ventanas_p95_sobre_slo": 1
+    },
+    "2026-11-26": {
+      "solicitudes": 5293,
+      "disponibilidad": 1.0,
+      "cobertura": 0.5690534668430002,
+      "acierto_auditoria": 0.9606557377049181,
+      "acierto_real": 0.9581673306772909,
+      "error_total_real": 0.02380502550538447,
+      "producto_nuevo": 286,
+      "producto_resuelto": 0.3076923076923077,
+      "quejas_escaladas": 0.8778280542986425,
+      "ventanas_p95_sobre_slo": 0
+    },
+    "2026-11-27": {
+      "solicitudes": 5290,
+      "disponibilidad": 1.0,
+      "cobertura": 0.49773156899810966,
+      "acierto_auditoria": 0.9695652173913043,
+      "acierto_real": 0.9684770224078998,
+      "error_total_real": 0.015689981096408318,
+      "producto_nuevo": 1357,
+      "producto_resuelto": 0.26529108327192336,
+      "quejas_escaladas": 0.9276169265033407,
+      "ventanas_p95_sobre_slo": 0
+    },
+    "2026-11-28": {
+      "solicitudes": 3394,
+      "disponibilidad": 1.0,
+      "cobertura": 0.5085444902769594,
+      "acierto_auditoria": 0.9625668449197861,
+      "acierto_real": 0.9582850521436849,
+      "error_total_real": 0.02121390689451974,
+      "producto_nuevo": 859,
+      "producto_resuelto": 0.35157159487776485,
+      "quejas_escaladas": 0.933641975308642,
+      "ventanas_p95_sobre_slo": 0
+    },
+    "2026-11-29": {
+      "solicitudes": 3297,
+      "disponibilidad": 1.0,
+      "cobertura": 0.5319987867758569,
+      "acierto_auditoria": 0.9767441860465116,
+      "acierto_real": 0.959521094640821,
+      "error_total_real": 0.021534728541097968,
+      "producto_nuevo": 813,
+      "producto_resuelto": 0.40836408364083643,
+      "quejas_escaladas": 0.9427609427609428,
+      "ventanas_p95_sobre_slo": 0
+    }
+  },
+  "antes_lanzamiento": {
+    "solicitudes": 16565,
+    "disponibilidad": 0.9987322668276487,
+    "cobertura": 0.5797267891682786,
+    "acierto_auditoria": 0.9469777306468717,
+    "acierto_real": 0.9541236575956626,
+    "error_total_real": 0.026595744680851064,
+    "producto_nuevo": 0,
+    "producto_resuelto": null,
+    "quejas_escaladas": 0.8854655056932351,
+    "ventanas_p95_sobre_slo": 1
+  },
+  "drift_con_v1_1": {
+    "solicitudes": 5423,
+    "disponibilidad": 1.0,
+    "cobertura": 0.49308500829799007,
+    "acierto_auditoria": 0.961864406779661,
+    "acierto_real": 0.9644727000747944,
+    "error_total_real": 0.017517978978425226,
+    "producto_nuevo": 1417,
+    "producto_resuelto": 0.27170077628793227,
+    "quejas_escaladas": 0.9194061505832449,
+    "ventanas_p95_sobre_slo": 0
+  },
+  "drift_con_v1_2": {
+    "solicitudes": 5585,
+    "disponibilidad": 1.0,
+    "cobertura": 0.5255147717099373,
+    "acierto_auditoria": 0.9733333333333334,
+    "acierto_real": 0.9601362862010221,
+    "error_total_real": 0.020948970456580125,
+    "producto_nuevo": 1404,
+    "producto_resuelto": 0.3952991452991453,
+    "quejas_escaladas": 0.9431929480901078,
+    "ventanas_p95_sobre_slo": 0
+  },
+  "arranques": [
+    {
+      "utc_sim": "2026-11-23T00:00:00",
+      "version": "1.1.0",
+      "segundos": 1.65,
+      "motivo": "inicio"
+    },
+    {
+      "utc_sim": "2026-11-25T15:25:00",
+      "version": "1.1.0",
+      "segundos": 1.44,
+      "motivo": "RB-01 reinicio automático"
+    },
+    {
+      "utc_sim": "2026-11-28T12:00:00",
+      "version": "1.2.0",
+      "segundos": 1.44,
+      "motivo": "promocion GitOps (PR aprobado)"
+    }
+  ],
+  "incidentes": [
+    {
+      "id": "INC-01",
+      "tipo": "caida_proceso",
+      "inicio_sim": "2026-11-25T15:20:00",
+      "detectado_sim": "2026-11-25T15:20:00",
+      "recuperado_sim": "2026-11-25T15:25:00",
+      "runbook": "RB-01",
+      "accion": "reinicio automático del proceso"
+    },
+    {
+      "id": "INC-02",
+      "tipo": "drift_vocabulario",
+      "inicio_sim": "2026-11-26T10:00:00",
+      "detectado_sim": "2026-11-26T17:25:00",
+      "alertas": [
+        "AL-DRF-02"
+      ],
+      "terminos_emergentes": [
+        "cenzi",
+        "codi",
+        "dimo",
+        "plus"
+      ],
+      "consultas_para_etiquetar": 4712,
+      "runbook": "RB-03",
+      "accion": "exportar consultas escaladas para etiquetado -> lote data/lotes/2026-11_productos_nuevos.csv -> PR v1.2.0 -> CI/compuertas -> release -> PR de promoción aprobado",
+      "promovido_sim": "2026-11-28T12:00:00"
+    }
+  ],
+  "alertas": {
+    "notificaciones": 7,
+    "por_id": {
+      "AL-DISP-01": 1,
+      "AL-DRF-02": 4,
+      "AL-COB-01": 2
+    }
+  },
+  "segundos_reales": 198.9
+}
